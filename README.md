@@ -50,3 +50,5 @@ Federal and South Carolina work merged in [PR 11](https://github.com/TechSolvd/s
 [Tennessee research and review](reports/review-tn.md)
 
 [Georgia research and review](reports/review-ga.md)
+
+[Florida research and review](reports/review-fl.md)

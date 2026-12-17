@@ -265,6 +265,944 @@ Edgefield,parcels,partial,Verify local terms and currency. South Carolina parcel
 Edgefield,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
 Edgefield,roads,open,Local method unresolved. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
 Edgefield,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+FL Alachua County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Alachua County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Alachua County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Alachua County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Alachua County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Alachua County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Alachua County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Alachua County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Alachua County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Alachua County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Alachua County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Alachua County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Alachua County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Alachua County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Baker County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Baker County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Baker County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Baker County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Baker County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Baker County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Baker County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Baker County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Baker County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Baker County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Baker County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Baker County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Baker County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Baker County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bay County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bay County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Bay County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bay County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bay County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bay County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bay County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bay County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bay County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bay County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bay County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Bay County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bay County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bay County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bradford County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bradford County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Bradford County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bradford County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bradford County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bradford County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bradford County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bradford County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bradford County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bradford County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bradford County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Bradford County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bradford County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Bradford County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Brevard County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Brevard County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Brevard County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Brevard County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Brevard County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Brevard County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Brevard County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Brevard County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Brevard County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Brevard County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Brevard County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Brevard County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Brevard County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Brevard County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Broward County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Broward County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Broward County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Broward County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Broward County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Broward County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Broward County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Broward County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Broward County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Broward County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Broward County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Broward County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Broward County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Broward County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Calhoun County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Calhoun County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Calhoun County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Calhoun County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Calhoun County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Calhoun County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Calhoun County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Calhoun County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Calhoun County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Calhoun County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Calhoun County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Calhoun County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Calhoun County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Calhoun County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Charlotte County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Charlotte County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Charlotte County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Charlotte County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Charlotte County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Charlotte County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Charlotte County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Charlotte County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Charlotte County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Charlotte County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Charlotte County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Charlotte County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Charlotte County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Charlotte County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Citrus County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Citrus County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Citrus County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Citrus County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Citrus County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Citrus County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Citrus County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Citrus County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Citrus County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Citrus County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Citrus County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Citrus County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Citrus County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Citrus County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Clay County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Clay County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Clay County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Clay County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Clay County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Clay County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Clay County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Clay County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Clay County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Clay County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Clay County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Clay County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Clay County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Clay County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Collier County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Collier County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Collier County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Collier County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Collier County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Collier County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Collier County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Collier County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Collier County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Collier County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Collier County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Collier County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Collier County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Collier County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Columbia County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Columbia County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Columbia County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Columbia County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Columbia County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Columbia County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Columbia County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Columbia County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Columbia County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Columbia County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Columbia County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Columbia County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Columbia County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Columbia County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL DeSoto County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL DeSoto County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL DeSoto County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL DeSoto County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL DeSoto County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL DeSoto County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL DeSoto County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL DeSoto County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL DeSoto County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL DeSoto County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL DeSoto County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL DeSoto County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL DeSoto County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL DeSoto County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Dixie County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Dixie County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Dixie County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Dixie County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Dixie County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Dixie County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Dixie County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Dixie County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Dixie County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Dixie County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Dixie County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Dixie County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Dixie County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Dixie County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Duval County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Duval County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Duval County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Duval County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Duval County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Duval County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Duval County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Duval County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Duval County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Duval County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Duval County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Duval County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Duval County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Duval County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Escambia County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Escambia County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Escambia County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Escambia County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Escambia County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Escambia County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Escambia County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Escambia County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Escambia County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Escambia County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Escambia County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Escambia County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Escambia County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Escambia County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Flagler County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Flagler County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Flagler County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Flagler County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Flagler County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Flagler County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Flagler County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Flagler County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Flagler County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Flagler County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Flagler County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Flagler County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Flagler County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Flagler County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Franklin County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Franklin County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Franklin County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Franklin County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Franklin County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Franklin County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Franklin County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Franklin County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Franklin County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Franklin County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Franklin County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Franklin County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Franklin County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Franklin County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gadsden County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gadsden County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Gadsden County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gadsden County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gadsden County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gadsden County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gadsden County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gadsden County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gadsden County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gadsden County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gadsden County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Gadsden County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gadsden County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gadsden County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gilchrist County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gilchrist County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Gilchrist County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gilchrist County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gilchrist County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gilchrist County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gilchrist County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gilchrist County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gilchrist County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gilchrist County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gilchrist County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Gilchrist County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gilchrist County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gilchrist County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Glades County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Glades County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Glades County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Glades County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Glades County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Glades County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Glades County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Glades County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Glades County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Glades County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Glades County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Glades County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Glades County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Glades County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gulf County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gulf County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Gulf County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gulf County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gulf County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gulf County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gulf County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gulf County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gulf County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gulf County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gulf County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Gulf County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gulf County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Gulf County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hamilton County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hamilton County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Hamilton County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hamilton County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hamilton County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hamilton County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hamilton County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hamilton County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hamilton County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hamilton County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hamilton County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Hamilton County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hamilton County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hamilton County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hardee County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hardee County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Hardee County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hardee County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hardee County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hardee County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hardee County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hardee County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hardee County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hardee County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hardee County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Hardee County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hardee County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hardee County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hendry County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hendry County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Hendry County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hendry County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hendry County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hendry County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hendry County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hendry County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hendry County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hendry County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hendry County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Hendry County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hendry County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hendry County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hernando County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hernando County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Hernando County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hernando County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hernando County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hernando County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hernando County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hernando County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hernando County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hernando County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hernando County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Hernando County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hernando County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hernando County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Highlands County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Highlands County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Highlands County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Highlands County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Highlands County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Highlands County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Highlands County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Highlands County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Highlands County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Highlands County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Highlands County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Highlands County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Highlands County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Highlands County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hillsborough County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hillsborough County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Hillsborough County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hillsborough County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hillsborough County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hillsborough County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hillsborough County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hillsborough County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hillsborough County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hillsborough County,other,partial,"Local lead. Verify coverage, fee and use."
+FL Hillsborough County,parcels,partial,"Local lead. Verify coverage, fee and use."
+FL Hillsborough County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Hillsborough County,roads,partial,"Local lead. Verify coverage, fee and use."
+FL Hillsborough County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Holmes County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Holmes County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Holmes County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Holmes County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Holmes County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Holmes County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Holmes County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Holmes County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Holmes County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Holmes County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Holmes County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Holmes County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Holmes County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Holmes County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Indian River County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Indian River County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Indian River County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Indian River County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Indian River County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Indian River County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Indian River County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Indian River County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Indian River County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Indian River County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Indian River County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Indian River County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Indian River County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Indian River County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jackson County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jackson County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Jackson County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jackson County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jackson County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jackson County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jackson County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jackson County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jackson County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jackson County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jackson County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Jackson County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jackson County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jackson County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jefferson County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jefferson County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Jefferson County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jefferson County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jefferson County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jefferson County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jefferson County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jefferson County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jefferson County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jefferson County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jefferson County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Jefferson County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jefferson County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Jefferson County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lafayette County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lafayette County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Lafayette County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lafayette County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lafayette County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lafayette County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lafayette County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lafayette County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lafayette County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lafayette County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lafayette County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Lafayette County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lafayette County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lafayette County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lake County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lake County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Lake County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lake County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lake County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lake County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lake County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lake County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lake County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lake County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lake County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Lake County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lake County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lake County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lee County,addresses,partial,"Local lead. Verify coverage, fee and use."
+FL Lee County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Lee County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lee County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lee County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lee County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lee County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lee County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lee County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lee County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lee County,parcels,partial,"Local lead. Verify coverage, fee and use."
+FL Lee County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lee County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Lee County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Leon County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Leon County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Leon County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Leon County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Leon County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Leon County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Leon County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Leon County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Leon County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Leon County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Leon County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Leon County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Leon County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Leon County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Levy County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Levy County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Levy County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Levy County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Levy County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Levy County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Levy County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Levy County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Levy County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Levy County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Levy County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Levy County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Levy County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Levy County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Liberty County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Liberty County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Liberty County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Liberty County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Liberty County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Liberty County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Liberty County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Liberty County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Liberty County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Liberty County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Liberty County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Liberty County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Liberty County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Liberty County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Madison County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Madison County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Madison County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Madison County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Madison County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Madison County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Madison County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Madison County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Madison County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Madison County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Madison County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Madison County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Madison County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Madison County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Manatee County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Manatee County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Manatee County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Manatee County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Manatee County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Manatee County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Manatee County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Manatee County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Manatee County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Manatee County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Manatee County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Manatee County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Manatee County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Manatee County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Marion County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Marion County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Marion County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Marion County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Marion County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Marion County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Marion County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Marion County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Marion County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Marion County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Marion County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Marion County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Marion County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Marion County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Martin County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Martin County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Martin County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Martin County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Martin County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Martin County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Martin County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Martin County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Martin County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Martin County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Martin County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Martin County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Martin County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Martin County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Miami-Dade County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Miami-Dade County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Miami-Dade County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Miami-Dade County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Miami-Dade County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Miami-Dade County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Miami-Dade County,imagery,partial,"Local lead. Verify coverage, fee and use."
+FL Miami-Dade County,lidar,partial,"Local lead. Verify coverage, fee and use."
+FL Miami-Dade County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Miami-Dade County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Miami-Dade County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Miami-Dade County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Miami-Dade County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Miami-Dade County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Monroe County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Monroe County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Monroe County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Monroe County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Monroe County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Monroe County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Monroe County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Monroe County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Monroe County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Monroe County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Monroe County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Monroe County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Monroe County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Monroe County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Nassau County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Nassau County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Nassau County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Nassau County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Nassau County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Nassau County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Nassau County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Nassau County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Nassau County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Nassau County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Nassau County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Nassau County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Nassau County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Nassau County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okaloosa County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okaloosa County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Okaloosa County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okaloosa County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okaloosa County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okaloosa County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okaloosa County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okaloosa County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okaloosa County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okaloosa County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okaloosa County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Okaloosa County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okaloosa County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okaloosa County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okeechobee County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okeechobee County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Okeechobee County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okeechobee County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okeechobee County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okeechobee County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okeechobee County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okeechobee County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okeechobee County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okeechobee County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okeechobee County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Okeechobee County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okeechobee County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Okeechobee County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Orange County,addresses,partial,"Local lead. Verify coverage, fee and use."
+FL Orange County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Orange County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Orange County,control,partial,"Local lead. Verify coverage, fee and use."
+FL Orange County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Orange County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Orange County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Orange County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Orange County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Orange County,other,partial,"Local lead. Verify coverage, fee and use."
+FL Orange County,parcels,partial,"Local lead. Verify coverage, fee and use."
+FL Orange County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Orange County,roads,partial,"Local lead. Verify coverage, fee and use."
+FL Orange County,zoning,partial,"Local lead. Verify coverage, fee and use."
+FL Osceola County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Osceola County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Osceola County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Osceola County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Osceola County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Osceola County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Osceola County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Osceola County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Osceola County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Osceola County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Osceola County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Osceola County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Osceola County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Osceola County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Palm Beach County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Palm Beach County,assessor,partial,"Local lead. Verify coverage, fee and use."
+FL Palm Beach County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Palm Beach County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Palm Beach County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Palm Beach County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Palm Beach County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Palm Beach County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Palm Beach County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Palm Beach County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Palm Beach County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Palm Beach County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Palm Beach County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Palm Beach County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pasco County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pasco County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Pasco County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pasco County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pasco County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pasco County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pasco County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pasco County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pasco County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pasco County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pasco County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Pasco County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pasco County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pasco County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pinellas County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pinellas County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Pinellas County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pinellas County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pinellas County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pinellas County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pinellas County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pinellas County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pinellas County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pinellas County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pinellas County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Pinellas County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pinellas County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Pinellas County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Polk County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Polk County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Polk County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Polk County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Polk County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Polk County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Polk County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Polk County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Polk County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Polk County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Polk County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Polk County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Polk County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Polk County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Putnam County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Putnam County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Putnam County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Putnam County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Putnam County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Putnam County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Putnam County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Putnam County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Putnam County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Putnam County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Putnam County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Putnam County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Putnam County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Putnam County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Santa Rosa County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Santa Rosa County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Santa Rosa County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Santa Rosa County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Santa Rosa County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Santa Rosa County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Santa Rosa County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Santa Rosa County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Santa Rosa County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Santa Rosa County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Santa Rosa County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Santa Rosa County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Santa Rosa County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Santa Rosa County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sarasota County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sarasota County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Sarasota County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sarasota County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sarasota County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sarasota County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sarasota County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sarasota County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sarasota County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sarasota County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sarasota County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Sarasota County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sarasota County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sarasota County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Seminole County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Seminole County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Seminole County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Seminole County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Seminole County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Seminole County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Seminole County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Seminole County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Seminole County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Seminole County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Seminole County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Seminole County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Seminole County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Seminole County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Johns County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Johns County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL St. Johns County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Johns County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Johns County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Johns County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Johns County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Johns County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Johns County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Johns County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Johns County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL St. Johns County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Johns County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Johns County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Lucie County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Lucie County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL St. Lucie County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Lucie County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Lucie County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Lucie County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Lucie County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Lucie County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Lucie County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Lucie County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Lucie County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL St. Lucie County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Lucie County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL St. Lucie County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sumter County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sumter County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Sumter County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sumter County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sumter County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sumter County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sumter County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sumter County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sumter County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sumter County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sumter County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Sumter County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sumter County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Sumter County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Suwannee County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Suwannee County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Suwannee County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Suwannee County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Suwannee County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Suwannee County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Suwannee County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Suwannee County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Suwannee County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Suwannee County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Suwannee County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Suwannee County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Suwannee County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Suwannee County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Taylor County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Taylor County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Taylor County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Taylor County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Taylor County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Taylor County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Taylor County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Taylor County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Taylor County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Taylor County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Taylor County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Taylor County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Taylor County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Taylor County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Union County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Union County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Union County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Union County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Union County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Union County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Union County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Union County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Union County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Union County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Union County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Union County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Union County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Union County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Volusia County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Volusia County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Volusia County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Volusia County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Volusia County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Volusia County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Volusia County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Volusia County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Volusia County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Volusia County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Volusia County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Volusia County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Volusia County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Volusia County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Wakulla County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Wakulla County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Wakulla County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Wakulla County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Wakulla County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Wakulla County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Wakulla County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Wakulla County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Wakulla County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Wakulla County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Wakulla County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Wakulla County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Wakulla County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Wakulla County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Walton County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Walton County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Walton County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Walton County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Walton County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Walton County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Walton County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Walton County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Walton County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Walton County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Walton County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Walton County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Walton County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Walton County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Washington County,addresses,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Washington County,assessor,partial,Distribution index lead. Confirm currency and use.
+FL Washington County,contours,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Washington County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Washington County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Washington County,historical imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Washington County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Washington County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Washington County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Washington County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Washington County,parcels,partial,Distribution index lead. Confirm currency and use.
+FL Washington County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Washington County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+FL Washington County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
 Fairfield,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
 Fairfield,assessor,partial,Verify local terms and currency. South Carolina parcel data — Check field population and tax year.
 Fairfield,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
