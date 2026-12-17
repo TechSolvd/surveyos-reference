@@ -56,3 +56,42 @@ class CatalogTests(unittest.TestCase):
     def test_review_documents(self):
         for report in ('review-state','review-federal','review-midlands','review-upstate','review-catalog','first-round'):
             self.assertTrue((catalog.ROOT/'reports'/(report+'.md')).is_file())
+
+    def test_followup(self):
+        self.assertEqual(self.query("""select region,count(*) from
+            (select distinct area,topic,region from topic_followup) group by region order by region"""),
+            [('Lowcountry',102),('Midlands',96),('Pee Dee',122),('Upstate',68)])
+        self.assertFalse(self.query("""select id from investigations except select investigation from
+            method_investigations except select investigation from topic_investigations"""))
+        self.assertFalse(self.query("""select method from access_followup where original_access<>current_access
+          except select method from verification_history where id>504"""))
+        self.assertFalse(self.query("""select 1 from method_investigations x join investigations j on j.id=x.investigation
+          join inventory i using(method) where i.area<>j.area"""))
+        self.assertFalse(self.query("""select method from inventory where protocol='Interactive ZIP'
+          and (pagination is not null or page_limit is not null)"""))
+        self.assertFalse(self.query("""select 1 from access_methods group by dataset,provider,lower(trim(endpoint)),access
+          having count(*)>1"""))
+        self.assertEqual(self.query("select automation,redistribution from rights_matrix where method=352"),
+                         [('PROHIBITED','PROHIBITED')])
+        self.assertEqual(self.query("select database_storage,attribution from rights_matrix where method=347"),
+                         [('PERMITTED','REQUIRED')])
+        self.assertFalse(self.query("""select * from scoped_retrieval where method=352 or access in
+            ('RESTRICTED','UNKNOWN','VIEW_ONLY','UNAVAILABLE')"""))
+        self.assertFalse(self.query("""select 1 from county_reference_routes r join lidar_indexes l
+          on l.method=r.method where not exists (select 1 from lidar_indexes s where
+          s.method=r.method and s.county=r.county)"""))
+        self.assertFalse(self.query("""select 1 from intake_methods m join access_methods a on a.id=m.method
+          join verification_history h on h.id=m.last_observation where h.method<>m.method"""))
+
+    def test_upgrade_preserves_history(self):
+        import hashlib
+        import json
+        fingerprints = json.loads((catalog.ROOT/'tests'/'baseline.json').read_text())
+        for statement, expected in fingerprints.items():
+            rows = self.query(statement)
+            self.assertEqual(hashlib.sha256(json.dumps(rows).encode()).hexdigest(),expected,statement)
+        db = sqlite3.connect(':memory:')
+        self.addCleanup(db.close)
+        for migration in sorted((catalog.ROOT/'migrations').glob('*.sql')):
+            db.executescript(migration.read_text())
+        self.assertEqual(db.execute('pragma user_version').fetchone()[0],2)

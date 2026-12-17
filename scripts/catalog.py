@@ -10,6 +10,14 @@ ROOT = Path(__file__).resolve().parents[1]
 DB = ROOT / 'catalog/reference-catalog.sqlite3'
 OUT = ROOT / 'exports'
 VIEWS = {
+    'access-followup': 'access_followup',
+    'topic-followup': 'topic_followup',
+    'rights': 'rights_matrix',
+    'technical-checks': 'technical_checks',
+    'acquisition-decisions': 'acquisition_decisions',
+    'scoped-retrieval': 'scoped_retrieval',
+    'lidar-access': 'lidar_access',
+    'method-changes': 'method_changes',
     'datasets': 'inventory',
     'county-availability': 'field_inventory',
     'parcel-access': 'parcel_comparison',
@@ -77,7 +85,7 @@ def validate(db):
         return db.execute(sql).fetchall()
     require(rows('pragma integrity_check') == [('ok',)], 'integrity')
     require(rows('pragma foreign_keys') == [(1,)] and not rows('pragma foreign_key_check'), 'references')
-    require(rows('pragma user_version') == [(1,)], 'migration version')
+    require(rows('pragma user_version') == [(2,)], 'migration version')
     require(rows('select count(*) from inventory') == rows('select count(*) from access_methods'), 'incomplete joins')
     require(not rows('select id from datasets except select dataset from inventory'), 'unrepresented dataset')
     require(not rows("select * from inventory where trim(title)='' or trim(owner)='' or trim(terms)='' or date(checked) is null or url not like 'http%://%'"), 'metadata')
@@ -85,6 +93,13 @@ def validate(db):
     require(not rows('select method from paid_datasets except select method from verification_history join pricing on verification=verification_history.id'), 'pricing')
     require(not rows('select dataset from alternative_reviews except select original from alternatives'), 'alternatives')
     require(not rows("select * from automated_loader_candidates where endpoint='' or access in ('UNKNOWN','VIEW_ONLY','RESTRICTED')"), 'automation')
+    require(rows('select count(*) from rights_matrix') == rows('select count(*) from access_methods'), 'permission coverage')
+    require(not rows('select policy from permissions group by policy having count(*)<>7'), 'permission dimensions')
+    require(not rows("select method from scoped_retrieval where automation not in ('PERMITTED','CONDITIONAL') or endpoint=''"), 'retrieval authorization')
+    require(rows('select count(distinct method) from access_followup') == [(160,)], 'baseline access')
+    require(not rows('select * from access_followup where finding is null'), 'missing method research')
+    require(not rows('select * from topic_followup where finding is null'), 'missing topic research')
+    require(rows('select count(*) from lidar_access') == rows('select count(*) from flights'), 'flight links')
     require(rows('select count(*) from region_jurisdictions') == [(46,)], 'county count')
     require(rows('select count(*) from research_status') == [(644,)], 'county checklist')
     require(not rows('select county from region_jurisdictions except select county from flights'), 'flight index')

@@ -1,6 +1,6 @@
 # SurveyOS reference research
 
-Independent, offline research for small survey practices. Start with the [round-one report](reports/first-round.md) and [research rules](research/methodology.md). Scope ends at federal sources and South Carolina. This repository contains no downloaded geospatial holdings or production acquisition code.
+Independent, offline research for small survey practices. Start with the [verification report](reports/verification.md) and [research rules](research/methodology.md). Scope ends at federal sources and South Carolina. This repository contains no downloaded geospatial holdings or production acquisition code.
 
 The [SQLite catalog](catalog/reference-catalog.sqlite3) is the working record. Use [county availability](exports/county-availability.csv) for local leads, [regional options](exports/regional-options.csv) for broader candidates and [parcel comparisons](exports/parcel-access.csv) for cost and access. Blank values represent unanswered questions. Read the entire price basis and underlying observation before using any amount.
 
@@ -31,12 +31,12 @@ WHERE i.owner='ReportAll';
 SELECT county,year,quality,dem_ft,contour_ft FROM flights WHERE county='Aiken';
 ```
 
-## Publication status
+## Verification pass
 
-This is a local branch prepared for a consolidated research pull request. GitHub was unreachable from the shell. The GitHub connector returned 404 for the target and provides no repository creation operation. No GitHub state is confirmed. Python scripts/github.py in preview mode prints ten milestones with one issue per milestone. Its explicit `--apply --create` mode requests a new private repository, and `--apply` alone checks an existing private target before creating missing issues and milestones. No helper pushes branches. Publish bootstrap main first, verify main as default, then publish the research branch. Reference actual issue numbers with closing keywords for delivered scope only. Future states remain deferred.
+The first-round inventory in reports/first-round.md is a dated intermediate snapshot. The current report is [verification.md](reports/verification.md). Start with [the rights matrix](exports/rights.csv), [retrieval decisions](exports/acquisition-decisions.csv), [original access questions](exports/access-followup.csv), [local research log](exports/topic-followup.csv) and [county flight links](exports/lidar-access.csv). Join using method IDs. Methods 1–495 retain their identities. A new delivery channel can refer to an existing dataset.
 
-Local commits use a separate short-lived research SSH key because the configured 1Password signing agent was unavailable. The public key is in .github/research-signers. This documents continuity within this workspace and carries no GitHub account identity. Verify locally with
+Migration 002 extends the original database. The committed data snapshot includes the intake ledgers taken before integration. Do not apply the current data export over a populated catalog. The rebuild command restores to a new file for comparison. tests/baseline.json fingerprints the accepted data rows and identifiers, independently of the file page layout. The current rights view uses the last policy assignment and rights_history preserves earlier assignments. The [methodology](research/methodology.md) describes review limits.
 
-```sh
-git -c gpg.ssh.program=/usr/bin/ssh-keygen -c gpg.ssh.allowedSignersFile="$PWD/.github/research-signers" verify-commit HEAD
-```
+## Publication
+
+The accepted bundle contains the original research signatures. Keep it separately. The staged follow-up and [host instructions](reports/publication.md) prepare a newly signed history on the authorized host. No temporary signing key is needed. The public research key retained as provenance cannot sign the publication.

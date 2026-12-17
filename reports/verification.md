@@ -1,0 +1,41 @@
+# Federal and South Carolina verification report
+
+**17 December 2026 · Research pass concluded with documented uncertainties. Host publication pending.**
+
+All 160 original unknown access methods and all 164 unmatched priority-region topics received a documented investigation. The remaining 224 unmatched topics in South Carolina also received a research pass. Investigation counts describe evidence reviewed. They do not certify availability. The [earlier report](first-round.md) remains an intermediate snapshot.
+
+## Results and limits
+
+The catalog now covers 533 logical datasets and 625 methods, with 468 evidence URLs, 869 verification observations and 190 pricing records. The 495 existing method IDs still point to their original datasets. The [change ledger](../exports/method-changes.csv) records corrected providers and classifications. Prior evidence and prices remain intact.
+
+| Region | Counties | Originally unmatched topics | New local leads | Still lack a specific local method |
+|---|---:|---:|---:|---:|
+| Upstate | 11 | 68 | 7 | 61 |
+| Midlands | 12 | 96 | 15 | 81 |
+| Pee Dee | 12 | 122 | 16 | 106 |
+| Lowcountry | 11 | 102 | 8 | 94 |
+| Total | 46 | 388 | 46 | 342 |
+
+Use the [topic investigations](../exports/topic-followup.csv) to distinguish a missing county release from an available federal or state route. Local control, lidar and imagery gaps persist even when the site has a useful broader alternative. All 644 county checks remain open or partial at the local level. A vendor map or recorder referral still requires project-level verification.
+
+Of the original 160 methods, 12 changed classification. These comprise USGS 3DHP, Calhoun and three Lancaster subscription records, two Edgefield registration searches and five viewing channels in Hampton, Aiken, Chesterfield and Sumter. The other 148 remain unknown. New channels added 23 more unknowns for a current total of 171. [Access follow-up](../exports/access-followup.csv) gives the evidence behind each original decision. Of all methods, 378 lack a separate endpoint. Some are paper orders or human searches. Others require further link discovery.
+
+## Acquisition priorities for a small firm
+
+1. **Locate the parcel and original evidence.** Use the [Greenville extent export](https://www.gcgis.org/ExportableLayers.html) or the relevant county search for the parcel ID and assessor lead. Its 5,000-feature cap applies to visible layers in the interactive tool. [York](https://www.yorkcountysc.gov/239/GIS-Data-Download) distributes CAMA separately and offers imagery by tile back to 1970. Keep the parcel-to-assessment join and verification date. Consult the deed, plat, amendments, easements and monuments before relying on any mapped line. [Edgefield](https://www.edgefieldclerkofcourt.org/register-of-deeds) confirms a free search account. Copy charges remain separate.
+2. **Prioritize control discovery and project-scale elevation.** [NGS Data Explorer](https://www.ngs.noaa.gov/web_services/data-explorer.shtml) supports PID, radius and bounds searches. A full 500-result geographic response may be truncated. Return to the current datasheet, station log and recovery. [SCDNR](https://www.dnr.sc.gov/GIS/lidar.html) links 56 county flight entries to 48 distinct NOAA indexes. Of these, 43 indexes serving 51 flight entries explicitly recommend download managers. Five entries remain unconfirmed, covering Aiken 2006, Barnwell 2012, Clarendon 2008, Dillon 2008 and Marion 2008. [Anderson](https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/4823/index.html) has conflicting 2006 and 2007 labels. [Dorchester](https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/5106/index.html) needs confirmation for both flight portions. Check datum realization, geoid and actual tile footprint in the [flight comparison](../exports/lidar-access.csv). Never pay for county terrain until these alternatives have been checked.
+3. **Use imagery by vintage.** [USDA](https://www.fpacbc.usda.gov/geospatial-services/customer-services) identifies USDA-acquired photography as public domain. That finding excludes other sources merely hosted on a federal portal. [EarthExplorer M2M](https://m2m.cr.usgs.gov/) offers programmatic discovery with [application tokens](https://www.usgs.gov/media/files/m2m-application-token-documentation). Login and asset ordering were not tested. Use RFA RGB and NIR only for display. Check coverage before assuming a newer mosaic exists.
+4. **Screen flood, drainage and corridor risk.** [NFHL layer 28](https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28) exposes hazard zones. Check the effective panel, floodway, study profiles, BFE and changes for the site. [USACE](https://levees.sec.usace.army.mil/data-services/services/) permits selected exports. [SCDOT plans](https://falcon.scdot.org/falconwebv4/default.aspx?cmd=logon&hiddenLogon=1) support research. Obtain and reconcile the recorded acquisition documents before using a right-of-way line. [Darlington planning](https://darcosc.com/departments/planning/index.php) is a local lead for acquisitions and drainage easements.
+5. **Buy only after checking the deliverable license.** [Pickens](https://cms5.revize.com/revize/pickenscountysc/document_center/Departments/Gis/Pickensdatadissemination%281%29.pdf#page=3) lists historical parcel and CAMA products at USD 60 each, subject to commercial restrictions. Kershaw's older prices remain provisional. [TitleSearcher](https://titlesearcher.com/pricingpage.php) lists USD 45 monthly primary and USD 20 additional county access for the researched tiers. A separate USD 2 image route requires a USD 5 starting deposit. Never add a subscription once per document type.
+
+## Automation and commercial decisions
+
+The [technical inventory](../exports/loader-candidates.csv) has 75 repeatable methods versus 19 initially. Forty-three are separate NOAA project indexes with a common download pattern. This is not a count of independent systems. Of 75, [67 have support for their specified scope](../exports/scoped-retrieval.csv). The remaining eight need permission checks for four FEMA routes, three Census archives and the NGS state ZIP. The 67 include conditional and credentialed access. Only seven also carry affirmative internal commercial and storage decisions. Recheck each intended output, particularly commercial licensing, before acquisition.
+
+[Technical checks](../exports/technical-checks.csv) include 113 directory or documentation checks, four official JSON samples and 37 inconclusive browser results. No county feature extraction, full geospatial download, payment, login or external inquiry occurred. ArcGIS pagination and record ceilings are technical evidence only. Some directories were visible only through cached browser results. Portal shells, service availability and programmatic grants remain separate questions.
+
+The [seven-dimensional matrix](../exports/rights.csv) leaves 542 internal commercial decisions and 546 automation decisions unknown. [ReportAll](https://reportallusa.com/store/south-carolina) matched all 46 county offers, USD 10,350 separately versus USD 5,000 statewide with six months of access and updates. [Store terms](https://reportallusa.com/terms-of-service) bar automation and redistribution. [Regrid](https://app.regrid.com/orders/cart) permits internal tools and protected customer map display under its one-year store license with explicit credit and deletion or cessation obligations. Its SC price remains unknown. Do not import API terms into a store purchase. See the [independent comparison](independent-commercial.md).
+
+## Controls and handoff
+
+[Authority and permissions](independent-access.md), [coverage](independent-coverage.md), [regional checks](independent-regions.md) and [database review](independent-database.md) describe independent samples and the pre-correction audit. The final revision restored missing coordinate realizations, corrected the Berkeley index check, linked Columbia context, preserved original provider names and separated ZIP selection from response ceilings. Offline tests verify baseline hashes, relationships, schema replay and deterministic exports. See [publication instructions](publication.md) for the remaining trusted-host step. No production code or later-state research is included.
