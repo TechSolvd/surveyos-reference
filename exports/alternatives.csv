@@ -40,6 +40,7 @@ Anderson County GIS,Tabular Tax Data,ReportAll,South Carolina Parcel Data,Check 
 Anderson County GIS,Tax Districts,US Census Bureau,TIGER/Line Shapefiles 2025,Administrative context only. Cannot substitute for tax levy districts.
 Anderson County GIS,Zoning,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
 Anderson County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Arlington County GIS Mapping Center,Plat maps,Bureau of Land Management,General Land Office Records,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
 Bamberg County government,Parcel & GIS Maps,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
 Bamberg County government,Parcel & GIS Maps,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Bamberg County land records office,Real estate records,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
@@ -95,10 +96,18 @@ Chester County land records office,Deeds,SC Department of Environmental Services
 Chester County land records office,Office deed copies,SC Department of Environmental Services,County Plat or Deed,"Partial alternative. Check product type, scope, terms, authority and dates separately."
 Chester County land records office,Plats,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
 Chesterfield County GIS,Aerial maps,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,View only. No print right inferred.
+Chesterfield County GIS,Parcels,ReportAll,VA parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 Chesterfield County GIS,Tax maps,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
 Chesterfield County GIS,Tax maps,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Chesterfield County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
 Chesterfield County Register of Deeds,Recorded instrument copies,SC Department of Environmental Services,County Plat or Deed,"Partial alternative. Check product type, scope, terms, authority and dates separately."
+City of Richmond Department of Public Works,Aerial photo custom map,USDA,National Agriculture Imagery Program (NAIP),"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+City of Richmond Department of Public Works,Parcel boundary custom map,Bureau of Land Management,General Land Office Records,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+City of Richmond Department of Public Works,Parcel boundary custom map,ReportAll,VA parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
+City of Richmond Department of Public Works,Two-foot contour custom map,USGS,3DEP Lidar Point Cloud,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+City of Virginia Beach GIS,Parcels,ReportAll,VA parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
+City of Virginia Beach GIS,Recorded Parcel Line,ReportAll,VA parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
+City of Virginia Beach GIS,Recorded Parcels,ReportAll,VA parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 Clarendon County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
 Cobb County GIS,Address Point Data,US Department of Transportation,National Address Database,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
 Cobb County GIS,Countywide Mosaic,USDA,National Agriculture Imagery Program (NAIP),"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
@@ -153,6 +162,7 @@ Edgefield County government,Property information search,Regrid,South Carolina pa
 Edgefield County government,Property information search,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Edgefield County land records office,Deeds,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
 Edgefield County land records office,Plats,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Fairfax Circuit Court,Land records images,Bureau of Land Management,General Land Office Records,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
 Fairfield County government,Fairfield County Road Inventory,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
 Fairfield County government,Fairfield County Zoning Map,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
 Fairfield County government,Land transactions and liens,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
@@ -253,6 +263,11 @@ Hampton County government,Parcel inventory,Regrid,South Carolina parcel data,Lic
 Hampton County government,Parcel inventory,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Hampton County land records office,Deeds,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
 Hampton County land records office,Plats and surveys,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Henrico County GIS,Digital Utilities Map,US Census Bureau,TIGER/Line All Roads 2025,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Henrico County GIS,Geodetic Control Network,NOAA National Geodetic Survey,Survey Marks and Datasheets,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Henrico County GIS,Parcel Polygon Layers,Bureau of Land Management,General Land Office Records,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Henrico County GIS,Parcel Polygon Layers,ReportAll,VA parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
+Henrico County GIS,Planimetric Base Map and Topo,USGS,3DEP Lidar Point Cloud,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
 Hillsborough County Clerk of Court,Official Records Web Subscription Service,Bureau of Land Management,General Land Office Records,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
 Hillsborough County Property Appraiser,Parcel spreadsheet,ReportAll,FL parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 Hillsborough County Property Appraiser,Parcels,ReportAll,FL parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
@@ -338,6 +353,10 @@ Lexington County government,Zoning,Regrid,South Carolina parcel data,Partial sta
 Lexington County land records office,Deed copies,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
 Lexington County land records office,Deed index,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
 Lexington County land records office,Plats,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Loudoun County Mapping and GIS,Custom Digital Data,US Census Bureau,TIGER/Line Shapefiles 2025,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Loudoun County Mapping and GIS,Four-foot topography,USGS,3DEP Lidar Point Cloud,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Loudoun County Mapping and GIS,Orthophotography,USDA,National Agriculture Imagery Program (NAIP),"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Loudoun County Mapping and GIS,Standard Digital Data,US Census Bureau,TIGER/Line Shapefiles 2025,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
 Marion County Clerk of Court,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
 Marlboro County Clerk of Court,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
 McCormick County Clerk of Court,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
@@ -435,11 +454,21 @@ ReportAll,NC parcel data,NC Center for Geographic Information and Analysis,NC On
 ReportAll,NC parcel data,NC Center for Geographic Information and Analysis,NC OneMap Parcels (pts),Local or state research lead. Compare license and vintage. No title determination.
 ReportAll,NC parcel data,New Hanover County GIS,Find a Parcel,Local or state research lead. Compare license and vintage. No title determination.
 ReportAll,NC parcel data,Wake County GIS and Raleigh GIS,iMAPS parcel information,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,Rappahannock County parcel data,Bureau of Land Management,General Land Office Records,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+ReportAll,Rappahannock County parcel data,Regrid,Rappahannock County parcel data,Older vintage and different count. No equivalence inferred.
 ReportAll,TN parcel data,Hamilton County GIS,Assessor Yearly Tax Maps,Local or state research lead. Compare license and vintage. No title determination.
 ReportAll,TN parcel data,Hamilton County GIS,Public parcel web applications,Local or state research lead. Compare license and vintage. No title determination.
 ReportAll,TN parcel data,Metro Nashville Planning Department,"Cadastral parcels, lots and subdivisions",Local or state research lead. Compare license and vintage. No title determination.
 ReportAll,TN parcel data,Metro Nashville Planning Department,Metro Maps parcel lookup,Local or state research lead. Compare license and vintage. No title determination.
 ReportAll,TN parcel data,Tennessee Comptroller of the Treasury,Parcel Data,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,VA parcel data,Chesterfield County GIS,Parcels,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,VA parcel data,City of Richmond Department of Public Works,Parcel boundary custom map,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,VA parcel data,City of Virginia Beach GIS,Parcels,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,VA parcel data,City of Virginia Beach GIS,Recorded Parcel Line,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,VA parcel data,City of Virginia Beach GIS,Recorded Parcels,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,VA parcel data,Henrico County GIS,Parcel Polygon Layers,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,VA parcel data,Virginia Geographic Information Network,Virginia Parcels,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,VA parcel data,Virginia Geographic Information Network,Virginia Parcels: Local Schema Tables,Local or state research lead. Compare license and vintage. No title determination.
 Richland County government,Addresses,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
 Richland County government,Contours 2 or 10 ft,SC Department of Natural Resources,County Contours,"Partial alternative. Check product type, scope, terms, authority and dates separately."
 Richland County government,DEM 15 ft,SC Department of Natural Resources,County DEM,"Partial alternative. Check product type, scope, terms, authority and dates separately."
@@ -508,6 +537,11 @@ Union County GIS,Street Centerlines with Address Ranges,US Census Bureau,TIGER/L
 Union County GIS,Tax Parcel lines with ownership information,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
 Union County GIS,Tax Parcel lines with ownership information,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Union County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Virginia Circuit Court Clerks,Secure Remote Access land records images,Bureau of Land Management,General Land Office Records,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Virginia Geographic Information Network,Virginia Parcels,Regrid,Rappahannock County parcel data,Rappahannock only. Validate vintage before selecting.
+Virginia Geographic Information Network,Virginia Parcels,ReportAll,Rappahannock County parcel data,Rappahannock only. Requires quote.
+Virginia Geographic Information Network,Virginia Parcels,ReportAll,VA parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
+Virginia Geographic Information Network,Virginia Parcels: Local Schema Tables,ReportAll,VA parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 WTH Technology,Clarendon County Parcels,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
 WTH Technology,Clarendon County Parcels,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 WTH Technology,Clarendon County Roads,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.

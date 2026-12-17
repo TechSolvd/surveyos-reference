@@ -52,3 +52,11 @@ Federal and South Carolina work merged in [PR 11](https://github.com/TechSolvd/s
 [Georgia research and review](reports/review-ga.md)
 
 [Florida research and review](reports/review-fl.md)
+
+## Acquisition priorities after the six-state inventory
+
+Reuse federal control, elevation and flood sources. For parcel research start with NC OneMap packages, Florida DOR files and Virginia VGIN downloads. Compare local vintages before joining assessment attributes. Use manual county requests for Tennessee and clerk or assessor lookups for Georgia. Review the South Carolina report for regional choices. Check the applicable license, service rules and original records before client work. Treat tax maps as context only.
+
+The five extensions cover 554 county equivalents at inventory depth. Their 14-topic checklists have 6,093 open and 1,663 partial entries. Open means no matched local lead in this inventory. State and federal alternatives may still apply. Partial includes directory and file listings. Local pricing, permitted uses, availability and record currency need separate confirmation. The original South Carolina scope remains in its own county views.
+
+[Virginia research and review](reports/review-va.md)

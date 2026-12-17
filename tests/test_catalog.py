@@ -106,7 +106,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_local_route_evidence(self):
         for state, topic, expected in [('TN', 'parcels', 86), ('GA', 'assessor', 159),
-                                       ('GA', 'plats', 159), ('FL', 'parcels', 67)]:
+                                       ('GA', 'plats', 159), ('FL', 'parcels', 67), ('VA', 'parcels', 132)]:
             count = self.db.execute("""select count(distinct geoid) from jurisdiction_routes
                 where state=? and topic=? and result like 'LISTED%'""", (state, topic)).fetchone()[0]
             self.assertEqual(count, expected)
