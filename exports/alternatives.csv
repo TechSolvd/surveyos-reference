@@ -108,6 +108,7 @@ Colleton County government,Parcel polygon,ReportAll,South Carolina Parcel Data,C
 Colleton County government,Street lines,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
 Colleton County land records office,Pre-August 1986 deed books,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
 Colleton County land records office,Pre-August 1986 deed indices,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Dare County Tax Department,County Parcel Data,ReportAll,NC parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 Darlington County GIS,Assessor Data,Regrid,South Carolina parcel data,Check field population and tax year.
 Darlington County GIS,Assessor Data,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Darlington County GIS,Darlington County Parcel Viewer,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
@@ -135,6 +136,9 @@ Dorchester County government,Subdivisions,SC Department of Environmental Service
 Dorchester County government,Tax Districts,US Census Bureau,TIGER/Line Shapefiles 2025,Administrative context only. Cannot substitute for tax levy districts.
 Dorchester County government,Zoning,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
 Dorchester County land records office,Property Deed Search,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Durham City and County GIS,Customized GIS services,US Census Bureau,TIGER/Line Shapefiles 2025,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Durham City and County GIS,Digital Data Layers,US Census Bureau,TIGER/Line Shapefiles 2025,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Durham City and County GIS,Parcel Information,ReportAll,NC parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 Edgefield County government,Property information search,Regrid,South Carolina parcel data,Check field population and tax year.
 Edgefield County government,Property information search,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Edgefield County land records office,Deeds,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
@@ -296,6 +300,14 @@ McCormick County Clerk of Court,Recorded deeds and plat research,SC Department o
 McCormick County GIS,Parcels,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
 McCormick County GIS,Parcels,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 McCormick County GIS,Roads,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Mecklenburg County GIS,Open Mapping datasets,US Census Bureau,TIGER/Line Shapefiles 2025,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Mecklenburg County GIS,Tax Parcel Ownership Data,ReportAll,NC parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
+NC Center for Geographic Information and Analysis,NC OneMap Parcels,ReportAll,NC parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
+NC Center for Geographic Information and Analysis,NC OneMap Parcels (pts),ReportAll,NC parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
+NC Geodetic Survey,RTK service login,NOAA National Geodetic Survey,Survey Marks and Datasheets,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+NC Natural Heritage Program,Natural Heritage Element Occurrence records,US Fish and Wildlife Service,National Wetlands Inventory,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+NC Natural Heritage Program,Project Review,US Fish and Wildlife Service,National Wetlands Inventory,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+New Hanover County GIS,Find a Parcel,ReportAll,NC parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 Newberry County government,GIS parcel layer,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
 Newberry County government,GIS parcel layer,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Newberry County government,Property Lookup,Regrid,South Carolina parcel data,Check field population and tax year.
@@ -350,6 +362,13 @@ PublicGIS,Lee County Parcel map,ReportAll,South Carolina Parcel Data,Check count
 PublicGIS,Marlboro County Parcel map,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
 PublicGIS,Marlboro County Parcel map,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Regrid,Allendale County parcel data sample,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+ReportAll,NC parcel data,Dare County Tax Department,County Parcel Data,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,NC parcel data,Durham City and County GIS,Parcel Information,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,NC parcel data,Mecklenburg County GIS,Tax Parcel Ownership Data,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,NC parcel data,NC Center for Geographic Information and Analysis,NC OneMap Parcels,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,NC parcel data,NC Center for Geographic Information and Analysis,NC OneMap Parcels (pts),Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,NC parcel data,New Hanover County GIS,Find a Parcel,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,NC parcel data,Wake County GIS and Raleigh GIS,iMAPS parcel information,Local or state research lead. Compare license and vintage. No title determination.
 Richland County government,Addresses,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
 Richland County government,Contours 2 or 10 ft,SC Department of Natural Resources,County Contours,"Partial alternative. Check product type, scope, terms, authority and dates separately."
 Richland County government,DEM 15 ft,SC Department of Natural Resources,County DEM,"Partial alternative. Check product type, scope, terms, authority and dates separately."
@@ -425,6 +444,7 @@ WTH Technology,Marion County Roads,US Census Bureau,TIGER/Line All Roads 2025,Ce
 WTH Technology,Williamsburg County Parcels,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
 WTH Technology,Williamsburg County Parcels,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 WTH Technology,Williamsburg County Roads,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Wake County GIS and Raleigh GIS,iMAPS parcel information,ReportAll,NC parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 Williamsburg County Clerk of Court,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
 York County government,1ft contours,SC Department of Natural Resources,County Contours,"Check project extent, vintage and suitability."
 York County government,CAMA Data,Regrid,South Carolina parcel data,Check field population and tax year.

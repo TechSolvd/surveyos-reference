@@ -1,6 +1,6 @@
 # SurveyOS reference research
 
-Independent, offline research for small survey practices. Start with the [verification report](reports/verification.md) and [research rules](research/methodology.md). Scope ends at federal sources and South Carolina. This repository contains no downloaded geospatial holdings or production acquisition code.
+Independent, offline research for small survey practices. Start with the [verification report](reports/verification.md) and [research rules](research/methodology.md). The federal and South Carolina baseline remains available alongside each subsequent state review. This repository contains no downloaded geospatial holdings or production acquisition code.
 
 The [SQLite catalog](catalog/reference-catalog.sqlite3) is the working record. Use [county availability](exports/county-availability.csv) for local leads, [regional options](exports/regional-options.csv) for broader candidates and [parcel comparisons](exports/parcel-access.csv) for cost and access. Blank values represent unanswered questions. Read the entire price basis and underlying observation before using any amount.
 
@@ -37,6 +37,12 @@ The first-round inventory in reports/first-round.md is a dated intermediate snap
 
 Migration 002 extends the original database. The committed data snapshot includes the intake ledgers taken before integration. Do not apply the current data export over a populated catalog. The rebuild command restores to a new file for comparison. tests/baseline.json fingerprints the accepted data rows and identifiers, independently of the file page layout. The current rights view uses the last policy assignment and rights_history preserves earlier assignments. The [methodology](research/methodology.md) describes review limits.
 
+## State extensions
+
+Use [state inventory](exports/state-inventory.csv) with [locality checklist](exports/local-checklist.csv) and [distribution routes](exports/jurisdiction-routes.csv). State-prefixed jurisdiction IDs and Census GEOIDs avoid county name collisions. Legacy county and regional views remain South Carolina reports. National sources remain under US. Route metadata is evidence about a listing, without a representation that each underlying file is current or licensed for replication. Do not use a failed legacy endpoint when an official alternative exists.
+
+[North Carolina review](reports/review-nc.md) covers the state inventory and sampling limits.
+
 ## Publication
 
-The accepted bundle contains the original research signatures. Keep it separately. The staged follow-up and [host instructions](reports/publication.md) prepare a newly signed history on the authorized host. No temporary signing key is needed. The public research key retained as provenance cannot sign the publication.
+Federal and South Carolina work merged in [PR 11](https://github.com/TechSolvd/surveyos-reference/pull/11). The initial bootstrap helpers and publication report are historical. Use signed topic branches and issue-closing PRs for later work. The private organization plan refused native rulesets and branch protection. Verify signatures, Actions results, base revision and resulting tree before integration.
