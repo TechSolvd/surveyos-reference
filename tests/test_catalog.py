@@ -94,4 +94,12 @@ class CatalogTests(unittest.TestCase):
         self.addCleanup(db.close)
         for migration in sorted((catalog.ROOT/'migrations').glob('*.sql')):
             db.executescript(migration.read_text())
-        self.assertEqual(db.execute('pragma user_version').fetchone()[0],2)
+        self.assertEqual(db.execute('pragma user_version').fetchone()[0],3)
+
+    def test_state_extensions(self):
+        for state,count in self.query('select state,expected_localities from state_rounds'):
+            self.assertEqual(self.db.execute('select count(*) from local_checklist where state=?',(state,)).fetchone()[0],count*14)
+            self.assertTrue((catalog.ROOT/'reports'/('review-'+state.lower()+'.md')).exists())
+        self.assertFalse(self.query("select * from jurisdiction_routes where endpoint like '%continuation-token=%'"))
+        self.assertEqual(self.query("""select count(distinct geoid) from jurisdiction_routes
+           where state='NC' and topic='parcels' and result like 'LISTED%'"""),[(100,)])

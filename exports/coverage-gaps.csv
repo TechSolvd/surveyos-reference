@@ -489,6 +489,1406 @@ McCormick,parcels,partial,Verify local terms and currency. South Carolina parcel
 McCormick,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
 McCormick,roads,partial,Verify local terms and currency. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
 McCormick,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+NC Alamance County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Alamance County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alamance County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Alamance County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alamance County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alamance County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Alamance County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alamance County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alamance County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alamance County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alamance County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Alamance County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alamance County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alamance County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alexander County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Alexander County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alexander County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Alexander County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alexander County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alexander County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Alexander County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alexander County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alexander County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alexander County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alexander County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Alexander County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alexander County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alexander County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alleghany County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Alleghany County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alleghany County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Alleghany County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alleghany County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alleghany County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Alleghany County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alleghany County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alleghany County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alleghany County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alleghany County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Alleghany County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alleghany County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Alleghany County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Anson County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Anson County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Anson County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Anson County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Anson County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Anson County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Anson County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Anson County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Anson County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Anson County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Anson County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Anson County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Anson County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Anson County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Ashe County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Ashe County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Ashe County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Ashe County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Ashe County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Ashe County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Ashe County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Ashe County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Ashe County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Ashe County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Ashe County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Ashe County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Ashe County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Ashe County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Avery County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Avery County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Avery County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Avery County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Avery County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Avery County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Avery County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Avery County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Avery County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Avery County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Avery County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Avery County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Avery County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Avery County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Beaufort County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Beaufort County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Beaufort County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Beaufort County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Beaufort County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Beaufort County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Beaufort County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Beaufort County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Beaufort County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Beaufort County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Beaufort County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Beaufort County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Beaufort County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Beaufort County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Bertie County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Bertie County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Bertie County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Bertie County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Bertie County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Bertie County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Bertie County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Bertie County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Bertie County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Bertie County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Bertie County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Bertie County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Bertie County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Bertie County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Bladen County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Bladen County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Bladen County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Bladen County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Bladen County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Bladen County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Bladen County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Bladen County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Bladen County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Bladen County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Bladen County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Bladen County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Bladen County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Bladen County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Brunswick County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Brunswick County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Brunswick County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Brunswick County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Brunswick County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Brunswick County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Brunswick County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Brunswick County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Brunswick County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Brunswick County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Brunswick County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Brunswick County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Brunswick County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Brunswick County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Buncombe County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Buncombe County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Buncombe County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Buncombe County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Buncombe County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Buncombe County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Buncombe County,imagery,partial,"Local lead. Verify coverage, fee and use."
+NC Buncombe County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Buncombe County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Buncombe County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Buncombe County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Buncombe County,plats,partial,"Local lead. Verify coverage, fee and use."
+NC Buncombe County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Buncombe County,zoning,partial,"Local lead. Verify coverage, fee and use."
+NC Burke County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Burke County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Burke County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Burke County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Burke County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Burke County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Burke County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Burke County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Burke County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Burke County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Burke County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Burke County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Burke County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Burke County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cabarrus County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Cabarrus County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cabarrus County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Cabarrus County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cabarrus County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cabarrus County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Cabarrus County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cabarrus County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cabarrus County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cabarrus County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cabarrus County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Cabarrus County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cabarrus County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cabarrus County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Caldwell County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Caldwell County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Caldwell County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Caldwell County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Caldwell County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Caldwell County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Caldwell County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Caldwell County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Caldwell County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Caldwell County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Caldwell County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Caldwell County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Caldwell County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Caldwell County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Camden County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Camden County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Camden County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Camden County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Camden County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Camden County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Camden County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Camden County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Camden County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Camden County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Camden County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Camden County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Camden County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Camden County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Carteret County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Carteret County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Carteret County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Carteret County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Carteret County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Carteret County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Carteret County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Carteret County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Carteret County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Carteret County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Carteret County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Carteret County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Carteret County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Carteret County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Caswell County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Caswell County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Caswell County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Caswell County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Caswell County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Caswell County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Caswell County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Caswell County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Caswell County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Caswell County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Caswell County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Caswell County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Caswell County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Caswell County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Catawba County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Catawba County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Catawba County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Catawba County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Catawba County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Catawba County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Catawba County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Catawba County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Catawba County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Catawba County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Catawba County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Catawba County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Catawba County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Catawba County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Chatham County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Chatham County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Chatham County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Chatham County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Chatham County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Chatham County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Chatham County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Chatham County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Chatham County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Chatham County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Chatham County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Chatham County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Chatham County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Chatham County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cherokee County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Cherokee County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cherokee County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Cherokee County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cherokee County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cherokee County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Cherokee County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cherokee County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cherokee County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cherokee County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cherokee County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Cherokee County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cherokee County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cherokee County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Chowan County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Chowan County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Chowan County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Chowan County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Chowan County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Chowan County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Chowan County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Chowan County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Chowan County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Chowan County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Chowan County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Chowan County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Chowan County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Chowan County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Clay County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Clay County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Clay County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Clay County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Clay County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Clay County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Clay County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Clay County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Clay County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Clay County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Clay County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Clay County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Clay County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Clay County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cleveland County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Cleveland County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cleveland County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Cleveland County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cleveland County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cleveland County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Cleveland County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cleveland County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cleveland County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cleveland County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cleveland County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Cleveland County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cleveland County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cleveland County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Columbus County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Columbus County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Columbus County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Columbus County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Columbus County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Columbus County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Columbus County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Columbus County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Columbus County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Columbus County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Columbus County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Columbus County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Columbus County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Columbus County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Craven County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Craven County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Craven County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Craven County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Craven County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Craven County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Craven County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Craven County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Craven County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Craven County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Craven County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Craven County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Craven County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Craven County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cumberland County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Cumberland County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cumberland County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Cumberland County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cumberland County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cumberland County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Cumberland County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cumberland County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cumberland County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cumberland County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cumberland County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Cumberland County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cumberland County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Cumberland County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Currituck County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Currituck County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Currituck County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Currituck County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Currituck County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Currituck County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Currituck County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Currituck County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Currituck County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Currituck County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Currituck County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Currituck County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Currituck County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Currituck County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Dare County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Dare County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Dare County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Dare County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Dare County,deeds,partial,"Local lead. Verify coverage, fee and use."
+NC Dare County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Dare County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Dare County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Dare County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Dare County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Dare County,parcels,partial,"Local lead. Verify coverage, fee and use."
+NC Dare County,plats,partial,"Local lead. Verify coverage, fee and use."
+NC Dare County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Dare County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Davidson County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Davidson County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Davidson County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Davidson County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Davidson County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Davidson County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Davidson County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Davidson County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Davidson County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Davidson County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Davidson County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Davidson County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Davidson County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Davidson County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Davie County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Davie County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Davie County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Davie County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Davie County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Davie County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Davie County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Davie County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Davie County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Davie County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Davie County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Davie County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Davie County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Davie County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Duplin County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Duplin County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Duplin County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Duplin County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Duplin County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Duplin County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Duplin County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Duplin County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Duplin County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Duplin County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Duplin County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Duplin County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Duplin County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Duplin County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Durham County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Durham County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Durham County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Durham County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Durham County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Durham County,historical imagery,partial,"Local lead. Verify coverage, fee and use."
+NC Durham County,imagery,partial,"Local lead. Verify coverage, fee and use."
+NC Durham County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Durham County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Durham County,other,partial,"Local lead. Verify coverage, fee and use."
+NC Durham County,parcels,partial,"Local lead. Verify coverage, fee and use."
+NC Durham County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Durham County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Durham County,zoning,partial,"Local lead. Verify coverage, fee and use."
+NC Edgecombe County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Edgecombe County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Edgecombe County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Edgecombe County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Edgecombe County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Edgecombe County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Edgecombe County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Edgecombe County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Edgecombe County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Edgecombe County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Edgecombe County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Edgecombe County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Edgecombe County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Edgecombe County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Forsyth County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Forsyth County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Forsyth County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Forsyth County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Forsyth County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Forsyth County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Forsyth County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Forsyth County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Forsyth County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Forsyth County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Forsyth County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Forsyth County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Forsyth County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Forsyth County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Franklin County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Franklin County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Franklin County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Franklin County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Franklin County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Franklin County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Franklin County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Franklin County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Franklin County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Franklin County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Franklin County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Franklin County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Franklin County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Franklin County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Gaston County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Gaston County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Gaston County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Gaston County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Gaston County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Gaston County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Gaston County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Gaston County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Gaston County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Gaston County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Gaston County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Gaston County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Gaston County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Gaston County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Gates County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Gates County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Gates County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Gates County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Gates County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Gates County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Gates County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Gates County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Gates County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Gates County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Gates County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Gates County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Gates County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Gates County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Graham County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Graham County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Graham County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Graham County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Graham County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Graham County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Graham County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Graham County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Graham County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Graham County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Graham County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Graham County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Graham County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Graham County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Granville County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Granville County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Granville County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Granville County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Granville County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Granville County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Granville County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Granville County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Granville County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Granville County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Granville County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Granville County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Granville County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Granville County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Greene County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Greene County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Greene County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Greene County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Greene County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Greene County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Greene County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Greene County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Greene County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Greene County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Greene County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Greene County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Greene County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Greene County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Guilford County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Guilford County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Guilford County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Guilford County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Guilford County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Guilford County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Guilford County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Guilford County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Guilford County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Guilford County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Guilford County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Guilford County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Guilford County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Guilford County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Halifax County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Halifax County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Halifax County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Halifax County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Halifax County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Halifax County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Halifax County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Halifax County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Halifax County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Halifax County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Halifax County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Halifax County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Halifax County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Halifax County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Harnett County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Harnett County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Harnett County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Harnett County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Harnett County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Harnett County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Harnett County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Harnett County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Harnett County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Harnett County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Harnett County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Harnett County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Harnett County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Harnett County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Haywood County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Haywood County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Haywood County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Haywood County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Haywood County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Haywood County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Haywood County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Haywood County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Haywood County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Haywood County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Haywood County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Haywood County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Haywood County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Haywood County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Henderson County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Henderson County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Henderson County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Henderson County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Henderson County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Henderson County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Henderson County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Henderson County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Henderson County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Henderson County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Henderson County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Henderson County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Henderson County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Henderson County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hertford County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Hertford County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hertford County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Hertford County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hertford County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hertford County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Hertford County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hertford County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hertford County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hertford County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hertford County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Hertford County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hertford County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hertford County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hoke County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Hoke County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hoke County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Hoke County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hoke County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hoke County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Hoke County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hoke County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hoke County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hoke County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hoke County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Hoke County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hoke County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hoke County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hyde County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Hyde County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hyde County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Hyde County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hyde County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hyde County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Hyde County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hyde County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hyde County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hyde County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hyde County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Hyde County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hyde County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Hyde County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Iredell County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Iredell County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Iredell County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Iredell County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Iredell County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Iredell County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Iredell County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Iredell County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Iredell County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Iredell County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Iredell County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Iredell County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Iredell County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Iredell County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Jackson County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Jackson County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Jackson County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Jackson County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Jackson County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Jackson County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Jackson County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Jackson County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Jackson County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Jackson County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Jackson County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Jackson County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Jackson County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Jackson County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Johnston County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Johnston County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Johnston County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Johnston County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Johnston County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Johnston County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Johnston County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Johnston County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Johnston County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Johnston County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Johnston County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Johnston County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Johnston County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Johnston County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Jones County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Jones County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Jones County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Jones County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Jones County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Jones County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Jones County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Jones County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Jones County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Jones County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Jones County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Jones County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Jones County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Jones County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lee County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Lee County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lee County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Lee County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lee County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lee County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Lee County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lee County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lee County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lee County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lee County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Lee County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lee County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lee County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lenoir County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Lenoir County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lenoir County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Lenoir County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lenoir County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lenoir County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Lenoir County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lenoir County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lenoir County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lenoir County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lenoir County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Lenoir County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lenoir County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lenoir County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lincoln County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Lincoln County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lincoln County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Lincoln County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lincoln County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lincoln County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Lincoln County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lincoln County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lincoln County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lincoln County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lincoln County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Lincoln County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lincoln County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Lincoln County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Macon County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Macon County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Macon County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Macon County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Macon County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Macon County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Macon County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Macon County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Macon County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Macon County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Macon County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Macon County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Macon County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Macon County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Madison County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Madison County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Madison County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Madison County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Madison County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Madison County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Madison County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Madison County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Madison County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Madison County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Madison County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Madison County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Madison County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Madison County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Martin County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Martin County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Martin County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Martin County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Martin County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Martin County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Martin County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Martin County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Martin County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Martin County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Martin County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Martin County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Martin County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Martin County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC McDowell County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC McDowell County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC McDowell County,contours,partial,Distribution index lead. Confirm currency and use.
+NC McDowell County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC McDowell County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC McDowell County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC McDowell County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC McDowell County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC McDowell County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC McDowell County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC McDowell County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC McDowell County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC McDowell County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC McDowell County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Mecklenburg County,addresses,partial,"Local lead. Verify coverage, fee and use."
+NC Mecklenburg County,assessor,partial,"Local lead. Verify coverage, fee and use."
+NC Mecklenburg County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Mecklenburg County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Mecklenburg County,deeds,partial,"Local lead. Verify coverage, fee and use."
+NC Mecklenburg County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Mecklenburg County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Mecklenburg County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Mecklenburg County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Mecklenburg County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Mecklenburg County,parcels,partial,"Local lead. Verify coverage, fee and use."
+NC Mecklenburg County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Mecklenburg County,roads,partial,"Local lead. Verify coverage, fee and use."
+NC Mecklenburg County,zoning,partial,"Local lead. Verify coverage, fee and use."
+NC Mitchell County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Mitchell County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Mitchell County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Mitchell County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Mitchell County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Mitchell County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Mitchell County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Mitchell County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Mitchell County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Mitchell County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Mitchell County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Mitchell County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Mitchell County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Mitchell County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Montgomery County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Montgomery County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Montgomery County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Montgomery County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Montgomery County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Montgomery County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Montgomery County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Montgomery County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Montgomery County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Montgomery County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Montgomery County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Montgomery County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Montgomery County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Montgomery County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Moore County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Moore County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Moore County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Moore County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Moore County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Moore County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Moore County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Moore County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Moore County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Moore County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Moore County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Moore County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Moore County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Moore County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Nash County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Nash County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Nash County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Nash County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Nash County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Nash County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Nash County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Nash County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Nash County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Nash County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Nash County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Nash County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Nash County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Nash County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC New Hanover County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC New Hanover County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC New Hanover County,contours,partial,Distribution index lead. Confirm currency and use.
+NC New Hanover County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC New Hanover County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC New Hanover County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC New Hanover County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC New Hanover County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC New Hanover County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC New Hanover County,other,partial,"Local lead. Verify coverage, fee and use."
+NC New Hanover County,parcels,partial,"Local lead. Verify coverage, fee and use."
+NC New Hanover County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC New Hanover County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC New Hanover County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Northampton County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Northampton County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Northampton County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Northampton County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Northampton County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Northampton County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Northampton County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Northampton County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Northampton County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Northampton County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Northampton County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Northampton County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Northampton County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Northampton County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Onslow County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Onslow County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Onslow County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Onslow County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Onslow County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Onslow County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Onslow County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Onslow County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Onslow County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Onslow County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Onslow County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Onslow County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Onslow County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Onslow County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Orange County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Orange County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Orange County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Orange County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Orange County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Orange County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Orange County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Orange County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Orange County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Orange County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Orange County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Orange County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Orange County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Orange County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pamlico County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Pamlico County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pamlico County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Pamlico County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pamlico County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pamlico County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Pamlico County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pamlico County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pamlico County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pamlico County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pamlico County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Pamlico County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pamlico County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pamlico County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pasquotank County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Pasquotank County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pasquotank County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Pasquotank County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pasquotank County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pasquotank County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Pasquotank County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pasquotank County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pasquotank County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pasquotank County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pasquotank County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Pasquotank County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pasquotank County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pasquotank County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pender County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Pender County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pender County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Pender County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pender County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pender County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Pender County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pender County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pender County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pender County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pender County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Pender County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pender County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pender County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Perquimans County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Perquimans County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Perquimans County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Perquimans County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Perquimans County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Perquimans County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Perquimans County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Perquimans County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Perquimans County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Perquimans County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Perquimans County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Perquimans County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Perquimans County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Perquimans County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Person County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Person County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Person County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Person County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Person County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Person County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Person County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Person County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Person County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Person County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Person County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Person County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Person County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Person County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pitt County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Pitt County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pitt County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Pitt County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pitt County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pitt County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Pitt County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pitt County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pitt County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pitt County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pitt County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Pitt County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pitt County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Pitt County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Polk County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Polk County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Polk County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Polk County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Polk County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Polk County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Polk County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Polk County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Polk County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Polk County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Polk County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Polk County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Polk County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Polk County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Randolph County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Randolph County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Randolph County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Randolph County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Randolph County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Randolph County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Randolph County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Randolph County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Randolph County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Randolph County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Randolph County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Randolph County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Randolph County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Randolph County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Richmond County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Richmond County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Richmond County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Richmond County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Richmond County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Richmond County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Richmond County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Richmond County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Richmond County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Richmond County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Richmond County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Richmond County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Richmond County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Richmond County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Robeson County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Robeson County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Robeson County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Robeson County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Robeson County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Robeson County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Robeson County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Robeson County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Robeson County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Robeson County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Robeson County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Robeson County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Robeson County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Robeson County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rockingham County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Rockingham County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rockingham County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Rockingham County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rockingham County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rockingham County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Rockingham County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rockingham County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rockingham County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rockingham County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rockingham County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Rockingham County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rockingham County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rockingham County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rowan County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Rowan County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rowan County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Rowan County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rowan County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rowan County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Rowan County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rowan County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rowan County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rowan County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rowan County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Rowan County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rowan County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rowan County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rutherford County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Rutherford County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rutherford County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Rutherford County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rutherford County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rutherford County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Rutherford County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rutherford County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rutherford County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rutherford County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rutherford County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Rutherford County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rutherford County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Rutherford County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Sampson County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Sampson County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Sampson County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Sampson County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Sampson County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Sampson County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Sampson County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Sampson County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Sampson County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Sampson County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Sampson County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Sampson County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Sampson County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Sampson County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Scotland County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Scotland County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Scotland County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Scotland County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Scotland County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Scotland County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Scotland County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Scotland County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Scotland County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Scotland County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Scotland County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Scotland County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Scotland County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Scotland County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Stanly County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Stanly County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Stanly County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Stanly County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Stanly County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Stanly County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Stanly County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Stanly County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Stanly County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Stanly County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Stanly County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Stanly County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Stanly County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Stanly County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Stokes County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Stokes County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Stokes County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Stokes County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Stokes County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Stokes County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Stokes County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Stokes County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Stokes County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Stokes County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Stokes County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Stokes County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Stokes County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Stokes County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Surry County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Surry County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Surry County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Surry County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Surry County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Surry County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Surry County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Surry County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Surry County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Surry County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Surry County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Surry County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Surry County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Surry County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Swain County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Swain County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Swain County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Swain County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Swain County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Swain County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Swain County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Swain County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Swain County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Swain County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Swain County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Swain County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Swain County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Swain County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Transylvania County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Transylvania County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Transylvania County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Transylvania County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Transylvania County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Transylvania County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Transylvania County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Transylvania County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Transylvania County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Transylvania County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Transylvania County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Transylvania County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Transylvania County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Transylvania County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Tyrrell County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Tyrrell County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Tyrrell County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Tyrrell County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Tyrrell County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Tyrrell County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Tyrrell County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Tyrrell County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Tyrrell County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Tyrrell County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Tyrrell County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Tyrrell County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Tyrrell County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Tyrrell County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Union County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Union County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Union County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Union County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Union County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Union County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Union County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Union County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Union County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Union County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Union County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Union County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Union County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Union County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Vance County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Vance County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Vance County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Vance County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Vance County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Vance County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Vance County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Vance County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Vance County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Vance County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Vance County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Vance County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Vance County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Vance County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wake County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Wake County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wake County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Wake County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wake County,deeds,partial,"Local lead. Verify coverage, fee and use."
+NC Wake County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Wake County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wake County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wake County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wake County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wake County,parcels,partial,"Local lead. Verify coverage, fee and use."
+NC Wake County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wake County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wake County,zoning,partial,"Local lead. Verify coverage, fee and use."
+NC Warren County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Warren County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Warren County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Warren County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Warren County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Warren County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Warren County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Warren County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Warren County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Warren County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Warren County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Warren County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Warren County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Warren County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Washington County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Washington County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Washington County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Washington County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Washington County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Washington County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Washington County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Washington County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Washington County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Washington County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Washington County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Washington County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Washington County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Washington County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Watauga County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Watauga County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Watauga County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Watauga County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Watauga County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Watauga County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Watauga County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Watauga County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Watauga County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Watauga County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Watauga County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Watauga County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Watauga County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Watauga County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wayne County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Wayne County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wayne County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Wayne County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wayne County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wayne County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Wayne County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wayne County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wayne County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wayne County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wayne County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Wayne County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wayne County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wayne County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wilkes County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Wilkes County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wilkes County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Wilkes County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wilkes County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wilkes County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Wilkes County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wilkes County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wilkes County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wilkes County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wilkes County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Wilkes County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wilkes County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wilkes County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wilson County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Wilson County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wilson County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Wilson County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wilson County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wilson County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Wilson County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wilson County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wilson County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wilson County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wilson County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Wilson County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wilson County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Wilson County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Yadkin County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Yadkin County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Yadkin County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Yadkin County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Yadkin County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Yadkin County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Yadkin County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Yadkin County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Yadkin County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Yadkin County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Yadkin County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Yadkin County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Yadkin County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Yadkin County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Yancey County,addresses,partial,Distribution index lead. Confirm currency and use.
+NC Yancey County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Yancey County,contours,partial,Distribution index lead. Confirm currency and use.
+NC Yancey County,control,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Yancey County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Yancey County,historical imagery,partial,Distribution index lead. Confirm currency and use.
+NC Yancey County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Yancey County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Yancey County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Yancey County,other,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Yancey County,parcels,partial,Distribution index lead. Confirm currency and use.
+NC Yancey County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Yancey County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.
+NC Yancey County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.
 Newberry,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
 Newberry,assessor,partial,Verify local terms and currency. South Carolina parcel data — Check field population and tax year.
 Newberry,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."

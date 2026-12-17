@@ -18,6 +18,9 @@ VIEWS = {
     'scoped-retrieval': 'scoped_retrieval',
     'lidar-access': 'lidar_access',
     'method-changes': 'method_changes',
+    'jurisdiction-routes': 'jurisdiction_routes',
+    'local-checklist': 'local_checklist',
+    'state-inventory': 'state_inventory',
     'datasets': 'inventory',
     'county-availability': 'field_inventory',
     'parcel-access': 'parcel_comparison',
@@ -85,7 +88,7 @@ def validate(db):
         return db.execute(sql).fetchall()
     require(rows('pragma integrity_check') == [('ok',)], 'integrity')
     require(rows('pragma foreign_keys') == [(1,)] and not rows('pragma foreign_key_check'), 'references')
-    require(rows('pragma user_version') == [(2,)], 'migration version')
+    require(rows('pragma user_version') == [(3,)], 'migration version')
     require(rows('select count(*) from inventory') == rows('select count(*) from access_methods'), 'incomplete joins')
     require(not rows('select id from datasets except select dataset from inventory'), 'unrepresented dataset')
     require(not rows("select * from inventory where trim(title)='' or trim(owner)='' or trim(terms)='' or date(checked) is null or url not like 'http%://%'"), 'metadata')
@@ -100,8 +103,11 @@ def validate(db):
     require(not rows('select * from access_followup where finding is null'), 'missing method research')
     require(not rows('select * from topic_followup where finding is null'), 'missing topic research')
     require(rows('select count(*) from lidar_access') == rows('select count(*) from flights'), 'flight links')
+    require(not rows('select state from state_rounds s where expected_localities<>(select count(*) from localities l where l.state=s.state)'), 'locality roster')
+    require(not rows('select area from localities except select area from research_status group by area having count(*)=14'), 'local topic matrix')
+    require(not rows("select r.id from local_routes r join localities l using(area) join dataset_coverage c on c.dataset=(select dataset from access_methods where id=r.method) where c.area not in (l.area,l.state,'US')"), 'cross-state route')
     require(rows('select count(*) from region_jurisdictions') == [(46,)], 'county count')
-    require(rows('select count(*) from research_status') == [(644,)], 'county checklist')
+    require(rows('select count(*) from research_status where area in (select county from region_jurisdictions)') == [(644,)], 'county checklist')
     require(not rows('select county from region_jurisdictions except select county from flights'), 'flight index')
     require(not rows('select county from region_jurisdictions except select area from inventory'), 'county evidence')
     require(not rows("select county from region_jurisdictions where region in ('Midlands','Upstate') except select county from county_data_availability where topic='deeds' and method is not null"), 'recorder path')

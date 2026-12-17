@@ -1,0 +1,1401 @@
+state,geoid,name,topic,status,question,route_methods
+NC,37001,Alamance County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37001,Alamance County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37001,Alamance County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37001,Alamance County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37001,Alamance County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37001,Alamance County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37001,Alamance County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37001,Alamance County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37001,Alamance County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37001,Alamance County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37001,Alamance County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37001,Alamance County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37001,Alamance County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37001,Alamance County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37003,Alexander County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37003,Alexander County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37003,Alexander County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37003,Alexander County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37003,Alexander County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37003,Alexander County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37003,Alexander County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37003,Alexander County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37003,Alexander County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37003,Alexander County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37003,Alexander County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37003,Alexander County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37003,Alexander County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37003,Alexander County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37005,Alleghany County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37005,Alleghany County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37005,Alleghany County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37005,Alleghany County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37005,Alleghany County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37005,Alleghany County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37005,Alleghany County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37005,Alleghany County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37005,Alleghany County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37005,Alleghany County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37005,Alleghany County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37005,Alleghany County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37005,Alleghany County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37005,Alleghany County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37007,Anson County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37007,Anson County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37007,Anson County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37007,Anson County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37007,Anson County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37007,Anson County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37007,Anson County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37007,Anson County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37007,Anson County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37007,Anson County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37007,Anson County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37007,Anson County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37007,Anson County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37007,Anson County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37009,Ashe County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37009,Ashe County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37009,Ashe County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37009,Ashe County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37009,Ashe County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37009,Ashe County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37009,Ashe County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37009,Ashe County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37009,Ashe County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37009,Ashe County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37009,Ashe County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37009,Ashe County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37009,Ashe County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37009,Ashe County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37011,Avery County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37011,Avery County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37011,Avery County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37011,Avery County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37011,Avery County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37011,Avery County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37011,Avery County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37011,Avery County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37011,Avery County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37011,Avery County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37011,Avery County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37011,Avery County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37011,Avery County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37011,Avery County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37013,Beaufort County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37013,Beaufort County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37013,Beaufort County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37013,Beaufort County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37013,Beaufort County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37013,Beaufort County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37013,Beaufort County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37013,Beaufort County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37013,Beaufort County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37013,Beaufort County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37013,Beaufort County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37013,Beaufort County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37013,Beaufort County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37013,Beaufort County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37015,Bertie County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37015,Bertie County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37015,Bertie County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37015,Bertie County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37015,Bertie County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37015,Bertie County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37015,Bertie County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37015,Bertie County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37015,Bertie County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37015,Bertie County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37015,Bertie County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37015,Bertie County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37015,Bertie County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37015,Bertie County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37017,Bladen County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37017,Bladen County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37017,Bladen County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37017,Bladen County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37017,Bladen County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37017,Bladen County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37017,Bladen County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37017,Bladen County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37017,Bladen County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37017,Bladen County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37017,Bladen County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37017,Bladen County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37017,Bladen County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37017,Bladen County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37019,Brunswick County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37019,Brunswick County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37019,Brunswick County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37019,Brunswick County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37019,Brunswick County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37019,Brunswick County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37019,Brunswick County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37019,Brunswick County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37019,Brunswick County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37019,Brunswick County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37019,Brunswick County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37019,Brunswick County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37019,Brunswick County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37019,Brunswick County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37021,Buncombe County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37021,Buncombe County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37021,Buncombe County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37021,Buncombe County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37021,Buncombe County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37021,Buncombe County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37021,Buncombe County,imagery,partial,"Local lead. Verify coverage, fee and use.",712
+NC,37021,Buncombe County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37021,Buncombe County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37021,Buncombe County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37021,Buncombe County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37021,Buncombe County,plats,partial,"Local lead. Verify coverage, fee and use.",
+NC,37021,Buncombe County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37021,Buncombe County,zoning,partial,"Local lead. Verify coverage, fee and use.",
+NC,37023,Burke County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37023,Burke County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37023,Burke County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37023,Burke County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37023,Burke County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37023,Burke County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37023,Burke County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37023,Burke County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37023,Burke County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37023,Burke County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37023,Burke County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37023,Burke County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37023,Burke County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37023,Burke County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37025,Cabarrus County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37025,Cabarrus County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37025,Cabarrus County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37025,Cabarrus County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37025,Cabarrus County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37025,Cabarrus County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37025,Cabarrus County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37025,Cabarrus County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37025,Cabarrus County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37025,Cabarrus County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37025,Cabarrus County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37025,Cabarrus County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37025,Cabarrus County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37025,Cabarrus County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37027,Caldwell County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37027,Caldwell County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37027,Caldwell County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37027,Caldwell County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37027,Caldwell County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37027,Caldwell County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37027,Caldwell County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37027,Caldwell County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37027,Caldwell County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37027,Caldwell County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37027,Caldwell County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37027,Caldwell County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37027,Caldwell County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37027,Caldwell County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37029,Camden County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37029,Camden County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37029,Camden County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37029,Camden County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37029,Camden County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37029,Camden County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37029,Camden County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37029,Camden County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37029,Camden County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37029,Camden County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37029,Camden County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37029,Camden County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37029,Camden County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37029,Camden County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37031,Carteret County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37031,Carteret County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37031,Carteret County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37031,Carteret County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37031,Carteret County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37031,Carteret County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37031,Carteret County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37031,Carteret County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37031,Carteret County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37031,Carteret County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37031,Carteret County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37031,Carteret County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37031,Carteret County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37031,Carteret County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37033,Caswell County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37033,Caswell County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37033,Caswell County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37033,Caswell County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37033,Caswell County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37033,Caswell County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37033,Caswell County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37033,Caswell County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37033,Caswell County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37033,Caswell County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37033,Caswell County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37033,Caswell County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37033,Caswell County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37033,Caswell County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37035,Catawba County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37035,Catawba County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37035,Catawba County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37035,Catawba County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37035,Catawba County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37035,Catawba County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37035,Catawba County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37035,Catawba County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37035,Catawba County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37035,Catawba County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37035,Catawba County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37035,Catawba County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37035,Catawba County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37035,Catawba County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37037,Chatham County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37037,Chatham County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37037,Chatham County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37037,Chatham County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37037,Chatham County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37037,Chatham County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37037,Chatham County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37037,Chatham County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37037,Chatham County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37037,Chatham County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37037,Chatham County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37037,Chatham County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37037,Chatham County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37037,Chatham County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37039,Cherokee County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37039,Cherokee County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37039,Cherokee County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37039,Cherokee County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37039,Cherokee County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37039,Cherokee County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37039,Cherokee County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37039,Cherokee County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37039,Cherokee County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37039,Cherokee County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37039,Cherokee County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37039,Cherokee County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37039,Cherokee County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37039,Cherokee County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37041,Chowan County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37041,Chowan County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37041,Chowan County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37041,Chowan County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37041,Chowan County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37041,Chowan County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37041,Chowan County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37041,Chowan County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37041,Chowan County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37041,Chowan County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37041,Chowan County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37041,Chowan County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37041,Chowan County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37041,Chowan County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37043,Clay County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37043,Clay County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37043,Clay County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37043,Clay County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37043,Clay County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37043,Clay County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37043,Clay County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37043,Clay County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37043,Clay County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37043,Clay County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37043,Clay County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37043,Clay County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37043,Clay County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37043,Clay County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37045,Cleveland County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37045,Cleveland County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37045,Cleveland County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37045,Cleveland County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37045,Cleveland County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37045,Cleveland County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37045,Cleveland County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37045,Cleveland County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37045,Cleveland County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37045,Cleveland County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37045,Cleveland County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37045,Cleveland County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37045,Cleveland County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37045,Cleveland County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37047,Columbus County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37047,Columbus County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37047,Columbus County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37047,Columbus County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37047,Columbus County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37047,Columbus County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37047,Columbus County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37047,Columbus County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37047,Columbus County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37047,Columbus County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37047,Columbus County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37047,Columbus County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37047,Columbus County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37047,Columbus County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37049,Craven County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37049,Craven County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37049,Craven County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37049,Craven County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37049,Craven County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37049,Craven County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37049,Craven County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37049,Craven County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37049,Craven County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37049,Craven County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37049,Craven County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37049,Craven County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37049,Craven County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37049,Craven County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37051,Cumberland County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37051,Cumberland County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37051,Cumberland County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37051,Cumberland County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37051,Cumberland County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37051,Cumberland County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37051,Cumberland County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37051,Cumberland County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37051,Cumberland County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37051,Cumberland County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37051,Cumberland County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37051,Cumberland County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37051,Cumberland County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37051,Cumberland County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37053,Currituck County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37053,Currituck County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37053,Currituck County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37053,Currituck County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37053,Currituck County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37053,Currituck County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37053,Currituck County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37053,Currituck County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37053,Currituck County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37053,Currituck County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37053,Currituck County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37053,Currituck County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37053,Currituck County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37053,Currituck County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37055,Dare County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37055,Dare County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37055,Dare County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37055,Dare County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37055,Dare County,deeds,partial,"Local lead. Verify coverage, fee and use.",
+NC,37055,Dare County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37055,Dare County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37055,Dare County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37055,Dare County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37055,Dare County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37055,Dare County,parcels,partial,"Local lead. Verify coverage, fee and use.",629
+NC,37055,Dare County,plats,partial,"Local lead. Verify coverage, fee and use.",
+NC,37055,Dare County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37055,Dare County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37057,Davidson County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37057,Davidson County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37057,Davidson County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37057,Davidson County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37057,Davidson County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37057,Davidson County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37057,Davidson County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37057,Davidson County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37057,Davidson County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37057,Davidson County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37057,Davidson County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37057,Davidson County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37057,Davidson County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37057,Davidson County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37059,Davie County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37059,Davie County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37059,Davie County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37059,Davie County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37059,Davie County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37059,Davie County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37059,Davie County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37059,Davie County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37059,Davie County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37059,Davie County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37059,Davie County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37059,Davie County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37059,Davie County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37059,Davie County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37061,Duplin County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37061,Duplin County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37061,Duplin County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37061,Duplin County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37061,Duplin County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37061,Duplin County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37061,Duplin County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37061,Duplin County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37061,Duplin County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37061,Duplin County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37061,Duplin County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37061,Duplin County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37061,Duplin County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37061,Duplin County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37063,Durham County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37063,Durham County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37063,Durham County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37063,Durham County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37063,Durham County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37063,Durham County,historical imagery,partial,"Local lead. Verify coverage, fee and use.",712
+NC,37063,Durham County,imagery,partial,"Local lead. Verify coverage, fee and use.",712
+NC,37063,Durham County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37063,Durham County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37063,Durham County,other,partial,"Local lead. Verify coverage, fee and use.",669
+NC,37063,Durham County,parcels,partial,"Local lead. Verify coverage, fee and use.",629
+NC,37063,Durham County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37063,Durham County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37063,Durham County,zoning,partial,"Local lead. Verify coverage, fee and use.",
+NC,37065,Edgecombe County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37065,Edgecombe County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37065,Edgecombe County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37065,Edgecombe County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37065,Edgecombe County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37065,Edgecombe County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37065,Edgecombe County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37065,Edgecombe County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37065,Edgecombe County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37065,Edgecombe County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37065,Edgecombe County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37065,Edgecombe County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37065,Edgecombe County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37065,Edgecombe County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37067,Forsyth County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37067,Forsyth County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37067,Forsyth County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37067,Forsyth County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37067,Forsyth County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37067,Forsyth County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37067,Forsyth County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37067,Forsyth County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37067,Forsyth County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37067,Forsyth County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37067,Forsyth County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37067,Forsyth County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37067,Forsyth County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37067,Forsyth County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37069,Franklin County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37069,Franklin County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37069,Franklin County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37069,Franklin County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37069,Franklin County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37069,Franklin County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37069,Franklin County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37069,Franklin County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37069,Franklin County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37069,Franklin County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37069,Franklin County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37069,Franklin County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37069,Franklin County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37069,Franklin County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37071,Gaston County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37071,Gaston County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37071,Gaston County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37071,Gaston County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37071,Gaston County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37071,Gaston County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37071,Gaston County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37071,Gaston County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37071,Gaston County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37071,Gaston County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37071,Gaston County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37071,Gaston County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37071,Gaston County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37071,Gaston County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37073,Gates County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37073,Gates County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37073,Gates County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37073,Gates County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37073,Gates County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37073,Gates County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37073,Gates County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37073,Gates County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37073,Gates County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37073,Gates County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37073,Gates County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37073,Gates County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37073,Gates County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37073,Gates County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37075,Graham County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37075,Graham County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37075,Graham County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37075,Graham County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37075,Graham County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37075,Graham County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37075,Graham County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37075,Graham County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37075,Graham County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37075,Graham County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37075,Graham County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37075,Graham County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37075,Graham County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37075,Graham County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37077,Granville County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37077,Granville County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37077,Granville County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37077,Granville County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37077,Granville County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37077,Granville County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37077,Granville County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37077,Granville County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37077,Granville County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37077,Granville County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37077,Granville County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37077,Granville County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37077,Granville County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37077,Granville County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37079,Greene County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37079,Greene County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37079,Greene County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37079,Greene County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37079,Greene County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37079,Greene County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37079,Greene County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37079,Greene County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37079,Greene County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37079,Greene County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37079,Greene County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37079,Greene County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37079,Greene County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37079,Greene County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37081,Guilford County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37081,Guilford County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37081,Guilford County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37081,Guilford County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37081,Guilford County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37081,Guilford County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37081,Guilford County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37081,Guilford County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37081,Guilford County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37081,Guilford County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37081,Guilford County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37081,Guilford County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37081,Guilford County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37081,Guilford County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37083,Halifax County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37083,Halifax County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37083,Halifax County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37083,Halifax County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37083,Halifax County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37083,Halifax County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37083,Halifax County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37083,Halifax County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37083,Halifax County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37083,Halifax County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37083,Halifax County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37083,Halifax County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37083,Halifax County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37083,Halifax County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37085,Harnett County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37085,Harnett County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37085,Harnett County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37085,Harnett County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37085,Harnett County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37085,Harnett County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37085,Harnett County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37085,Harnett County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37085,Harnett County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37085,Harnett County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37085,Harnett County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37085,Harnett County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37085,Harnett County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37085,Harnett County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37087,Haywood County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37087,Haywood County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37087,Haywood County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37087,Haywood County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37087,Haywood County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37087,Haywood County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37087,Haywood County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37087,Haywood County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37087,Haywood County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37087,Haywood County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37087,Haywood County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37087,Haywood County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37087,Haywood County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37087,Haywood County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37089,Henderson County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37089,Henderson County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37089,Henderson County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37089,Henderson County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37089,Henderson County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37089,Henderson County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37089,Henderson County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37089,Henderson County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37089,Henderson County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37089,Henderson County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37089,Henderson County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37089,Henderson County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37089,Henderson County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37089,Henderson County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37091,Hertford County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37091,Hertford County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37091,Hertford County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37091,Hertford County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37091,Hertford County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37091,Hertford County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37091,Hertford County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37091,Hertford County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37091,Hertford County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37091,Hertford County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37091,Hertford County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37091,Hertford County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37091,Hertford County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37091,Hertford County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37093,Hoke County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37093,Hoke County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37093,Hoke County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37093,Hoke County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37093,Hoke County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37093,Hoke County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37093,Hoke County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37093,Hoke County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37093,Hoke County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37093,Hoke County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37093,Hoke County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37093,Hoke County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37093,Hoke County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37093,Hoke County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37095,Hyde County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37095,Hyde County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37095,Hyde County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37095,Hyde County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37095,Hyde County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37095,Hyde County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37095,Hyde County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37095,Hyde County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37095,Hyde County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37095,Hyde County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37095,Hyde County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37095,Hyde County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37095,Hyde County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37095,Hyde County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37097,Iredell County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37097,Iredell County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37097,Iredell County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37097,Iredell County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37097,Iredell County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37097,Iredell County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37097,Iredell County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37097,Iredell County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37097,Iredell County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37097,Iredell County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37097,Iredell County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37097,Iredell County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37097,Iredell County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37097,Iredell County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37099,Jackson County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37099,Jackson County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37099,Jackson County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37099,Jackson County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37099,Jackson County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37099,Jackson County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37099,Jackson County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37099,Jackson County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37099,Jackson County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37099,Jackson County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37099,Jackson County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37099,Jackson County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37099,Jackson County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37099,Jackson County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37101,Johnston County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37101,Johnston County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37101,Johnston County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37101,Johnston County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37101,Johnston County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37101,Johnston County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37101,Johnston County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37101,Johnston County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37101,Johnston County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37101,Johnston County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37101,Johnston County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37101,Johnston County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37101,Johnston County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37101,Johnston County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37103,Jones County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37103,Jones County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37103,Jones County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37103,Jones County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37103,Jones County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37103,Jones County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37103,Jones County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37103,Jones County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37103,Jones County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37103,Jones County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37103,Jones County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37103,Jones County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37103,Jones County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37103,Jones County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37105,Lee County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37105,Lee County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37105,Lee County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37105,Lee County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37105,Lee County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37105,Lee County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37105,Lee County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37105,Lee County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37105,Lee County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37105,Lee County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37105,Lee County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37105,Lee County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37105,Lee County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37105,Lee County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37107,Lenoir County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37107,Lenoir County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37107,Lenoir County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37107,Lenoir County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37107,Lenoir County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37107,Lenoir County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37107,Lenoir County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37107,Lenoir County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37107,Lenoir County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37107,Lenoir County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37107,Lenoir County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37107,Lenoir County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37107,Lenoir County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37107,Lenoir County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37109,Lincoln County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37109,Lincoln County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37109,Lincoln County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37109,Lincoln County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37109,Lincoln County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37109,Lincoln County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37109,Lincoln County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37109,Lincoln County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37109,Lincoln County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37109,Lincoln County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37109,Lincoln County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37109,Lincoln County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37109,Lincoln County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37109,Lincoln County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37111,McDowell County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37111,McDowell County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37111,McDowell County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37111,McDowell County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37111,McDowell County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37111,McDowell County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37111,McDowell County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37111,McDowell County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37111,McDowell County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37111,McDowell County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37111,McDowell County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37111,McDowell County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37111,McDowell County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37111,McDowell County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37113,Macon County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37113,Macon County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37113,Macon County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37113,Macon County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37113,Macon County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37113,Macon County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37113,Macon County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37113,Macon County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37113,Macon County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37113,Macon County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37113,Macon County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37113,Macon County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37113,Macon County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37113,Macon County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37115,Madison County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37115,Madison County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37115,Madison County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37115,Madison County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37115,Madison County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37115,Madison County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37115,Madison County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37115,Madison County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37115,Madison County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37115,Madison County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37115,Madison County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37115,Madison County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37115,Madison County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37115,Madison County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37117,Martin County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37117,Martin County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37117,Martin County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37117,Martin County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37117,Martin County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37117,Martin County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37117,Martin County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37117,Martin County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37117,Martin County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37117,Martin County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37117,Martin County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37117,Martin County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37117,Martin County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37117,Martin County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37119,Mecklenburg County,addresses,partial,"Local lead. Verify coverage, fee and use.",710
+NC,37119,Mecklenburg County,assessor,partial,"Local lead. Verify coverage, fee and use.",
+NC,37119,Mecklenburg County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37119,Mecklenburg County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37119,Mecklenburg County,deeds,partial,"Local lead. Verify coverage, fee and use.",
+NC,37119,Mecklenburg County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37119,Mecklenburg County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37119,Mecklenburg County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37119,Mecklenburg County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37119,Mecklenburg County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37119,Mecklenburg County,parcels,partial,"Local lead. Verify coverage, fee and use.",629
+NC,37119,Mecklenburg County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37119,Mecklenburg County,roads,partial,"Local lead. Verify coverage, fee and use.",
+NC,37119,Mecklenburg County,zoning,partial,"Local lead. Verify coverage, fee and use.",
+NC,37121,Mitchell County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37121,Mitchell County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37121,Mitchell County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37121,Mitchell County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37121,Mitchell County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37121,Mitchell County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37121,Mitchell County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37121,Mitchell County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37121,Mitchell County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37121,Mitchell County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37121,Mitchell County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37121,Mitchell County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37121,Mitchell County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37121,Mitchell County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37123,Montgomery County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37123,Montgomery County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37123,Montgomery County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37123,Montgomery County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37123,Montgomery County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37123,Montgomery County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37123,Montgomery County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37123,Montgomery County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37123,Montgomery County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37123,Montgomery County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37123,Montgomery County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37123,Montgomery County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37123,Montgomery County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37123,Montgomery County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37125,Moore County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37125,Moore County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37125,Moore County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37125,Moore County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37125,Moore County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37125,Moore County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37125,Moore County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37125,Moore County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37125,Moore County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37125,Moore County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37125,Moore County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37125,Moore County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37125,Moore County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37125,Moore County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37127,Nash County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37127,Nash County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37127,Nash County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37127,Nash County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37127,Nash County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37127,Nash County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37127,Nash County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37127,Nash County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37127,Nash County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37127,Nash County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37127,Nash County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37127,Nash County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37127,Nash County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37127,Nash County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37129,New Hanover County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37129,New Hanover County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37129,New Hanover County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37129,New Hanover County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37129,New Hanover County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37129,New Hanover County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37129,New Hanover County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37129,New Hanover County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37129,New Hanover County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37129,New Hanover County,other,partial,"Local lead. Verify coverage, fee and use.",669
+NC,37129,New Hanover County,parcels,partial,"Local lead. Verify coverage, fee and use.",629
+NC,37129,New Hanover County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37129,New Hanover County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37129,New Hanover County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37131,Northampton County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37131,Northampton County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37131,Northampton County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37131,Northampton County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37131,Northampton County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37131,Northampton County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37131,Northampton County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37131,Northampton County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37131,Northampton County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37131,Northampton County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37131,Northampton County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37131,Northampton County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37131,Northampton County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37131,Northampton County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37133,Onslow County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37133,Onslow County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37133,Onslow County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37133,Onslow County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37133,Onslow County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37133,Onslow County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37133,Onslow County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37133,Onslow County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37133,Onslow County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37133,Onslow County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37133,Onslow County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37133,Onslow County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37133,Onslow County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37133,Onslow County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37135,Orange County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37135,Orange County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37135,Orange County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37135,Orange County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37135,Orange County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37135,Orange County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37135,Orange County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37135,Orange County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37135,Orange County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37135,Orange County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37135,Orange County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37135,Orange County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37135,Orange County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37135,Orange County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37137,Pamlico County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37137,Pamlico County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37137,Pamlico County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37137,Pamlico County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37137,Pamlico County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37137,Pamlico County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37137,Pamlico County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37137,Pamlico County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37137,Pamlico County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37137,Pamlico County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37137,Pamlico County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37137,Pamlico County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37137,Pamlico County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37137,Pamlico County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37139,Pasquotank County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37139,Pasquotank County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37139,Pasquotank County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37139,Pasquotank County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37139,Pasquotank County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37139,Pasquotank County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37139,Pasquotank County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37139,Pasquotank County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37139,Pasquotank County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37139,Pasquotank County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37139,Pasquotank County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37139,Pasquotank County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37139,Pasquotank County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37139,Pasquotank County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37141,Pender County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37141,Pender County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37141,Pender County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37141,Pender County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37141,Pender County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37141,Pender County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37141,Pender County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37141,Pender County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37141,Pender County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37141,Pender County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37141,Pender County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37141,Pender County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37141,Pender County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37141,Pender County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37143,Perquimans County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37143,Perquimans County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37143,Perquimans County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37143,Perquimans County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37143,Perquimans County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37143,Perquimans County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37143,Perquimans County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37143,Perquimans County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37143,Perquimans County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37143,Perquimans County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37143,Perquimans County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37143,Perquimans County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37143,Perquimans County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37143,Perquimans County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37145,Person County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37145,Person County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37145,Person County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37145,Person County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37145,Person County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37145,Person County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37145,Person County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37145,Person County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37145,Person County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37145,Person County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37145,Person County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37145,Person County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37145,Person County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37145,Person County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37147,Pitt County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37147,Pitt County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37147,Pitt County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37147,Pitt County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37147,Pitt County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37147,Pitt County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37147,Pitt County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37147,Pitt County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37147,Pitt County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37147,Pitt County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37147,Pitt County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37147,Pitt County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37147,Pitt County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37147,Pitt County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37149,Polk County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37149,Polk County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37149,Polk County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37149,Polk County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37149,Polk County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37149,Polk County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37149,Polk County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37149,Polk County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37149,Polk County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37149,Polk County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37149,Polk County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37149,Polk County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37149,Polk County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37149,Polk County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37151,Randolph County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37151,Randolph County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37151,Randolph County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37151,Randolph County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37151,Randolph County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37151,Randolph County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37151,Randolph County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37151,Randolph County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37151,Randolph County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37151,Randolph County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37151,Randolph County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37151,Randolph County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37151,Randolph County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37151,Randolph County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37153,Richmond County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37153,Richmond County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37153,Richmond County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37153,Richmond County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37153,Richmond County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37153,Richmond County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37153,Richmond County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37153,Richmond County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37153,Richmond County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37153,Richmond County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37153,Richmond County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37153,Richmond County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37153,Richmond County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37153,Richmond County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37155,Robeson County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37155,Robeson County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37155,Robeson County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37155,Robeson County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37155,Robeson County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37155,Robeson County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37155,Robeson County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37155,Robeson County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37155,Robeson County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37155,Robeson County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37155,Robeson County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37155,Robeson County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37155,Robeson County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37155,Robeson County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37157,Rockingham County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37157,Rockingham County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37157,Rockingham County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37157,Rockingham County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37157,Rockingham County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37157,Rockingham County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37157,Rockingham County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37157,Rockingham County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37157,Rockingham County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37157,Rockingham County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37157,Rockingham County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37157,Rockingham County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37157,Rockingham County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37157,Rockingham County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37159,Rowan County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37159,Rowan County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37159,Rowan County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37159,Rowan County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37159,Rowan County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37159,Rowan County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37159,Rowan County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37159,Rowan County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37159,Rowan County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37159,Rowan County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37159,Rowan County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37159,Rowan County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37159,Rowan County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37159,Rowan County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37161,Rutherford County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37161,Rutherford County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37161,Rutherford County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37161,Rutherford County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37161,Rutherford County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37161,Rutherford County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37161,Rutherford County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37161,Rutherford County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37161,Rutherford County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37161,Rutherford County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37161,Rutherford County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37161,Rutherford County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37161,Rutherford County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37161,Rutherford County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37163,Sampson County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37163,Sampson County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37163,Sampson County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37163,Sampson County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37163,Sampson County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37163,Sampson County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37163,Sampson County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37163,Sampson County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37163,Sampson County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37163,Sampson County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37163,Sampson County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37163,Sampson County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37163,Sampson County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37163,Sampson County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37165,Scotland County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37165,Scotland County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37165,Scotland County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37165,Scotland County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37165,Scotland County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37165,Scotland County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37165,Scotland County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37165,Scotland County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37165,Scotland County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37165,Scotland County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37165,Scotland County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37165,Scotland County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37165,Scotland County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37165,Scotland County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37167,Stanly County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37167,Stanly County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37167,Stanly County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37167,Stanly County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37167,Stanly County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37167,Stanly County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37167,Stanly County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37167,Stanly County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37167,Stanly County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37167,Stanly County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37167,Stanly County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37167,Stanly County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37167,Stanly County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37167,Stanly County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37169,Stokes County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37169,Stokes County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37169,Stokes County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37169,Stokes County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37169,Stokes County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37169,Stokes County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37169,Stokes County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37169,Stokes County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37169,Stokes County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37169,Stokes County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37169,Stokes County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37169,Stokes County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37169,Stokes County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37169,Stokes County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37171,Surry County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37171,Surry County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37171,Surry County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37171,Surry County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37171,Surry County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37171,Surry County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37171,Surry County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37171,Surry County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37171,Surry County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37171,Surry County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37171,Surry County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37171,Surry County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37171,Surry County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37171,Surry County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37173,Swain County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37173,Swain County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37173,Swain County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37173,Swain County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37173,Swain County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37173,Swain County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37173,Swain County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37173,Swain County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37173,Swain County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37173,Swain County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37173,Swain County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37173,Swain County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37173,Swain County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37173,Swain County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37175,Transylvania County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37175,Transylvania County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37175,Transylvania County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37175,Transylvania County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37175,Transylvania County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37175,Transylvania County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37175,Transylvania County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37175,Transylvania County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37175,Transylvania County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37175,Transylvania County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37175,Transylvania County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37175,Transylvania County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37175,Transylvania County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37175,Transylvania County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37177,Tyrrell County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37177,Tyrrell County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37177,Tyrrell County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37177,Tyrrell County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37177,Tyrrell County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37177,Tyrrell County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37177,Tyrrell County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37177,Tyrrell County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37177,Tyrrell County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37177,Tyrrell County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37177,Tyrrell County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37177,Tyrrell County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37177,Tyrrell County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37177,Tyrrell County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37179,Union County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37179,Union County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37179,Union County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37179,Union County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37179,Union County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37179,Union County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37179,Union County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37179,Union County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37179,Union County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37179,Union County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37179,Union County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37179,Union County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37179,Union County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37179,Union County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37181,Vance County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37181,Vance County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37181,Vance County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37181,Vance County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37181,Vance County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37181,Vance County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37181,Vance County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37181,Vance County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37181,Vance County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37181,Vance County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37181,Vance County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37181,Vance County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37181,Vance County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37181,Vance County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37183,Wake County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37183,Wake County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37183,Wake County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37183,Wake County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37183,Wake County,deeds,partial,"Local lead. Verify coverage, fee and use.",
+NC,37183,Wake County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37183,Wake County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37183,Wake County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37183,Wake County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37183,Wake County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37183,Wake County,parcels,partial,"Local lead. Verify coverage, fee and use.",629
+NC,37183,Wake County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37183,Wake County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37183,Wake County,zoning,partial,"Local lead. Verify coverage, fee and use.",
+NC,37185,Warren County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37185,Warren County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37185,Warren County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37185,Warren County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37185,Warren County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37185,Warren County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37185,Warren County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37185,Warren County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37185,Warren County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37185,Warren County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37185,Warren County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37185,Warren County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37185,Warren County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37185,Warren County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37187,Washington County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37187,Washington County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37187,Washington County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37187,Washington County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37187,Washington County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37187,Washington County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37187,Washington County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37187,Washington County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37187,Washington County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37187,Washington County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37187,Washington County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37187,Washington County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37187,Washington County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37187,Washington County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37189,Watauga County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37189,Watauga County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37189,Watauga County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37189,Watauga County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37189,Watauga County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37189,Watauga County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37189,Watauga County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37189,Watauga County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37189,Watauga County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37189,Watauga County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37189,Watauga County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37189,Watauga County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37189,Watauga County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37189,Watauga County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37191,Wayne County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37191,Wayne County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37191,Wayne County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37191,Wayne County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37191,Wayne County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37191,Wayne County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37191,Wayne County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37191,Wayne County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37191,Wayne County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37191,Wayne County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37191,Wayne County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37191,Wayne County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37191,Wayne County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37191,Wayne County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37193,Wilkes County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37193,Wilkes County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37193,Wilkes County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37193,Wilkes County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37193,Wilkes County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37193,Wilkes County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37193,Wilkes County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37193,Wilkes County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37193,Wilkes County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37193,Wilkes County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37193,Wilkes County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37193,Wilkes County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37193,Wilkes County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37193,Wilkes County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37195,Wilson County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37195,Wilson County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37195,Wilson County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37195,Wilson County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37195,Wilson County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37195,Wilson County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37195,Wilson County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37195,Wilson County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37195,Wilson County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37195,Wilson County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37195,Wilson County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37195,Wilson County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37195,Wilson County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37195,Wilson County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37197,Yadkin County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37197,Yadkin County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37197,Yadkin County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37197,Yadkin County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37197,Yadkin County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37197,Yadkin County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37197,Yadkin County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37197,Yadkin County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37197,Yadkin County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37197,Yadkin County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37197,Yadkin County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37197,Yadkin County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37197,Yadkin County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37197,Yadkin County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37199,Yancey County,addresses,partial,Distribution index lead. Confirm currency and use.,710
+NC,37199,Yancey County,assessor,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37199,Yancey County,contours,partial,Distribution index lead. Confirm currency and use.,711
+NC,37199,Yancey County,control,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37199,Yancey County,deeds,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37199,Yancey County,historical imagery,partial,Distribution index lead. Confirm currency and use.,712
+NC,37199,Yancey County,imagery,open,No specific locality route confirmed. Check state_inventory and federal references.,712
+NC,37199,Yancey County,lidar,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37199,Yancey County,municipal,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37199,Yancey County,other,open,No specific locality route confirmed. Check state_inventory and federal references.,669
+NC,37199,Yancey County,parcels,partial,Distribution index lead. Confirm currency and use.,629
+NC,37199,Yancey County,plats,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37199,Yancey County,roads,open,No specific locality route confirmed. Check state_inventory and federal references.,
+NC,37199,Yancey County,zoning,open,No specific locality route confirmed. Check state_inventory and federal references.,
