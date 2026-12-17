@@ -1,0 +1,8 @@
+catalog/*-journal
+catalog/*-wal
+catalog/*-shm
+__pycache__/
+*.tmp
+.env
+
+/rebuilt.sqlite3
