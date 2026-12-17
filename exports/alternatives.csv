@@ -100,6 +100,15 @@ Chesterfield County GIS,Tax maps,ReportAll,South Carolina Parcel Data,Check coun
 Chesterfield County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
 Chesterfield County Register of Deeds,Recorded instrument copies,SC Department of Environmental Services,County Plat or Deed,"Partial alternative. Check product type, scope, terms, authority and dates separately."
 Clarendon County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Cobb County GIS,Address Point Data,US Department of Transportation,National Address Database,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Cobb County GIS,Countywide Mosaic,USDA,National Agriculture Imagery Program (NAIP),"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Cobb County GIS,DOT Road Centerline Data,US Census Bureau,TIGER/Line All Roads 2025,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Cobb County GIS,Digital Base Map Data and Imagery,USDA,National Agriculture Imagery Program (NAIP),"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Cobb County GIS,Tax Assessor GIS Parcel Polygon Data,Bureau of Land Management,General Land Office Records,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Cobb County GIS,Tax Assessor GIS Parcel Polygon Data,ReportAll,GA parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
+Cobb County GIS,Tax Assessor Tabular Parcel Data,Bureau of Land Management,General Land Office Records,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Cobb County GIS,Tax Assessor Tabular Parcel Data,ReportAll,GA parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
+Cobb County GIS,Urban Planimetric Features,US Census Bureau,TIGER/Line Shapefiles 2025,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
 Colleton County government,Address points,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
 Colleton County government,Assessor Tax Extract,Regrid,South Carolina parcel data,Check field population and tax year.
 Colleton County government,Assessor Tax Extract,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
@@ -152,6 +161,8 @@ Fairfield County government,Property Tax Maps,ReportAll,South Carolina Parcel Da
 Florence County GIS,ParcelProfile,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
 Florence County GIS,ParcelProfile,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Florence County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Forsyth County GIS,Tax Parcel,ReportAll,GA parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
+Fulton County GIS,Tax Parcels,ReportAll,GA parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 Georgetown County GIS,PARCELATTRIBUTES,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
 Georgetown County GIS,PARCELATTRIBUTES,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Georgetown County GIS,Parcel Lines,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
@@ -159,6 +170,9 @@ Georgetown County GIS,Parcel Lines,ReportAll,South Carolina Parcel Data,Check co
 Georgetown County GIS,Parcels,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
 Georgetown County GIS,Parcels,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Georgetown County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Georgia Superior Court Clerks Cooperative Authority,Real property image access – Premium,Bureau of Land Management,General Land Office Records,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Georgia Superior Court Clerks Cooperative Authority,Real property image access – Regular,Bureau of Land Management,General Land Office Records,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Georgia Superior Court Clerks Cooperative Authority,Real property image access – Single-Use,Bureau of Land Management,General Land Office Records,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
 Greenville County GIS,1997 Color Aerial Photography at 1 and 2 Ft. Resolution,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
 Greenville County GIS,1997 Color Aerial Photography at 1 and 2 Ft. Resolution,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
 Greenville County GIS,2003 Color Aerial Photography at 0.5 Ft. Resolution,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
@@ -216,6 +230,11 @@ Greenwood County GIS,Online Maps assessor data,ReportAll,South Carolina Parcel D
 Greenwood County GIS,Tax Map Parcel Layer,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
 Greenwood County GIS,Tax Map Parcel Layer,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Greenwood County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Hall County GIS,Orthophotography,USDA,National Agriculture Imagery Program (NAIP),"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Hall County GIS,"Planimetric, streets, flood zones and soils",US Census Bureau,TIGER/Line Shapefiles 2025,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Hall County GIS,Tax Parcels,Bureau of Land Management,General Land Office Records,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Hall County GIS,Tax Parcels,ReportAll,GA parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
+Hall County GIS,Topographic contour data,USGS,3DEP Lidar Point Cloud,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
 Hamilton County GIS,Assessor Yearly Tax Maps,Bureau of Land Management,General Land Office Records,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
 Hamilton County GIS,Assessor Yearly Tax Maps,ReportAll,TN parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 Hamilton County GIS,Contours 2022 1 foot,USGS,3DEP Lidar Point Cloud,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
@@ -381,6 +400,12 @@ PublicGIS,Lee County Parcel map,ReportAll,South Carolina Parcel Data,Check count
 PublicGIS,Marlboro County Parcel map,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
 PublicGIS,Marlboro County Parcel map,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Regrid,Allendale County parcel data sample,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+ReportAll,GA parcel data,Cobb County GIS,Tax Assessor GIS Parcel Polygon Data,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,GA parcel data,Cobb County GIS,Tax Assessor Tabular Parcel Data,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,GA parcel data,Forsyth County GIS,Tax Parcel,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,GA parcel data,Fulton County GIS,Tax Parcels,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,GA parcel data,Hall County GIS,Tax Parcels,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,GA parcel data,Savannah Area Geographic Information System,Historical Parcel Digests,Local or state research lead. Compare license and vintage. No title determination.
 ReportAll,NC parcel data,Dare County Tax Department,County Parcel Data,Local or state research lead. Compare license and vintage. No title determination.
 ReportAll,NC parcel data,Durham City and County GIS,Parcel Information,Local or state research lead. Compare license and vintage. No title determination.
 ReportAll,NC parcel data,Mecklenburg County GIS,Tax Parcel Ownership Data,Local or state research lead. Compare license and vintage. No title determination.
@@ -424,6 +449,7 @@ Saluda County government,School Districts,US Census Bureau,TIGER/Line Unified Sc
 Saluda County government,Tax Parcel Search,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
 Saluda County government,Tax Parcel Search,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Saluda County land records office,Real Estate Records Search,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Savannah Area Geographic Information System,Historical Parcel Digests,ReportAll,GA parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 Spartanburg County GIS,2004 Aerial Data,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
 Spartanburg County GIS,2004 Aerial Data,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
 Spartanburg County GIS,Address Points,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
