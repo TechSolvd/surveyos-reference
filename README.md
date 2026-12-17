@@ -46,3 +46,5 @@ Use [state inventory](exports/state-inventory.csv) with [locality checklist](exp
 ## Publication
 
 Federal and South Carolina work merged in [PR 11](https://github.com/TechSolvd/surveyos-reference/pull/11). The initial bootstrap helpers and publication report are historical. Use signed topic branches and issue-closing PRs for later work. The private organization plan refused native rulesets and branch protection. Verify signatures, Actions results, base revision and resulting tree before integration.
+
+[Tennessee research and review](reports/review-tn.md)
