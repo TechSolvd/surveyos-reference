@@ -161,6 +161,9 @@ Fairfield County government,Property Tax Maps,ReportAll,South Carolina Parcel Da
 Florence County GIS,ParcelProfile,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
 Florence County GIS,ParcelProfile,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Florence County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Florida Department of Revenue,County parcel shapefiles PAR,ReportAll,FL parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
+Florida Department of Revenue,County parcel shapefiles PIN,ReportAll,FL parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
+Florida Department of Revenue,Statewide Parcel Data,ReportAll,FL parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 Forsyth County GIS,Tax Parcel,ReportAll,GA parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 Fulton County GIS,Tax Parcels,ReportAll,GA parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 Georgetown County GIS,PARCELATTRIBUTES,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
@@ -250,6 +253,9 @@ Hampton County government,Parcel inventory,Regrid,South Carolina parcel data,Lic
 Hampton County government,Parcel inventory,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Hampton County land records office,Deeds,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
 Hampton County land records office,Plats and surveys,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Hillsborough County Clerk of Court,Official Records Web Subscription Service,Bureau of Land Management,General Land Office Records,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Hillsborough County Property Appraiser,Parcel spreadsheet,ReportAll,FL parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
+Hillsborough County Property Appraiser,Parcels,ReportAll,FL parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 Horry County GIS,Addresses,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
 Horry County GIS,Building Footprints,Microsoft,US Building Footprints,Derived from imagery. Check vintage and ODbL.
 Horry County GIS,Flood Zones,FEMA,National Flood Hazard Layer,Effective NFHL where mapped. Check revisions.
@@ -304,6 +310,8 @@ Laurens County GIS,City Limit,US Census Bureau,TIGER/Line Places 2025,Remove CDP
 Laurens County GIS,Parcel,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
 Laurens County GIS,Parcel,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Laurens County GIS,Road,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Lee County GIS,ParcelCondoAddressPoints,ReportAll,FL parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
+Lee County GIS,ParcelData,ReportAll,FL parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 Lee County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
 Lexington County government,Address Points,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
 Lexington County government,County Boundary,US Census Bureau,TIGER/Line Shapefiles 2025,Generalized context only. Verify feature class and legal extent.
@@ -340,6 +348,10 @@ Mecklenburg County GIS,Open Mapping datasets,US Census Bureau,TIGER/Line Shapefi
 Mecklenburg County GIS,Tax Parcel Ownership Data,ReportAll,NC parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 Metro Nashville Planning Department,"Cadastral parcels, lots and subdivisions",ReportAll,TN parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 Metro Nashville Planning Department,Metro Maps parcel lookup,ReportAll,TN parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
+Miami-Dade County Clerk,Recorded instruments,Bureau of Land Management,General Land Office Records,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Miami-Dade County GIS,Compressed orthophotography,USDA,National Agriculture Imagery Program (NAIP),"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Miami-Dade County GIS,LiDAR data,USGS,3DEP Lidar Point Cloud,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Miami-Dade County GIS,Raw orthophotography,USDA,National Agriculture Imagery Program (NAIP),"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
 NC Center for Geographic Information and Analysis,NC OneMap Parcels,ReportAll,NC parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 NC Center for Geographic Information and Analysis,NC OneMap Parcels (pts),ReportAll,NC parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 NC Geodetic Survey,RTK service login,NOAA National Geodetic Survey,Survey Marks and Datasheets,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
@@ -365,6 +377,7 @@ Oconee County GIS,Railroad,US Census Bureau,TIGER/Line Shapefiles 2025,Generaliz
 Oconee County GIS,Roads,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
 Oconee County GIS,Zoning,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
 Oconee County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Orange County GIS,Parcels,ReportAll,FL parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 Orangeburg County government,Addresses,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
 Orangeburg County government,All Roads,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
 Orangeburg County government,Assessor tax information,Regrid,South Carolina parcel data,Check field population and tax year.
@@ -378,6 +391,7 @@ Orangeburg County government,Flood Hazard Area,FEMA,National Flood Hazard Layer,
 Orangeburg County government,Tax Parcels,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
 Orangeburg County government,Tax Parcels,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Orangeburg County land records office,Recorded deeds,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Palm Beach County Property Appraiser,Custom flat file reporting,Bureau of Land Management,General Land Office Records,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
 Pickens County GIS,Address Points,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
 Pickens County GIS,CAMA database,Regrid,South Carolina parcel data,"Partial alternative. Check product type, scope, terms, authority and dates separately."
 Pickens County GIS,CAMA printout,Regrid,South Carolina parcel data,"Partial alternative. Check product type, scope, terms, authority and dates separately."
@@ -400,6 +414,14 @@ PublicGIS,Lee County Parcel map,ReportAll,South Carolina Parcel Data,Check count
 PublicGIS,Marlboro County Parcel map,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
 PublicGIS,Marlboro County Parcel map,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Regrid,Allendale County parcel data sample,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+ReportAll,FL parcel data,Florida Department of Revenue,County parcel shapefiles PAR,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,FL parcel data,Florida Department of Revenue,County parcel shapefiles PIN,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,FL parcel data,Florida Department of Revenue,Statewide Parcel Data,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,FL parcel data,Hillsborough County Property Appraiser,Parcel spreadsheet,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,FL parcel data,Hillsborough County Property Appraiser,Parcels,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,FL parcel data,Lee County GIS,ParcelCondoAddressPoints,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,FL parcel data,Lee County GIS,ParcelData,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,FL parcel data,Orange County GIS,Parcels,Local or state research lead. Compare license and vintage. No title determination.
 ReportAll,GA parcel data,Cobb County GIS,Tax Assessor GIS Parcel Polygon Data,Local or state research lead. Compare license and vintage. No title determination.
 ReportAll,GA parcel data,Cobb County GIS,Tax Assessor Tabular Parcel Data,Local or state research lead. Compare license and vintage. No title determination.
 ReportAll,GA parcel data,Forsyth County GIS,Tax Parcel,Local or state research lead. Compare license and vintage. No title determination.

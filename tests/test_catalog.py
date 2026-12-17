@@ -103,3 +103,12 @@ class CatalogTests(unittest.TestCase):
         self.assertFalse(self.query("select * from jurisdiction_routes where endpoint like '%continuation-token=%'"))
         self.assertEqual(self.query("""select count(distinct geoid) from jurisdiction_routes
            where state='NC' and topic='parcels' and result like 'LISTED%'"""),[(100,)])
+
+    def test_local_route_evidence(self):
+        for state, topic, expected in [('TN', 'parcels', 86), ('GA', 'assessor', 159),
+                                       ('GA', 'plats', 159), ('FL', 'parcels', 67)]:
+            count = self.db.execute("""select count(distinct geoid) from jurisdiction_routes
+                where state=? and topic=? and result like 'LISTED%'""", (state, topic)).fetchone()[0]
+            self.assertEqual(count, expected)
+        self.assertFalse(self.query("""select 1 from jurisdiction_routes
+            where length(trim(url))=0 or length(trim(endpoint))=0 or bytes<0"""))
