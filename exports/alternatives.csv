@@ -1,0 +1,439 @@
+owner,title,alternative_owner,alternative_title,limitations
+Abbeville County GIS,Flood Zones,FEMA,National Flood Hazard Layer,Effective NFHL where mapped. Check revisions.
+Abbeville County GIS,Municipality,US Census Bureau,TIGER/Line Places 2025,Remove CDPs and confirm annexations.
+Abbeville County GIS,Railroad,SC Department of Transportation,RAILROADS,"Operational status only, verify recorded instruments."
+Abbeville County GIS,Railroad,US Census Bureau,TIGER/Line Shapefiles 2025,Generalized context only. Verify feature class and legal extent.
+Abbeville County GIS,Road Centerlines,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Abbeville County GIS,Site Address,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
+Abbeville County GIS,Taxparcel,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Abbeville County GIS,Taxparcel,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Abbeville County GIS,Zoning,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
+Abbeville County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Aiken County government,911 addressing,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
+Aiken County government,Aerial photo grid,USDA,NAIP Compressed County Mosaic image dates,Different acquisition and tiling. No county sheet equivalence.
+Aiken County government,Building footprints,Microsoft,US Building Footprints,Derived from imagery. Check vintage and ODbL.
+Aiken County government,County boundary,US Census Bureau,TIGER/Line Shapefiles 2025,Generalized context only. Verify feature class and legal extent.
+Aiken County government,Digital imagery,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Aiken County government,Digital imagery,USDA,National Agriculture Imagery Program (NAIP),Compare acquisition season and resolution.
+Aiken County government,Hydrology,USGS,3D Hydrography Program,Check basin and product coverage.
+Aiken County government,Parcels,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Aiken County government,Parcels,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Aiken County government,Parcels with parcel numbers only,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Aiken County government,Parcels with parcel numbers only,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Aiken County government,Street centerlines,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Aiken County government,Zoning,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
+Aiken County land records office,Plats of Property,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Aiken County land records office,Recorded deeds,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Allendale County land records office,Deeds,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Allendale County land records office,Plats,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Anderson County GIS,Addresses,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
+Anderson County GIS,Municipal Boundaries,US Census Bureau,TIGER/Line Places 2025,Remove CDPs and confirm annexations.
+Anderson County GIS,Orthophotography,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Anderson County GIS,Orthophotography,USDA,National Agriculture Imagery Program (NAIP),Compare acquisition season and resolution.
+Anderson County GIS,Parcel Zoning,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
+Anderson County GIS,Parcels,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Anderson County GIS,Parcels,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Anderson County GIS,Roads,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Anderson County GIS,Subdivisions,SC Department of Environmental Services,County Plat or Deed,Find original subdivision plat via custodian.
+Anderson County GIS,Tabular Tax Data,Regrid,South Carolina parcel data,Check field population and tax year.
+Anderson County GIS,Tabular Tax Data,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Anderson County GIS,Tax Districts,US Census Bureau,TIGER/Line Shapefiles 2025,Administrative context only. Cannot substitute for tax levy districts.
+Anderson County GIS,Zoning,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
+Anderson County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Bamberg County government,Parcel & GIS Maps,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Bamberg County government,Parcel & GIS Maps,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Bamberg County land records office,Real estate records,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Barnwell County government,Barnwell County Zoning 2017,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
+Barnwell County government,Ownership records,Regrid,South Carolina parcel data,Check field population and tax year.
+Barnwell County government,Ownership records,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Barnwell County government,Parcel maps,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Barnwell County government,Parcel maps,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Barnwell County land records office,Records Room deed research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Beaufort County government,Natural Resources GIS Map parcel boundaries,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Beaufort County government,Natural Resources GIS Map parcel boundaries,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Beaufort County government,Property Search,Regrid,South Carolina parcel data,Check field population and tax year.
+Beaufort County government,Property Search,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Beaufort County land records office,Old plat search,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Beaufort County land records office,Property records search,Regrid,South Carolina parcel data,Check field population and tax year.
+Beaufort County land records office,Property records search,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Berkeley County government,2023 Color Orthophotography,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Berkeley County government,2023 Color Orthophotography,USDA,National Agriculture Imagery Program (NAIP),Compare acquisition season and resolution.
+Berkeley County government,Building Footprints 2023,Microsoft,US Building Footprints,Derived from imagery. Check vintage and ODbL.
+Berkeley County government,Municipal Boundaries,US Census Bureau,TIGER/Line Places 2025,Remove CDPs and confirm annexations.
+Berkeley County government,Parcels with Attributes,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Berkeley County government,Parcels with Attributes,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Berkeley County government,Physical Addresses,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
+Berkeley County government,Streets with Address Ranges,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Berkeley County government,Streets with Names,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Berkeley County government,Zoning for Berkeley County,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
+Berkeley County government,Zoning for Goose Creek,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
+Berkeley County government,Zoning for Hanahan,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
+Berkeley County land records office,Deed images,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Berkeley County land records office,Plat images,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Calhoun County government,E-911 addresses,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
+Calhoun County government,Parcel maps,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Calhoun County government,Parcel maps,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Calhoun County government,Real property information,Regrid,South Carolina parcel data,Check field population and tax year.
+Calhoun County government,Real property information,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Calhoun County land records office,Property records,Regrid,South Carolina parcel data,Check field population and tax year.
+Calhoun County land records office,Property records,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Calhoun County land records office,Property records,SC Department of Environmental Services,County Plat or Deed,"Custodian directory. Verify in-person alternatives, copy rates and index dates."
+Charleston County government,Parcel map,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Charleston County government,Parcel map,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Charleston County government,Zoning,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
+Charleston County land records office,Deed Type and Date Search,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Charleston County land records office,Plats search,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Cherokee County GIS,Parcels,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Cherokee County GIS,Parcels,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Cherokee County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Cherokee County government,Proposed Community Zoning Maps,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
+Chester County government,Parcel maps,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Chester County government,Parcel maps,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Chester County government,Property tax lookup,Regrid,South Carolina parcel data,Check field population and tax year.
+Chester County government,Property tax lookup,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Chester County land records office,Deeds,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Chester County land records office,Office deed copies,SC Department of Environmental Services,County Plat or Deed,"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Chester County land records office,Plats,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Chesterfield County GIS,Aerial maps,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,View only. No print right inferred.
+Chesterfield County GIS,Tax maps,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Chesterfield County GIS,Tax maps,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Chesterfield County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Chesterfield County Register of Deeds,Recorded instrument copies,SC Department of Environmental Services,County Plat or Deed,"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Clarendon County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Colleton County government,Address points,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
+Colleton County government,Assessor Tax Extract,Regrid,South Carolina parcel data,Check field population and tax year.
+Colleton County government,Assessor Tax Extract,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Colleton County government,Parcel polygon,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Colleton County government,Parcel polygon,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Colleton County government,Street lines,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Colleton County land records office,Pre-August 1986 deed books,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Colleton County land records office,Pre-August 1986 deed indices,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Darlington County GIS,Assessor Data,Regrid,South Carolina parcel data,Check field population and tax year.
+Darlington County GIS,Assessor Data,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Darlington County GIS,Darlington County Parcel Viewer,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Darlington County GIS,Darlington County Parcel Viewer,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Darlington County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Dillon County Clerk of Court,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Dillon County GIS,Tax parcel mapping,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Dillon County GIS,Tax parcel mapping,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Dorchester County government,Address points,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
+Dorchester County government,Break lines,SC Department of Natural Resources,Hydro Breaklines,Check extraction rules and vintage.
+Dorchester County government,Contours,SC Department of Natural Resources,County Contours,"Check project extent, vintage and suitability."
+Dorchester County government,Current and historic parcels,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Dorchester County government,Current and historic parcels,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Dorchester County government,DEM,SC Department of Natural Resources,County DEM,Verify project and resolution.
+Dorchester County government,Incorporation limits,US Census Bureau,TIGER/Line Places 2025,Remove CDPs and confirm annexations.
+Dorchester County government,LiDAR,SC Department of Natural Resources,LiDAR LAS,"Check project extent, vintage and suitability."
+Dorchester County government,Oblique Aerial Imagery,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Dorchester County government,Oblique Aerial Imagery,USDA,National Agriculture Imagery Program (NAIP),Compare acquisition season and resolution.
+Dorchester County government,Ortho Photography,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Dorchester County government,Ortho Photography,USDA,National Agriculture Imagery Program (NAIP),Compare acquisition season and resolution.
+Dorchester County government,Parcel_PUBLIC,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Dorchester County government,Parcel_PUBLIC,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Dorchester County government,Road centerlines,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Dorchester County government,Subdivisions,SC Department of Environmental Services,County Plat or Deed,Find original subdivision plat via custodian.
+Dorchester County government,Tax Districts,US Census Bureau,TIGER/Line Shapefiles 2025,Administrative context only. Cannot substitute for tax levy districts.
+Dorchester County government,Zoning,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
+Dorchester County land records office,Property Deed Search,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Edgefield County government,Property information search,Regrid,South Carolina parcel data,Check field population and tax year.
+Edgefield County government,Property information search,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Edgefield County land records office,Deeds,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Edgefield County land records office,Plats,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Fairfield County government,Fairfield County Road Inventory,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Fairfield County government,Fairfield County Zoning Map,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
+Fairfield County government,Land transactions and liens,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Fairfield County government,Property Tax Maps,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Fairfield County government,Property Tax Maps,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Florence County GIS,ParcelProfile,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Florence County GIS,ParcelProfile,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Florence County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Georgetown County GIS,PARCELATTRIBUTES,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Georgetown County GIS,PARCELATTRIBUTES,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Georgetown County GIS,Parcel Lines,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Georgetown County GIS,Parcel Lines,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Georgetown County GIS,Parcels,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Georgetown County GIS,Parcels,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Georgetown County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Greenville County GIS,1997 Color Aerial Photography at 1 and 2 Ft. Resolution,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
+Greenville County GIS,1997 Color Aerial Photography at 1 and 2 Ft. Resolution,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Greenville County GIS,2003 Color Aerial Photography at 0.5 Ft. Resolution,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
+Greenville County GIS,2003 Color Aerial Photography at 0.5 Ft. Resolution,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Greenville County GIS,2006 Color Aerial Photography at 1.5 Ft. Resolution,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
+Greenville County GIS,2006 Color Aerial Photography at 1.5 Ft. Resolution,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Greenville County GIS,2008 Color Aerial Photography at 0.5 Ft. Resolution,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
+Greenville County GIS,2008 Color Aerial Photography at 0.5 Ft. Resolution,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Greenville County GIS,2009 Color Aerial Photography at 1.5 Ft. Resolution,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
+Greenville County GIS,2009 Color Aerial Photography at 1.5 Ft. Resolution,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Greenville County GIS,2010 Color Aerial Photography at 1.2 Ft. Resolution,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
+Greenville County GIS,2010 Color Aerial Photography at 1.2 Ft. Resolution,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Greenville County GIS,2011 Color Aerial Photography at 0.9 Ft. Resolution,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
+Greenville County GIS,2011 Color Aerial Photography at 0.9 Ft. Resolution,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Greenville County GIS,2012 Color Aerial Photography at 1.0 Ft. Resolution,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
+Greenville County GIS,2012 Color Aerial Photography at 1.0 Ft. Resolution,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Greenville County GIS,2013 Color Aerial Photography at 1.0 Ft. Resolution,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
+Greenville County GIS,2013 Color Aerial Photography at 1.0 Ft. Resolution,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Greenville County GIS,2014 Color Aerial Photography at 0.5 Ft. Resolution,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
+Greenville County GIS,2014 Color Aerial Photography at 0.5 Ft. Resolution,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Greenville County GIS,2016 Color Aerial Photography at 1.0 Ft. Resolution,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
+Greenville County GIS,2016 Color Aerial Photography at 1.0 Ft. Resolution,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Greenville County GIS,2017 Color Aerial Photography at 1.0 Ft. Resolution,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
+Greenville County GIS,2017 Color Aerial Photography at 1.0 Ft. Resolution,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Greenville County GIS,2018 Color Aerial Photography at 1.0 Ft. Resolution,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
+Greenville County GIS,2018 Color Aerial Photography at 1.0 Ft. Resolution,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Greenville County GIS,2019 Color Aerial Photography at 1.0 Ft. Resolution,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
+Greenville County GIS,2019 Color Aerial Photography at 1.0 Ft. Resolution,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Greenville County GIS,2020 Color Aerial Photography at 0.5 Ft. Resolution,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Greenville County GIS,2021 Color Aerial Photography at 1.0 Ft. Resolution,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Greenville County GIS,2022 Color Aerial Photography at 1.0 Ft. Resolution,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Greenville County GIS,2023 Color Aerial Photography at 0.5 Ft. Resolution,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Greenville County GIS,2024 Color Aerial Photography at 0.8 Ft. Resolution,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Greenville County GIS,2025 Color Aerial Photography at 0.5 Ft. Resolution,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Greenville County GIS,2026 Color Aerial Photography at 0.5 Ft. Resolution,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Greenville County GIS,Address Points,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
+Greenville County GIS,County Boundary,US Census Bureau,TIGER/Line Shapefiles 2025,Generalized context only. Verify feature class and legal extent.
+Greenville County GIS,Geodetic Monumentation,NOAA National Geodetic Survey,Survey Marks and Datasheets,"Check project extent, vintage and suitability."
+Greenville County GIS,Municipal Boundaries,US Census Bureau,TIGER/Line Places 2025,Remove CDPs and confirm annexations.
+Greenville County GIS,Railroads,SC Department of Transportation,RAILROADS,"Operational status only, verify recorded instruments."
+Greenville County GIS,Railroads,US Census Bureau,TIGER/Line Shapefiles 2025,Generalized context only. Verify feature class and legal extent.
+Greenville County GIS,School Districts,US Census Bureau,TIGER/Line Unified School Districts 2025,Check district type.
+Greenville County GIS,Spot Elevations,SC Department of Natural Resources,County DEM,"Screening only. Compare vintage, resolution and authority."
+Greenville County GIS,Street Centerlines,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Greenville County GIS,Subdivisions,SC Department of Environmental Services,County Plat or Deed,Find original subdivision plat via custodian.
+Greenville County GIS,Tax Districts,US Census Bureau,TIGER/Line Shapefiles 2025,Administrative context only. Cannot substitute for tax levy districts.
+Greenville County GIS,Tax Parcels & Ownership Information,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Greenville County GIS,Tax Parcels & Ownership Information,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Greenville County GIS,Topographic Contours,SC Department of Natural Resources,County Contours,"Check project extent, vintage and suitability."
+Greenville County GIS,Zoning,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
+Greenville County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Greenwood County GIS,Large format property map,Regrid,South Carolina parcel data,"Licensed geometry context only, no map reproduction rights inferred."
+Greenwood County GIS,Online Maps assessor data,Regrid,South Carolina parcel data,Check field population and tax year.
+Greenwood County GIS,Online Maps assessor data,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Greenwood County GIS,Tax Map Parcel Layer,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Greenwood County GIS,Tax Map Parcel Layer,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Greenwood County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Hampton County government,Parcel inventory,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Hampton County government,Parcel inventory,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Hampton County land records office,Deeds,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Hampton County land records office,Plats and surveys,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Horry County GIS,Addresses,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
+Horry County GIS,Building Footprints,Microsoft,US Building Footprints,Derived from imagery. Check vintage and ODbL.
+Horry County GIS,Flood Zones,FEMA,National Flood Hazard Layer,Effective NFHL where mapped. Check revisions.
+Horry County GIS,Hydrography,USGS,3D Hydrography Program,Check basin and product coverage.
+Horry County GIS,Municipalities,US Census Bureau,TIGER/Line Places 2025,Remove CDPs and confirm annexations.
+Horry County GIS,Parcel Line Dimensions,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Horry County GIS,Parcel Line Dimensions,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Horry County GIS,Parcels,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Horry County GIS,Parcels,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Horry County GIS,Retired Parcels,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Horry County GIS,Retired Parcels,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Horry County GIS,Roads,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Horry County GIS,Zoning,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
+Horry County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Jasper County government,Permit parcel search,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Jasper County government,Permit parcel search,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Jasper County land records office,Register of Deeds Online Service,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Kershaw County government,2001 MrSID imagery,USDA,National Agriculture Imagery Program (NAIP),"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Kershaw County government,2007 MrSID imagery,USDA,National Agriculture Imagery Program (NAIP),"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Kershaw County government,2016 MrSID imagery,USDA,National Agriculture Imagery Program (NAIP),"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Kershaw County government,2020 MrSID imagery,USDA,National Agriculture Imagery Program (NAIP),"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Kershaw County government,Addresses,US Department of Transportation,National Address Database,"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Kershaw County government,All GIS including municipal limits,US Census Bureau,TIGER/Line Places 2025,"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Kershaw County government,Boundaries,SC Department of Transportation,COUNTY_BOUNDARY,"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Kershaw County government,CAMA,Regrid,South Carolina parcel data,"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Kershaw County government,FEMA Flood Map 2018,FEMA,National Flood Hazard Layer,Effective NFHL where mapped. Check revisions.
+Kershaw County government,Kershaw County Zoning,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
+Kershaw County government,Parcel layer with CAMA,ReportAll,South Carolina Parcel Data,"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Kershaw County government,Parcel layer without CAMA,ReportAll,South Carolina Parcel Data,"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Kershaw County government,Property Search,Regrid,South Carolina parcel data,Check field population and tax year.
+Kershaw County government,Property Search,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Kershaw County government,Roads,US Census Bureau,TIGER/Line All Roads 2025,"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Kershaw County land records office,Deed indexes and images 1791–1990,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Kershaw County land records office,Deed indexes and images since December 1990,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Kershaw County land records office,Plat indexes and images 1791–1990,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Kershaw County land records office,Plat indexes and images since December 1990,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Lancaster County government,Deed images,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Lancaster County government,Lancaster SC Deeds,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Lancaster County government,Plat images,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Lancaster County government,Recorded restrictions,SC Department of Environmental Services,County Plat or Deed,"Custodian directory. Verify in-person alternatives, copy rates and index dates."
+Lancaster County government,Tax parcel maps,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Lancaster County government,Tax parcel maps,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Lancaster County government,Town of Kershaw zoning map,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
+Laurens County Clerk of Court,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Laurens County GIS,AddressPoint,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
+Laurens County GIS,City Limit,US Census Bureau,TIGER/Line Places 2025,Remove CDPs and confirm annexations.
+Laurens County GIS,Parcel,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Laurens County GIS,Parcel,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Laurens County GIS,Road,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Lee County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Lexington County government,Address Points,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
+Lexington County government,County Boundary,US Census Bureau,TIGER/Line Shapefiles 2025,Generalized context only. Verify feature class and legal extent.
+Lexington County government,FEMA Floodplains,FEMA,National Flood Hazard Layer,Effective NFHL where mapped. Check revisions.
+Lexington County government,Hydro,USGS,3D Hydrography Program,Check basin and product coverage.
+Lexington County government,Municipalities,US Census Bureau,TIGER/Line Places 2025,Remove CDPs and confirm annexations.
+Lexington County government,Ortho photos March 1989,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
+Lexington County government,Ortho photos March 1989,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Lexington County government,Ortho photos March 1989,USDA,National Agriculture Imagery Program (NAIP),Compare acquisition season and resolution.
+Lexington County government,Ortho photos March 1996,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
+Lexington County government,Ortho photos March 1996,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Lexington County government,Ortho photos March 1996,USDA,National Agriculture Imagery Program (NAIP),Compare acquisition season and resolution.
+Lexington County government,Ortho photos March 2003,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
+Lexington County government,Ortho photos March 2003,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Lexington County government,Ortho photos March 2003,USDA,National Agriculture Imagery Program (NAIP),Compare acquisition season and resolution.
+Lexington County government,Parcels,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Lexington County government,Parcels,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Lexington County government,Railroads,SC Department of Transportation,RAILROADS,"Operational status only, verify recorded instruments."
+Lexington County government,Railroads,US Census Bureau,TIGER/Line Shapefiles 2025,Generalized context only. Verify feature class and legal extent.
+Lexington County government,Roads,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Lexington County government,Topographic Maps March 1989,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
+Lexington County government,Topographic Maps March 2003,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
+Lexington County government,Zoning,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
+Lexington County land records office,Deed copies,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Lexington County land records office,Deed index,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Lexington County land records office,Plats,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Marion County Clerk of Court,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Marlboro County Clerk of Court,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+McCormick County Clerk of Court,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+McCormick County GIS,Parcels,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+McCormick County GIS,Parcels,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+McCormick County GIS,Roads,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Newberry County government,GIS parcel layer,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Newberry County government,GIS parcel layer,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Newberry County government,Property Lookup,Regrid,South Carolina parcel data,Check field population and tax year.
+Newberry County government,Property Lookup,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Newberry County government,Zoning lookup,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
+Newberry County land records office,Deed records,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Newberry County land records office,Plat records,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Oconee County GIS,Addresses,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
+Oconee County GIS,Major_Roads,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Oconee County GIS,Municipalities,US Census Bureau,TIGER/Line Places 2025,Remove CDPs and confirm annexations.
+Oconee County GIS,Parcels,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Oconee County GIS,Parcels,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Oconee County GIS,Property Record Search,Regrid,South Carolina parcel data,Check field population and tax year.
+Oconee County GIS,Property Record Search,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Oconee County GIS,Railroad,SC Department of Transportation,RAILROADS,"Operational status only, verify recorded instruments."
+Oconee County GIS,Railroad,US Census Bureau,TIGER/Line Shapefiles 2025,Generalized context only. Verify feature class and legal extent.
+Oconee County GIS,Roads,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Oconee County GIS,Zoning,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
+Oconee County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Orangeburg County government,Addresses,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
+Orangeburg County government,All Roads,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Orangeburg County government,Assessor tax information,Regrid,South Carolina parcel data,Check field population and tax year.
+Orangeburg County government,Assessor tax information,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Orangeburg County government,AssessorPropCards_ExportTable,Regrid,South Carolina parcel data,Check field population and tax year.
+Orangeburg County government,AssessorPropCards_ExportTable,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Orangeburg County government,Building Footprints,Microsoft,US Building Footprints,Derived from imagery. Check vintage and ODbL.
+Orangeburg County government,City Limits,US Census Bureau,TIGER/Line Places 2025,Remove CDPs and confirm annexations.
+Orangeburg County government,County Boundary,US Census Bureau,TIGER/Line Shapefiles 2025,Generalized context only. Verify feature class and legal extent.
+Orangeburg County government,Flood Hazard Area,FEMA,National Flood Hazard Layer,Effective NFHL where mapped. Check revisions.
+Orangeburg County government,Tax Parcels,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Orangeburg County government,Tax Parcels,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Orangeburg County land records office,Recorded deeds,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Pickens County GIS,Address Points,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
+Pickens County GIS,CAMA database,Regrid,South Carolina parcel data,"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Pickens County GIS,CAMA printout,Regrid,South Carolina parcel data,"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Pickens County GIS,Digital Terrain Models,SC Department of Natural Resources,County DEM,"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Pickens County GIS,Flood,FEMA,National Flood Hazard Layer,Effective NFHL where mapped. Check revisions.
+Pickens County GIS,Monochrome orthophotography,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Pickens County GIS,Parcels,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Pickens County GIS,Parcels,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Pickens County GIS,Planimetric layers,US Census Bureau,TIGER/Line All Roads 2025,"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Pickens County GIS,Roads,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Pickens County GIS,Tax Districts,US Census Bureau,TIGER/Line Shapefiles 2025,Administrative context only. Cannot substitute for tax levy districts.
+Pickens County GIS,True color orthophotography,USDA,National Agriculture Imagery Program (NAIP),"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Pickens County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+PublicGIS,Edgefield County Parcel map,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+PublicGIS,Edgefield County Parcel map,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+PublicGIS,Kershaw County Parcel map,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+PublicGIS,Kershaw County Parcel map,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+PublicGIS,Lee County Parcel map,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+PublicGIS,Lee County Parcel map,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+PublicGIS,Marlboro County Parcel map,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+PublicGIS,Marlboro County Parcel map,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Regrid,Allendale County parcel data sample,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Richland County government,Addresses,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
+Richland County government,Contours 2 or 10 ft,SC Department of Natural Resources,County Contours,"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Richland County government,DEM 15 ft,SC Department of Natural Resources,County DEM,"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Richland County government,Historical imagery 1996–2009,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Richland County government,Licensed GIS data requests,SC Department of Transportation,Roadway Data,Roads only. Confirm scope.
+Richland County government,Municipal limits,US Census Bureau,TIGER/Line Places 2025,"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Richland County government,Parcels,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Richland County government,Parcels,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Richland County government,Roads with address ranges,US Census Bureau,TIGER/Line All Roads 2025,"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Richland County government,Survey control,NOAA National Geodetic Survey,Survey Marks and Datasheets,"Partial alternative. Check product type, scope, terms, authority and dates separately."
+Richland County government,Tax districts,US Census Bureau,TIGER/Line Shapefiles 2025,Administrative context only. Cannot substitute for tax levy districts.
+Richland County government,Zoning,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
+Richland County land records office,Oversized plats,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Richland County land records office,Register of Deeds online records,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+SC Revenue and Fiscal Affairs Office,SC_2020_NIR,USDA,National Agriculture Imagery Program (NAIP),"Check vintage, resolution, seasonal cover and actual download rights."
+SC Revenue and Fiscal Affairs Office,SC_2020_RGB,USDA,National Agriculture Imagery Program (NAIP),"Check vintage, resolution, seasonal cover and actual download rights."
+SC Revenue and Fiscal Affairs Office,SC_2023_NIR,USDA,National Agriculture Imagery Program (NAIP),"Check vintage, resolution, seasonal cover and actual download rights."
+SC Revenue and Fiscal Affairs Office,SC_2023_RGB,USDA,National Agriculture Imagery Program (NAIP),"Check vintage, resolution, seasonal cover and actual download rights."
+Saluda County government,Address Points,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
+Saluda County government,Centerlines,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Saluda County government,County land-use zoning,US Census Bureau,TIGER/Line Places 2025,Use incorporated place to identify a potential municipal custodian only. A place boundary cannot determine zoning.
+Saluda County government,FEMA Flood Areas,FEMA,National Flood Hazard Layer,Effective NFHL where mapped. Check revisions.
+Saluda County government,Imagery,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Saluda County government,Imagery,USDA,National Agriculture Imagery Program (NAIP),Compare acquisition season and resolution.
+Saluda County government,Municipal Boundaries,US Census Bureau,TIGER/Line Places 2025,Remove CDPs and confirm annexations.
+Saluda County government,Parcel inventory,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Saluda County government,Parcel inventory,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Saluda County government,School Districts,US Census Bureau,TIGER/Line Unified School Districts 2025,Check district type.
+Saluda County government,Tax Parcel Search,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Saluda County government,Tax Parcel Search,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Saluda County land records office,Real Estate Records Search,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Spartanburg County GIS,2004 Aerial Data,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
+Spartanburg County GIS,2004 Aerial Data,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Spartanburg County GIS,Address Points,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
+Spartanburg County GIS,"Aerial Data 2011, 2013 and 2016",SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Spartanburg County GIS,Contour Data,SC Department of Natural Resources,County Contours,"Check project extent, vintage and suitability."
+Spartanburg County GIS,County Line,SC Department of Transportation,COUNTY_BOUNDARY,"Screening only. Compare vintage, resolution and authority."
+Spartanburg County GIS,FEMA Flood Plains,FEMA,National Flood Hazard Layer,Effective NFHL where mapped. Check revisions.
+Spartanburg County GIS,Municipalities,US Census Bureau,TIGER/Line Places 2025,Remove CDPs and confirm annexations.
+Spartanburg County GIS,OneMap property information,Regrid,South Carolina parcel data,Check field population and tax year.
+Spartanburg County GIS,OneMap property information,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Spartanburg County GIS,Parcels,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Spartanburg County GIS,Parcels,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Spartanburg County GIS,Railroad,SC Department of Transportation,RAILROADS,"Operational status only, verify recorded instruments."
+Spartanburg County GIS,Railroad,US Census Bureau,TIGER/Line Shapefiles 2025,Generalized context only. Verify feature class and legal extent.
+Spartanburg County GIS,School Districts,US Census Bureau,TIGER/Line Unified School Districts 2025,Check district type.
+Spartanburg County GIS,Streets,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Spartanburg County GIS,Zoning Districts,Regrid,South Carolina parcel data,Partial standardized matches only. Confirm ordinance and overlays.
+Spartanburg County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Sumter County GIS,Parcel,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Sumter County GIS,Parcel,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Sumter County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Union County GIS,2011 Orthoimagery,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
+Union County GIS,2011 Orthoimagery,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+Union County GIS,2011 Orthoimagery,USDA,National Agriculture Imagery Program (NAIP),Compare acquisition season and resolution.
+Union County GIS,Municipal Boundaries,US Census Bureau,TIGER/Line Places 2025,Remove CDPs and confirm annexations.
+Union County GIS,Online Property Search,Regrid,South Carolina parcel data,Check field population and tax year.
+Union County GIS,Online Property Search,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Union County GIS,Ownership information only,Regrid,South Carolina parcel data,Check field population and tax year.
+Union County GIS,Ownership information only,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Union County GIS,Railroads,SC Department of Transportation,RAILROADS,"Operational status only, verify recorded instruments."
+Union County GIS,Railroads,US Census Bureau,TIGER/Line Shapefiles 2025,Generalized context only. Verify feature class and legal extent.
+Union County GIS,Street Centerlines with Address Ranges,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Union County GIS,Tax Parcel lines with ownership information,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+Union County GIS,Tax Parcel lines with ownership information,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+Union County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+WTH Technology,Clarendon County Parcels,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+WTH Technology,Clarendon County Parcels,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+WTH Technology,Clarendon County Roads,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+WTH Technology,Marion County Parcels,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+WTH Technology,Marion County Parcels,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+WTH Technology,Marion County Roads,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+WTH Technology,Williamsburg County Parcels,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+WTH Technology,Williamsburg County Parcels,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+WTH Technology,Williamsburg County Roads,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
+Williamsburg County Clerk of Court,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+York County government,1ft contours,SC Department of Natural Resources,County Contours,"Check project extent, vintage and suitability."
+York County government,CAMA Data,Regrid,South Carolina parcel data,Check field population and tax year.
+York County government,CAMA Data,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+York County government,Orthophotography,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
+York County government,Orthophotography,USDA,National Agriculture Imagery Program (NAIP),Compare acquisition season and resolution.
+York County government,Ownership,Regrid,South Carolina parcel data,Check field population and tax year.
+York County government,Ownership,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+York County government,Parcel lines,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
+York County government,Parcel lines,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
+York County land records office,Deeds,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+York County land records office,Plats,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.

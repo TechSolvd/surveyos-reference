@@ -1,0 +1,14 @@
+# Independent federal review
+
+2026-12-17 • Upstate researcher • Selected federal TSV records
+
+I reviewed provider documentation independently. I did not fetch survey observations, soil records, flood products or terrain tiles. The assessments below cover retrieval feasibility. Production rate limits and continuous availability remain untested.
+
+| Record | Result and operational constraint |
+|---|---|
+| FEMA NFHL, FIRM, FIS and map changes | The [direct download guide](https://msc.fema.gov/msccontent/FEMA_Hazard_Products_Direct_Download.pdf#page=2) supports free retrieval by product ID. I matched all four identifier rules, including the community suffix on a letter case number. AUTOMATED applies once the correct identifier is known. A URL prefix alone cannot discover the effective panel or establish that a change applies to a specific parcel. |
+| NOAA CORS | [NGS instructions](https://www.ngs.noaa.gov/CORS/data.shtml) document direct object retrieval and distinguish station log filenames from daily observation keys. Both automated paths are reasonable with fully constructed keys. Preserve original samples before the 30-day decimation when needed. The custom UFCORS path reasonably remains manual. The examples show no credential step. Reuse rights remain unresolved here. |
+| USGS 3DEP and TNM | [USGS product descriptions](https://www.usgs.gov/faqs/what-types-elevation-datasets-are-available-what-formats-do-they-come-and-where-can-i-download) support free, no-account access. The [usage FAQ](https://www.usgs.gov/faqs/are-there-any-costs-or-restrictions-usage-data-downloaded-national-map) establishes public domain status for downloaded TNM data and requests attribution. It also directs bulk vector requests to a separate process. Limit automated contour retrieval to selected staged files. The [API documentation](https://tnmaccess.nationalmap.gov/api/v1/docs) returned a dynamic shell and the research client could not open the schema. I could not independently confirm request parameters or pagination. |
+| NRCS SSURGO | [NRCS](https://www.nrcs.usda.gov/resources/data-and-reports/soil-survey-geographic-database-ssurgo) confirms geographic shapefiles and text attributes by soil survey area. Areas may cross county lines. [Soil Data Access help](https://sdmdataaccess.sc.egov.usda.gov/WebServiceHelp.aspx) confirms SQL POST and XML or JSON results. Automated targeted reads are technically supported. The published WFS maximum of 250,000 features does not establish a POST row limit. No query submitted. These pages support public service discovery but do not independently establish commercial licensing. |
+
+I found no purchase requirement in these access instructions. Explicit free-download language was strongest for USGS and FEMA. Keep undocumented terms unresolved and distinguish scheduled discovery from individual file retrieval.

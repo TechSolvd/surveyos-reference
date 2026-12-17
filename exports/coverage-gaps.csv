@@ -1,0 +1,645 @@
+area,topic,status,question
+Abbeville,addresses,partial,Verify local terms and currency. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Abbeville,assessor,open,Local method unresolved. South Carolina parcel data — Check field population and tax year.
+Abbeville,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Abbeville,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Abbeville,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Abbeville,historical imagery,partial,New local evidence. USC aerial photograph index 1949. Browse result. Index reference only. Verify actual frame availability and permissions separately.
+Abbeville,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Abbeville,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Abbeville,municipal,partial,Verify local terms and currency. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Abbeville,other,partial,Verify local terms and currency. IMPACT Floodplain Map Viewer — Flood screening only.
+Abbeville,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Abbeville,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Abbeville,roads,partial,Verify local terms and currency. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Abbeville,zoning,partial,Verify local terms and currency. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Aiken,addresses,partial,Verify local terms and currency. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Aiken,assessor,open,Local method unresolved. South Carolina parcel data — Check field population and tax year.
+Aiken,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Aiken,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Aiken,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Aiken,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Aiken,imagery,partial,Verify local terms and currency. SC_2023_RGB — Display only. Check local newer flights.
+Aiken,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Aiken,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Aiken,other,partial,Verify local terms and currency. IMPACT Floodplain Map Viewer — Flood screening only.
+Aiken,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Aiken,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Aiken,roads,partial,Verify local terms and currency. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Aiken,zoning,partial,Verify local terms and currency. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Allendale,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Allendale,assessor,open,Local method unresolved. South Carolina parcel data — Check field population and tax year.
+Allendale,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Allendale,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Allendale,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Allendale,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Allendale,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Allendale,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Allendale,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Allendale,other,partial,Verify local terms and currency. IMPACT Floodplain Map Viewer — Flood screening only.
+Allendale,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Allendale,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Allendale,roads,open,Local method unresolved. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Allendale,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Anderson,addresses,partial,Verify local terms and currency. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Anderson,assessor,partial,Verify local terms and currency. South Carolina parcel data — Check field population and tax year.
+Anderson,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Anderson,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Anderson,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Anderson,historical imagery,partial,New local evidence. USC aerial photograph index 1979. Item metadata marks index public domain. Index reference only. Verify actual frame availability and permissions separately.
+Anderson,imagery,partial,Verify local terms and currency. SC_2023_RGB — Display only. Check local newer flights.
+Anderson,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Anderson,municipal,partial,Verify local terms and currency. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Anderson,other,partial,Verify local terms and currency. IMPACT Floodplain Map Viewer — Flood screening only.
+Anderson,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Anderson,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Anderson,roads,partial,Verify local terms and currency. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Anderson,zoning,partial,Verify local terms and currency. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Bamberg,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Bamberg,assessor,open,Local method unresolved. South Carolina parcel data — Check field population and tax year.
+Bamberg,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Bamberg,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Bamberg,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Bamberg,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Bamberg,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Bamberg,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Bamberg,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Bamberg,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+Bamberg,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Bamberg,plats,open,Local method unresolved. County Plat or Deed — Custodian directory only.
+Bamberg,roads,open,Local method unresolved. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Bamberg,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Barnwell,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Barnwell,assessor,partial,Verify local terms and currency. South Carolina parcel data — Check field population and tax year.
+Barnwell,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Barnwell,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Barnwell,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Barnwell,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Barnwell,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Barnwell,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Barnwell,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Barnwell,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+Barnwell,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Barnwell,plats,partial,Custodian referral only. Confirm plat access and fees.
+Barnwell,roads,open,Local method unresolved. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Barnwell,zoning,partial,Verify local terms and currency. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Beaufort,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Beaufort,assessor,partial,Verify local terms and currency. South Carolina parcel data — Check field population and tax year.
+Beaufort,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Beaufort,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Beaufort,deeds,partial,Real property search and old plat indexes are separate. Confirm image charges.
+Beaufort,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Beaufort,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Beaufort,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Beaufort,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Beaufort,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+Beaufort,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Beaufort,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Beaufort,roads,open,Local method unresolved. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Beaufort,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Berkeley,addresses,partial,Verify local terms and currency. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Berkeley,assessor,partial,"New local evidence. Advanced Map permits search by TMS, owner name, address and street. Aerial display lists 1995, 2004, 2006, 2009, 2011, 2014, 2018, 2020 and 2023. No license to download implied."
+Berkeley,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Berkeley,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Berkeley,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Berkeley,historical imagery,partial,"New local evidence. Advanced Map permits search by TMS, owner name, address and street. Aerial display lists 1995, 2004, 2006, 2009, 2011, 2014, 2018, 2020 and 2023. No license to download implied."
+Berkeley,imagery,partial,Verify local terms and currency. SC_2023_RGB — Display only. Check local newer flights.
+Berkeley,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Berkeley,municipal,partial,Verify local terms and currency. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Berkeley,other,partial,Verify local terms and currency. IMPACT Floodplain Map Viewer — Flood screening only.
+Berkeley,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Berkeley,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Berkeley,roads,partial,Verify local terms and currency. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Berkeley,zoning,partial,Verify local terms and currency. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Calhoun,addresses,partial,Verify local terms and currency. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Calhoun,assessor,partial,Verify local terms and currency. South Carolina parcel data — Check field population and tax year.
+Calhoun,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Calhoun,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Calhoun,deeds,partial,Clerk links paid search. Confirm plat series and dates.
+Calhoun,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Calhoun,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Calhoun,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Calhoun,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Calhoun,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+Calhoun,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Calhoun,plats,open,Local method unresolved. County Plat or Deed — Custodian directory only.
+Calhoun,roads,open,Local method unresolved. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Calhoun,zoning,partial,"New local evidence. Sandy Run zoning PDF includes road centerlines and railroads. Limited study area, 2020 path. Municipal and countywide zoning reach and GIS downloads unverified."
+Charleston,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Charleston,assessor,open,Local method unresolved. South Carolina parcel data — Check field population and tax year.
+Charleston,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Charleston,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Charleston,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Charleston,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Charleston,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Charleston,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Charleston,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Charleston,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+Charleston,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Charleston,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Charleston,roads,open,Local method unresolved. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Charleston,zoning,partial,Verify local terms and currency. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Cherokee,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Cherokee,assessor,open,Local method unresolved. South Carolina parcel data — Check field population and tax year.
+Cherokee,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Cherokee,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Cherokee,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Cherokee,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Cherokee,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Cherokee,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Cherokee,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Cherokee,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+Cherokee,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Cherokee,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Cherokee,roads,open,Local method unresolved. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Cherokee,zoning,partial,Verify local terms and currency. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Chester,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Chester,assessor,partial,Verify local terms and currency. South Carolina parcel data — Check field population and tax year.
+Chester,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Chester,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Chester,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Chester,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Chester,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Chester,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Chester,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Chester,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+Chester,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Chester,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Chester,roads,open,Local method unresolved. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Chester,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Chesterfield,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Chesterfield,assessor,open,Local method unresolved. South Carolina parcel data — Check field population and tax year.
+Chesterfield,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Chesterfield,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Chesterfield,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Chesterfield,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Chesterfield,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Chesterfield,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Chesterfield,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Chesterfield,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+Chesterfield,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Chesterfield,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Chesterfield,roads,open,Local method unresolved. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Chesterfield,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Clarendon,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Clarendon,assessor,open,Local method unresolved. South Carolina parcel data — Check field population and tax year.
+Clarendon,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Clarendon,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Clarendon,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Clarendon,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Clarendon,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Clarendon,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Clarendon,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Clarendon,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+Clarendon,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Clarendon,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Clarendon,roads,partial,Verify local terms and currency. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Clarendon,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Colleton,addresses,partial,Verify local terms and currency. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Colleton,assessor,partial,Verify local terms and currency. South Carolina parcel data — Check field population and tax year.
+Colleton,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Colleton,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Colleton,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Colleton,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Colleton,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Colleton,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Colleton,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Colleton,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+Colleton,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Colleton,plats,partial,New local evidence. Recorder includes plats and easements and supplies public document lookup terminals. Confirm copy fees and digitized span.
+Colleton,roads,partial,Verify local terms and currency. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Colleton,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Darlington,addresses,partial,New local evidence. Planning maintains address points and roads and manages county ROW acquisition and drainage easements. Requestability and GIS license not established.
+Darlington,assessor,partial,Verify local terms and currency. South Carolina parcel data — Check field population and tax year.
+Darlington,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Darlington,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Darlington,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Darlington,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Darlington,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Darlington,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Darlington,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Darlington,other,partial,New local evidence. Planning maintains address points and roads and manages county ROW acquisition and drainage easements. Requestability and GIS license not established.
+Darlington,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Darlington,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Darlington,roads,partial,New local evidence. Planning maintains address points and roads and manages county ROW acquisition and drainage easements. Requestability and GIS license not established.
+Darlington,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Dillon,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Dillon,assessor,open,Local method unresolved. South Carolina parcel data — Check field population and tax year.
+Dillon,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Dillon,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Dillon,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Dillon,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Dillon,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Dillon,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Dillon,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Dillon,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+Dillon,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Dillon,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Dillon,roads,open,Local method unresolved. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Dillon,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Dorchester,addresses,partial,Verify local terms and currency. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Dorchester,assessor,open,Local method unresolved. South Carolina parcel data — Check field population and tax year.
+Dorchester,contours,partial,"Verify local terms and currency. County Contours — Check project extent, vintage and suitability."
+Dorchester,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Dorchester,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Dorchester,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Dorchester,imagery,partial,Verify local terms and currency. SC_2023_RGB — Display only. Check local newer flights.
+Dorchester,lidar,partial,"Verify local terms and currency. LiDAR LAS — Check project extent, vintage and suitability."
+Dorchester,municipal,partial,Verify local terms and currency. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Dorchester,other,partial,Verify local terms and currency. IMPACT Floodplain Map Viewer — Flood screening only.
+Dorchester,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Dorchester,plats,open,Local method unresolved. County Plat or Deed — Custodian directory only.
+Dorchester,roads,partial,Verify local terms and currency. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Dorchester,zoning,partial,Verify local terms and currency. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Edgefield,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Edgefield,assessor,partial,Verify local terms and currency. South Carolina parcel data — Check field population and tax year.
+Edgefield,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Edgefield,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Edgefield,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Edgefield,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Edgefield,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Edgefield,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Edgefield,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Edgefield,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+Edgefield,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Edgefield,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Edgefield,roads,open,Local method unresolved. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Edgefield,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Fairfield,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Fairfield,assessor,partial,Verify local terms and currency. South Carolina parcel data — Check field population and tax year.
+Fairfield,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Fairfield,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Fairfield,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Fairfield,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Fairfield,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Fairfield,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Fairfield,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Fairfield,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+Fairfield,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Fairfield,plats,partial,Custodian referral only. Confirm plat access and fees.
+Fairfield,roads,partial,Verify local terms and currency. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Fairfield,zoning,partial,Verify local terms and currency. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Florence,addresses,partial,"New local evidence. GISViewer legend shows Address 0, MunicipalBoundary 6, Roads 9, Zoning 11 and FloodPlain_Panels 5. Confirm release terms with county."
+Florence,assessor,partial,New local evidence. Indexed layer exposes OWNERNAME. Check currency and use terms before attempting a join.
+Florence,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Florence,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Florence,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Florence,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Florence,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Florence,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Florence,municipal,partial,"New local evidence. GISViewer legend shows Address 0, MunicipalBoundary 6, Roads 9, Zoning 11 and FloodPlain_Panels 5. Confirm release terms with county."
+Florence,other,partial,"New local evidence. GISViewer legend shows Address 0, MunicipalBoundary 6, Roads 9, Zoning 11 and FloodPlain_Panels 5. Confirm release terms with county."
+Florence,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Florence,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Florence,roads,partial,"New local evidence. GISViewer legend shows Address 0, MunicipalBoundary 6, Roads 9, Zoning 11 and FloodPlain_Panels 5. Confirm release terms with county."
+Florence,zoning,partial,"New local evidence. GISViewer legend shows Address 0, MunicipalBoundary 6, Roads 9, Zoning 11 and FloodPlain_Panels 5. Confirm release terms with county."
+Georgetown,addresses,partial,"New local evidence. Service lists E911_Address_New 0, E911_Roads 1 and E911_Incorporated_Community 2. WKID 3361 cap 2000. Verify authorization."
+Georgetown,assessor,partial,New local evidence. Alternate FeatureServer layers list parcel relationship and PARCELATTRIBUTES 7 with Owner2 and pagination. No data requested. Verify relationship keys.
+Georgetown,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Georgetown,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Georgetown,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Georgetown,historical imagery,partial,New local evidence. 2022 aerial MapServer indexed. No bulk extraction rights established.
+Georgetown,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Georgetown,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Georgetown,municipal,partial,"New local evidence. Service lists E911_Address_New 0, E911_Roads 1 and E911_Incorporated_Community 2. WKID 3361 cap 2000. Verify authorization."
+Georgetown,other,partial,Verify local terms and currency. IMPACT Floodplain Map Viewer — Flood screening only.
+Georgetown,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Georgetown,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Georgetown,roads,partial,"New local evidence. Service lists E911_Address_New 0, E911_Roads 1 and E911_Incorporated_Community 2. WKID 3361 cap 2000. Verify authorization."
+Georgetown,zoning,partial,"New local evidence. Planning MapServer Zoning 2, Incorporated Municipalities 4 and Future Land Use 5. WKID 3361. No download permission inferred."
+Greenville,addresses,partial,Verify local terms and currency. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Greenville,assessor,partial,Verify local terms and currency. South Carolina parcel data — Check field population and tax year.
+Greenville,contours,partial,"Verify local terms and currency. County Contours — Check project extent, vintage and suitability."
+Greenville,control,partial,"Verify local terms and currency. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Greenville,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Greenville,historical imagery,partial,"Verify local terms and currency. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Greenville,imagery,partial,Verify local terms and currency. SC_2023_RGB — Display only. Check local newer flights.
+Greenville,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Greenville,municipal,partial,Verify local terms and currency. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Greenville,other,partial,Verify local terms and currency. IMPACT Floodplain Map Viewer — Flood screening only.
+Greenville,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Greenville,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Greenville,roads,partial,Verify local terms and currency. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Greenville,zoning,partial,Verify local terms and currency. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Greenwood,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Greenwood,assessor,partial,Verify local terms and currency. South Carolina parcel data — Check field population and tax year.
+Greenwood,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Greenwood,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Greenwood,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Greenwood,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Greenwood,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Greenwood,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Greenwood,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Greenwood,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+Greenwood,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Greenwood,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Greenwood,roads,open,Local method unresolved. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Greenwood,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Hampton,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Hampton,assessor,open,Local method unresolved. South Carolina parcel data — Check field population and tax year.
+Hampton,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Hampton,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Hampton,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Hampton,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Hampton,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Hampton,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Hampton,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Hampton,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+Hampton,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Hampton,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Hampton,roads,open,Local method unresolved. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Hampton,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Horry,addresses,partial,Verify local terms and currency. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Horry,assessor,open,Local method unresolved. South Carolina parcel data — Check field population and tax year.
+Horry,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Horry,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Horry,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Horry,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Horry,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Horry,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Horry,municipal,partial,Verify local terms and currency. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Horry,other,partial,Verify local terms and currency. IMPACT Floodplain Map Viewer — Flood screening only.
+Horry,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Horry,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Horry,roads,partial,Verify local terms and currency. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Horry,zoning,partial,Verify local terms and currency. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Jasper,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Jasper,assessor,open,Local method unresolved. South Carolina parcel data — Check field population and tax year.
+Jasper,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Jasper,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Jasper,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Jasper,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Jasper,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Jasper,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Jasper,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Jasper,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+Jasper,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Jasper,plats,partial,Recorder lists plats. Electronic image availability and fee unresolved.
+Jasper,roads,open,Local method unresolved. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Jasper,zoning,partial,New local evidence. Zoning map download explicitly dated August 2013. Article 5 updated June 2026. Euhaw overlay reference. Verify municipality and all subsequent zoning amendments.
+Kershaw,addresses,partial,New local evidence. Historical July 2023 schedule per listed product. License approval required. Independent PDF reopen failed. Verify current quote.
+Kershaw,assessor,partial,Verify local terms and currency. South Carolina parcel data — Check field population and tax year.
+Kershaw,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Kershaw,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Kershaw,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Kershaw,historical imagery,partial,New local evidence. Historical July 2023 schedule per listed product. License approval required. Independent PDF reopen failed. Verify current quote.
+Kershaw,imagery,partial,New local evidence. Historical July 2023 schedule per listed product. License approval required. Independent PDF reopen failed. Verify current quote.
+Kershaw,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Kershaw,municipal,partial,New local evidence. Historical July 2023 schedule per listed product. License approval required. Independent PDF reopen failed. Verify current quote.
+Kershaw,other,partial,Verify local terms and currency. IMPACT Floodplain Map Viewer — Flood screening only.
+Kershaw,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Kershaw,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Kershaw,roads,partial,New local evidence. Historical July 2023 schedule per listed product. License approval required. Independent PDF reopen failed. Verify current quote.
+Kershaw,zoning,partial,Verify local terms and currency. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Lancaster,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Lancaster,assessor,open,Local method unresolved. South Carolina parcel data — Check field population and tax year.
+Lancaster,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Lancaster,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Lancaster,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Lancaster,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Lancaster,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Lancaster,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Lancaster,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Lancaster,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+Lancaster,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Lancaster,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Lancaster,roads,open,Local method unresolved. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Lancaster,zoning,partial,Verify local terms and currency. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Laurens,addresses,partial,Verify local terms and currency. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Laurens,assessor,open,Local method unresolved. South Carolina parcel data — Check field population and tax year.
+Laurens,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Laurens,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Laurens,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Laurens,historical imagery,partial,New local evidence. USC aerial photograph index 1981. Item metadata marks index public domain. Index reference only. Verify actual frame availability and permissions separately.
+Laurens,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Laurens,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Laurens,municipal,partial,Verify local terms and currency. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Laurens,other,partial,Verify local terms and currency. IMPACT Floodplain Map Viewer — Flood screening only.
+Laurens,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Laurens,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Laurens,roads,partial,Verify local terms and currency. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Laurens,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Lee,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Lee,assessor,open,Local method unresolved. South Carolina parcel data — Check field population and tax year.
+Lee,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Lee,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Lee,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Lee,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Lee,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Lee,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Lee,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Lee,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+Lee,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Lee,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Lee,roads,open,Local method unresolved. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Lee,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Lexington,addresses,partial,Verify local terms and currency. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Lexington,assessor,open,Local method unresolved. South Carolina parcel data — Check field population and tax year.
+Lexington,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Lexington,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Lexington,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Lexington,historical imagery,partial,"Verify local terms and currency. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Lexington,imagery,partial,Verify local terms and currency. SC_2023_RGB — Display only. Check local newer flights.
+Lexington,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Lexington,municipal,partial,Verify local terms and currency. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Lexington,other,partial,Verify local terms and currency. IMPACT Floodplain Map Viewer — Flood screening only.
+Lexington,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Lexington,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Lexington,roads,partial,Verify local terms and currency. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Lexington,zoning,partial,Verify local terms and currency. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Marion,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Marion,assessor,open,Local method unresolved. South Carolina parcel data — Check field population and tax year.
+Marion,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Marion,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Marion,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Marion,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Marion,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Marion,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Marion,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Marion,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+Marion,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Marion,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Marion,roads,partial,Verify local terms and currency. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Marion,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Marlboro,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Marlboro,assessor,open,Local method unresolved. South Carolina parcel data — Check field population and tax year.
+Marlboro,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Marlboro,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Marlboro,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Marlboro,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Marlboro,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Marlboro,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Marlboro,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Marlboro,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+Marlboro,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Marlboro,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Marlboro,roads,open,Local method unresolved. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Marlboro,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+McCormick,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+McCormick,assessor,open,Local method unresolved. South Carolina parcel data — Check field population and tax year.
+McCormick,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+McCormick,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+McCormick,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+McCormick,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+McCormick,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+McCormick,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+McCormick,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+McCormick,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+McCormick,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+McCormick,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+McCormick,roads,partial,Verify local terms and currency. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+McCormick,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Newberry,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Newberry,assessor,partial,Verify local terms and currency. South Carolina parcel data — Check field population and tax year.
+Newberry,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Newberry,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Newberry,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Newberry,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Newberry,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Newberry,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Newberry,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Newberry,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+Newberry,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Newberry,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Newberry,roads,open,Local method unresolved. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Newberry,zoning,partial,Verify local terms and currency. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Oconee,addresses,partial,Verify local terms and currency. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Oconee,assessor,partial,Verify local terms and currency. South Carolina parcel data — Check field population and tax year.
+Oconee,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Oconee,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Oconee,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Oconee,historical imagery,partial,New local evidence. USC aerial photograph index 1965. Item metadata marks index public domain. Index reference only. Verify actual frame availability and permissions separately.
+Oconee,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Oconee,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Oconee,municipal,partial,Verify local terms and currency. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Oconee,other,partial,Verify local terms and currency. IMPACT Floodplain Map Viewer — Flood screening only.
+Oconee,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Oconee,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Oconee,roads,partial,Verify local terms and currency. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Oconee,zoning,partial,Verify local terms and currency. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Orangeburg,addresses,partial,Verify local terms and currency. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Orangeburg,assessor,partial,Verify local terms and currency. South Carolina parcel data — Check field population and tax year.
+Orangeburg,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Orangeburg,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Orangeburg,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Orangeburg,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Orangeburg,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Orangeburg,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Orangeburg,municipal,partial,Verify local terms and currency. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Orangeburg,other,partial,Verify local terms and currency. IMPACT Floodplain Map Viewer — Flood screening only.
+Orangeburg,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Orangeburg,plats,open,Local method unresolved. County Plat or Deed — Custodian directory only.
+Orangeburg,roads,partial,Verify local terms and currency. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Orangeburg,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Pickens,addresses,partial,Verify local terms and currency. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Pickens,assessor,partial,New local evidence. Access database via Information Systems. Legacy schedule. Confirm licensing before any commercial use.
+Pickens,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Pickens,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Pickens,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Pickens,historical imagery,partial,New local evidence. USC aerial photograph index 1979. Item metadata marks index public domain. Index reference only. Verify actual frame availability and permissions separately.
+Pickens,imagery,partial,New local evidence. County / tile. Legacy schedule. Confirm licensing before any commercial use.
+Pickens,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Pickens,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Pickens,other,partial,Verify local terms and currency. IMPACT Floodplain Map Viewer — Flood screening only.
+Pickens,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Pickens,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Pickens,roads,partial,Verify local terms and currency. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Pickens,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Richland,addresses,partial,Verify local terms and currency. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Richland,assessor,open,Local method unresolved. South Carolina parcel data — Check field population and tax year.
+Richland,contours,partial,"New local evidence. Restricted contractor form GIS-0285 lists control, roads with address ranges, municipal limits, 2 or 10 ft contours, 15 ft DEM, 1996/2000/2004/2007/2009 imagery. SHP/personal GDB, TIFF/MrSID as available. GIS-0260 required for vendor and subcontractors. COR delivery and written waiver approval. Confirm current offerings. No general reuse. Historical vendor form. Re-open redirected to general GIS page. Verify current applicability."
+Richland,control,partial,"New local evidence. Restricted contractor form GIS-0285 lists control, roads with address ranges, municipal limits, 2 or 10 ft contours, 15 ft DEM, 1996/2000/2004/2007/2009 imagery. SHP/personal GDB, TIFF/MrSID as available. GIS-0260 required for vendor and subcontractors. COR delivery and written waiver approval. Confirm current offerings. No general reuse. Historical vendor form. Re-open redirected to general GIS page. Verify current applicability."
+Richland,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Richland,historical imagery,partial,"New local evidence. Restricted contractor form GIS-0285 lists control, roads with address ranges, municipal limits, 2 or 10 ft contours, 15 ft DEM, 1996/2000/2004/2007/2009 imagery. SHP/personal GDB, TIFF/MrSID as available. GIS-0260 required for vendor and subcontractors. COR delivery and written waiver approval. Confirm current offerings. No general reuse. Historical vendor form. Re-open redirected to general GIS page. Verify current applicability."
+Richland,imagery,partial,"New local evidence. Restricted contractor form GIS-0285 lists control, roads with address ranges, municipal limits, 2 or 10 ft contours, 15 ft DEM, 1996/2000/2004/2007/2009 imagery. SHP/personal GDB, TIFF/MrSID as available. GIS-0260 required for vendor and subcontractors. COR delivery and written waiver approval. Confirm current offerings. No general reuse. Historical vendor form. Re-open redirected to general GIS page. Verify current applicability."
+Richland,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Richland,municipal,partial,"New local evidence. Restricted contractor form GIS-0285 lists control, roads with address ranges, municipal limits, 2 or 10 ft contours, 15 ft DEM, 1996/2000/2004/2007/2009 imagery. SHP/personal GDB, TIFF/MrSID as available. GIS-0260 required for vendor and subcontractors. COR delivery and written waiver approval. Confirm current offerings. No general reuse. Historical vendor form. Re-open redirected to general GIS page. Verify current applicability."
+Richland,other,partial,Verify local terms and currency. IMPACT Floodplain Map Viewer — Flood screening only.
+Richland,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Richland,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Richland,roads,partial,"New local evidence. Restricted contractor form GIS-0285 lists control, roads with address ranges, municipal limits, 2 or 10 ft contours, 15 ft DEM, 1996/2000/2004/2007/2009 imagery. SHP/personal GDB, TIFF/MrSID as available. GIS-0260 required for vendor and subcontractors. COR delivery and written waiver approval. Confirm current offerings. No general reuse. Historical vendor form. Re-open redirected to general GIS page. Verify current applicability."
+Richland,zoning,partial,Verify local terms and currency. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Saluda,addresses,partial,Verify local terms and currency. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Saluda,assessor,partial,"New local evidence. Property Record Search and online real property inventory linked. County excludes reliance for title, appraisal, survey and zoning verification."
+Saluda,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Saluda,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Saluda,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Saluda,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Saluda,imagery,partial,Verify local terms and currency. SC_2023_RGB — Display only. Check local newer flights.
+Saluda,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Saluda,municipal,partial,Verify local terms and currency. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Saluda,other,partial,Verify local terms and currency. IMPACT Floodplain Map Viewer — Flood screening only.
+Saluda,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Saluda,plats,partial,Custodian referral only. Confirm plat access and fees.
+Saluda,roads,partial,Verify local terms and currency. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Saluda,zoning,partial,"New local evidence. Council states county has no land-use zoning regulations. Recheck subsequent changes, municipal rules and separate development requirements before site use."
+Spartanburg,addresses,partial,Verify local terms and currency. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Spartanburg,assessor,partial,Verify local terms and currency. South Carolina parcel data — Check field population and tax year.
+Spartanburg,contours,partial,"Verify local terms and currency. County Contours — Check project extent, vintage and suitability."
+Spartanburg,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Spartanburg,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Spartanburg,historical imagery,partial,"Verify local terms and currency. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Spartanburg,imagery,partial,Verify local terms and currency. SC_2023_RGB — Display only. Check local newer flights.
+Spartanburg,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Spartanburg,municipal,partial,Verify local terms and currency. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Spartanburg,other,partial,Verify local terms and currency. IMPACT Floodplain Map Viewer — Flood screening only.
+Spartanburg,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Spartanburg,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Spartanburg,roads,partial,Verify local terms and currency. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Spartanburg,zoning,partial,Verify local terms and currency. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Sumter,addresses,partial,"New local evidence. Address layer 0 has FULLADDRESS, pagination, 2000 record cap. County assessor copyright. Verify reuse."
+Sumter,assessor,open,Local method unresolved. South Carolina parcel data — Check field population and tax year.
+Sumter,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Sumter,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Sumter,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Sumter,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Sumter,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Sumter,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Sumter,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Sumter,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+Sumter,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Sumter,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Sumter,roads,open,Local method unresolved. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Sumter,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Union,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Union,assessor,partial,Verify local terms and currency. South Carolina parcel data — Check field population and tax year.
+Union,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Union,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Union,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Union,historical imagery,partial,"Verify local terms and currency. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Union,imagery,partial,Verify local terms and currency. SC_2023_RGB — Display only. Check local newer flights.
+Union,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Union,municipal,partial,Verify local terms and currency. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Union,other,partial,Verify local terms and currency. IMPACT Floodplain Map Viewer — Flood screening only.
+Union,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Union,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Union,roads,partial,Verify local terms and currency. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Union,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+Williamsburg,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+Williamsburg,assessor,open,Local method unresolved. South Carolina parcel data — Check field population and tax year.
+Williamsburg,contours,open,"Local method unresolved. County Contours — Check project extent, vintage and suitability."
+Williamsburg,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+Williamsburg,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Williamsburg,historical imagery,open,"Local method unresolved. Digital Orthophoto Quadrangles — Check project extent, vintage and suitability."
+Williamsburg,imagery,open,Local method unresolved. SC_2023_RGB — Display only. Check local newer flights.
+Williamsburg,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+Williamsburg,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+Williamsburg,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+Williamsburg,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+Williamsburg,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+Williamsburg,roads,partial,Verify local terms and currency. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+Williamsburg,zoning,open,Local method unresolved. South Carolina parcel data — Partial standardized matches only. Confirm ordinance and overlays.
+York,addresses,open,Local method unresolved. National Address Database — SC contributions documented for Oconee and York. Check local coverage.
+York,assessor,partial,Verify local terms and currency. South Carolina parcel data — Check field population and tax year.
+York,contours,partial,"Verify local terms and currency. County Contours — Check project extent, vintage and suitability."
+York,control,open,"Local method unresolved. Survey Marks and Datasheets — Check project extent, vintage and suitability."
+York,deeds,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+York,historical imagery,partial,One tile at a time from 1970. Verify chosen year and permitted use.
+York,imagery,partial,Verify local terms and currency. SC_2023_RGB — Display only. Check local newer flights.
+York,lidar,open,"Local method unresolved. LiDAR LAS — Check project extent, vintage and suitability."
+York,municipal,open,Local method unresolved. TIGER/Line Places 2025 — Remove CDPs and confirm annexations.
+York,other,open,Local method unresolved. IMPACT Floodplain Map Viewer — Flood screening only.
+York,parcels,partial,Verify local terms and currency. South Carolina parcel data — Licensed aggregate. Check currency and geometry against instruments.
+York,plats,partial,Verify local terms and currency. County Plat or Deed — Custodian directory only.
+York,roads,open,Local method unresolved. TIGER/Line All Roads 2025 — Centerlines only. No right of way.
+York,zoning,partial,"New local evidence. Chapter 155.017(B)-(C) makes the County zoning GIS layer the official map. Applies to zoning status in its jurisdiction, not cadastral boundaries. Check current revisions."

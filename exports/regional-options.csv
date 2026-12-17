@@ -1,0 +1,887 @@
+county,region,topic,dataset,title,owner,access,method,url
+Abbeville,Upstate,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Abbeville,Upstate,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Abbeville,Upstate,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Abbeville,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Abbeville,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Abbeville,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Abbeville,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Abbeville,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Abbeville,Upstate,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Abbeville,Upstate,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Abbeville,Upstate,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Abbeville,Upstate,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Abbeville,Upstate,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,569,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/5111/index.html
+Abbeville,Upstate,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Abbeville,Upstate,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Abbeville,Upstate,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Abbeville,Upstate,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Abbeville,Upstate,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Abbeville,Upstate,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Aiken,Midlands,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Aiken,Midlands,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Aiken,Midlands,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Aiken,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Aiken,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Aiken,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Aiken,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Aiken,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Aiken,Midlands,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Aiken,Midlands,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Aiken,Midlands,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Aiken,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Aiken,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,570,https://www.dnr.sc.gov/GIS/lidar.html
+Aiken,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,571,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/5112/index.html
+Aiken,Midlands,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Aiken,Midlands,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Aiken,Midlands,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Aiken,Midlands,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Aiken,Midlands,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Aiken,Midlands,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Allendale,Lowcountry,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Allendale,Lowcountry,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Allendale,Lowcountry,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Allendale,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Allendale,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Allendale,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Allendale,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Allendale,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Allendale,Lowcountry,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Allendale,Lowcountry,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Allendale,Lowcountry,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Allendale,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Allendale,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,572,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/4801/index.html
+Allendale,Lowcountry,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Allendale,Lowcountry,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Allendale,Lowcountry,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Allendale,Lowcountry,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Allendale,Lowcountry,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Allendale,Lowcountry,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Anderson,Upstate,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Anderson,Upstate,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Anderson,Upstate,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Anderson,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Anderson,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Anderson,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Anderson,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Anderson,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Anderson,Upstate,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Anderson,Upstate,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Anderson,Upstate,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Anderson,Upstate,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Anderson,Upstate,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,573,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/4823/index.html
+Anderson,Upstate,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,574,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/4982/index.html
+Anderson,Upstate,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Anderson,Upstate,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Anderson,Upstate,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Anderson,Upstate,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Anderson,Upstate,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Anderson,Upstate,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Bamberg,Lowcountry,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Bamberg,Lowcountry,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Bamberg,Lowcountry,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Bamberg,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Bamberg,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Bamberg,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Bamberg,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Bamberg,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Bamberg,Lowcountry,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Bamberg,Lowcountry,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Bamberg,Lowcountry,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Bamberg,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Bamberg,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,575,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/4802/index.html
+Bamberg,Lowcountry,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Bamberg,Lowcountry,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Bamberg,Lowcountry,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Bamberg,Lowcountry,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Bamberg,Lowcountry,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Bamberg,Lowcountry,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Barnwell,Midlands,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Barnwell,Midlands,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Barnwell,Midlands,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Barnwell,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Barnwell,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Barnwell,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Barnwell,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Barnwell,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Barnwell,Midlands,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Barnwell,Midlands,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Barnwell,Midlands,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Barnwell,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Barnwell,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,576,https://www.dnr.sc.gov/GIS/lidar.html
+Barnwell,Midlands,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Barnwell,Midlands,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Barnwell,Midlands,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Barnwell,Midlands,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Barnwell,Midlands,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Barnwell,Midlands,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Beaufort,Lowcountry,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Beaufort,Lowcountry,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Beaufort,Lowcountry,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Beaufort,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Beaufort,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Beaufort,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Beaufort,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Beaufort,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Beaufort,Lowcountry,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Beaufort,Lowcountry,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Beaufort,Lowcountry,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Beaufort,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Beaufort,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,577,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/5104/index.html
+Beaufort,Lowcountry,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Beaufort,Lowcountry,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Beaufort,Lowcountry,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Beaufort,Lowcountry,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Beaufort,Lowcountry,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Beaufort,Lowcountry,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Berkeley,Lowcountry,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Berkeley,Lowcountry,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Berkeley,Lowcountry,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Berkeley,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Berkeley,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Berkeley,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Berkeley,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Berkeley,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Berkeley,Lowcountry,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Berkeley,Lowcountry,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Berkeley,Lowcountry,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Berkeley,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Berkeley,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,578,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/3654/index.html
+Berkeley,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,579,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/8789/index.html
+Berkeley,Lowcountry,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Berkeley,Lowcountry,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Berkeley,Lowcountry,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Berkeley,Lowcountry,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Berkeley,Lowcountry,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Berkeley,Lowcountry,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Calhoun,Lowcountry,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Calhoun,Lowcountry,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Calhoun,Lowcountry,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Calhoun,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Calhoun,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Calhoun,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Calhoun,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Calhoun,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Calhoun,Lowcountry,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Calhoun,Lowcountry,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Calhoun,Lowcountry,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Calhoun,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Calhoun,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,580,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/5105/index.html
+Calhoun,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,581,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9166/index.html
+Calhoun,Lowcountry,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Calhoun,Lowcountry,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Calhoun,Lowcountry,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Calhoun,Lowcountry,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Calhoun,Lowcountry,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Calhoun,Lowcountry,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Charleston,Lowcountry,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Charleston,Lowcountry,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Charleston,Lowcountry,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Charleston,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Charleston,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Charleston,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Charleston,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Charleston,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Charleston,Lowcountry,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Charleston,Lowcountry,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Charleston,Lowcountry,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Charleston,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Charleston,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,579,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/8789/index.html
+Charleston,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,582,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/56/index.html
+Charleston,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,583,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/3653/index.html
+Charleston,Lowcountry,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Charleston,Lowcountry,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Charleston,Lowcountry,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Charleston,Lowcountry,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Charleston,Lowcountry,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Charleston,Lowcountry,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Cherokee,Upstate,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Cherokee,Upstate,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Cherokee,Upstate,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Cherokee,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Cherokee,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Cherokee,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Cherokee,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Cherokee,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Cherokee,Upstate,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Cherokee,Upstate,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Cherokee,Upstate,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Cherokee,Upstate,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Cherokee,Upstate,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,584,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/510/index.html
+Cherokee,Upstate,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Cherokee,Upstate,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Cherokee,Upstate,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Cherokee,Upstate,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Cherokee,Upstate,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Cherokee,Upstate,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Chester,Midlands,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Chester,Midlands,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Chester,Midlands,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Chester,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Chester,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Chester,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Chester,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Chester,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Chester,Midlands,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Chester,Midlands,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Chester,Midlands,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Chester,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Chester,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,585,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/511/index.html
+Chester,Midlands,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Chester,Midlands,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Chester,Midlands,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Chester,Midlands,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Chester,Midlands,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Chester,Midlands,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Chesterfield,Pee Dee,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Chesterfield,Pee Dee,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Chesterfield,Pee Dee,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Chesterfield,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Chesterfield,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Chesterfield,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Chesterfield,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Chesterfield,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Chesterfield,Pee Dee,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Chesterfield,Pee Dee,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Chesterfield,Pee Dee,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Chesterfield,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Chesterfield,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,586,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/512/index.html
+Chesterfield,Pee Dee,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Chesterfield,Pee Dee,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Chesterfield,Pee Dee,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Chesterfield,Pee Dee,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Chesterfield,Pee Dee,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Chesterfield,Pee Dee,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Clarendon,Pee Dee,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Clarendon,Pee Dee,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Clarendon,Pee Dee,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Clarendon,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Clarendon,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Clarendon,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Clarendon,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Clarendon,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Clarendon,Pee Dee,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Clarendon,Pee Dee,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Clarendon,Pee Dee,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Clarendon,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Clarendon,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,581,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9166/index.html
+Clarendon,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,587,https://www.dnr.sc.gov/GIS/lidar.html
+Clarendon,Pee Dee,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Clarendon,Pee Dee,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Clarendon,Pee Dee,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Clarendon,Pee Dee,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Clarendon,Pee Dee,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Clarendon,Pee Dee,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Colleton,Lowcountry,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Colleton,Lowcountry,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Colleton,Lowcountry,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Colleton,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Colleton,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Colleton,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Colleton,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Colleton,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Colleton,Lowcountry,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Colleton,Lowcountry,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Colleton,Lowcountry,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Colleton,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Colleton,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,582,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/56/index.html
+Colleton,Lowcountry,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Colleton,Lowcountry,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Colleton,Lowcountry,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Colleton,Lowcountry,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Colleton,Lowcountry,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Colleton,Lowcountry,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Darlington,Pee Dee,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Darlington,Pee Dee,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Darlington,Pee Dee,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Darlington,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Darlington,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Darlington,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Darlington,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Darlington,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Darlington,Pee Dee,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Darlington,Pee Dee,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Darlington,Pee Dee,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Darlington,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Darlington,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,588,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/501/index.html
+Darlington,Pee Dee,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Darlington,Pee Dee,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Darlington,Pee Dee,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Darlington,Pee Dee,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Darlington,Pee Dee,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Darlington,Pee Dee,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Dillon,Pee Dee,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Dillon,Pee Dee,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Dillon,Pee Dee,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Dillon,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Dillon,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Dillon,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Dillon,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Dillon,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Dillon,Pee Dee,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Dillon,Pee Dee,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Dillon,Pee Dee,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Dillon,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Dillon,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,589,https://www.dnr.sc.gov/GIS/lidar.html
+Dillon,Pee Dee,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Dillon,Pee Dee,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Dillon,Pee Dee,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Dillon,Pee Dee,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Dillon,Pee Dee,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Dillon,Pee Dee,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Dorchester,Lowcountry,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Dorchester,Lowcountry,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Dorchester,Lowcountry,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Dorchester,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Dorchester,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Dorchester,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Dorchester,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Dorchester,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Dorchester,Lowcountry,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Dorchester,Lowcountry,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Dorchester,Lowcountry,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Dorchester,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Dorchester,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,590,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/5106/index.html
+Dorchester,Lowcountry,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Dorchester,Lowcountry,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Dorchester,Lowcountry,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Dorchester,Lowcountry,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Dorchester,Lowcountry,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Dorchester,Lowcountry,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Edgefield,Midlands,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Edgefield,Midlands,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Edgefield,Midlands,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Edgefield,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Edgefield,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Edgefield,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Edgefield,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Edgefield,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Edgefield,Midlands,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Edgefield,Midlands,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Edgefield,Midlands,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Edgefield,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Edgefield,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,591,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/5107/index.html
+Edgefield,Midlands,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Edgefield,Midlands,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Edgefield,Midlands,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Edgefield,Midlands,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Edgefield,Midlands,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Edgefield,Midlands,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Fairfield,Midlands,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Fairfield,Midlands,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Fairfield,Midlands,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Fairfield,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Fairfield,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Fairfield,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Fairfield,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Fairfield,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Fairfield,Midlands,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Fairfield,Midlands,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Fairfield,Midlands,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Fairfield,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Fairfield,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,592,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/503/index.html
+Fairfield,Midlands,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Fairfield,Midlands,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Fairfield,Midlands,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Fairfield,Midlands,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Fairfield,Midlands,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Fairfield,Midlands,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Florence,Pee Dee,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Florence,Pee Dee,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Florence,Pee Dee,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Florence,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Florence,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Florence,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Florence,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Florence,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Florence,Pee Dee,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Florence,Pee Dee,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Florence,Pee Dee,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Florence,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Florence,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,593,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/4886/index.html
+Florence,Pee Dee,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Florence,Pee Dee,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Florence,Pee Dee,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Florence,Pee Dee,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Florence,Pee Dee,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Florence,Pee Dee,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Georgetown,Pee Dee,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Georgetown,Pee Dee,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Georgetown,Pee Dee,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Georgetown,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Georgetown,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Georgetown,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Georgetown,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Georgetown,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Georgetown,Pee Dee,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Georgetown,Pee Dee,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Georgetown,Pee Dee,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Georgetown,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Georgetown,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,594,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/8794/index.html
+Georgetown,Pee Dee,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Georgetown,Pee Dee,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Georgetown,Pee Dee,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Georgetown,Pee Dee,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Georgetown,Pee Dee,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Georgetown,Pee Dee,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Greenville,Upstate,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Greenville,Upstate,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Greenville,Upstate,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Greenville,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Greenville,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Greenville,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Greenville,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Greenville,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Greenville,Upstate,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Greenville,Upstate,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Greenville,Upstate,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Greenville,Upstate,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Greenville,Upstate,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,595,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/5108/index.html
+Greenville,Upstate,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Greenville,Upstate,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Greenville,Upstate,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Greenville,Upstate,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Greenville,Upstate,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Greenville,Upstate,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Greenwood,Upstate,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Greenwood,Upstate,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Greenwood,Upstate,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Greenwood,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Greenwood,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Greenwood,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Greenwood,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Greenwood,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Greenwood,Upstate,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Greenwood,Upstate,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Greenwood,Upstate,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Greenwood,Upstate,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Greenwood,Upstate,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,596,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/504/index.html
+Greenwood,Upstate,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Greenwood,Upstate,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Greenwood,Upstate,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Greenwood,Upstate,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Greenwood,Upstate,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Greenwood,Upstate,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Hampton,Lowcountry,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Hampton,Lowcountry,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Hampton,Lowcountry,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Hampton,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Hampton,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Hampton,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Hampton,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Hampton,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Hampton,Lowcountry,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Hampton,Lowcountry,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Hampton,Lowcountry,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Hampton,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Hampton,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,597,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/4803/index.html
+Hampton,Lowcountry,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Hampton,Lowcountry,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Hampton,Lowcountry,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Hampton,Lowcountry,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Hampton,Lowcountry,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Hampton,Lowcountry,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Horry,Pee Dee,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Horry,Pee Dee,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Horry,Pee Dee,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Horry,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Horry,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Horry,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Horry,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Horry,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Horry,Pee Dee,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Horry,Pee Dee,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Horry,Pee Dee,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Horry,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Horry,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,598,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/3656/index.html
+Horry,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,599,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/4814/index.html
+Horry,Pee Dee,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Horry,Pee Dee,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Horry,Pee Dee,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Horry,Pee Dee,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Horry,Pee Dee,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Horry,Pee Dee,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Jasper,Lowcountry,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Jasper,Lowcountry,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Jasper,Lowcountry,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Jasper,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Jasper,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Jasper,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Jasper,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Jasper,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Jasper,Lowcountry,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Jasper,Lowcountry,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Jasper,Lowcountry,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Jasper,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Jasper,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,582,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/56/index.html
+Jasper,Lowcountry,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Jasper,Lowcountry,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Jasper,Lowcountry,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Jasper,Lowcountry,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Jasper,Lowcountry,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Jasper,Lowcountry,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Kershaw,Midlands,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Kershaw,Midlands,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Kershaw,Midlands,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Kershaw,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Kershaw,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Kershaw,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Kershaw,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Kershaw,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Kershaw,Midlands,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Kershaw,Midlands,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Kershaw,Midlands,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Kershaw,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Kershaw,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,600,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/4805/index.html
+Kershaw,Midlands,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Kershaw,Midlands,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Kershaw,Midlands,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Kershaw,Midlands,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Kershaw,Midlands,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Kershaw,Midlands,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Lancaster,Midlands,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Lancaster,Midlands,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Lancaster,Midlands,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Lancaster,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Lancaster,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Lancaster,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Lancaster,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Lancaster,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Lancaster,Midlands,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Lancaster,Midlands,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Lancaster,Midlands,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Lancaster,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Lancaster,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,601,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/505/index.html
+Lancaster,Midlands,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Lancaster,Midlands,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Lancaster,Midlands,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Lancaster,Midlands,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Lancaster,Midlands,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Lancaster,Midlands,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Laurens,Upstate,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Laurens,Upstate,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Laurens,Upstate,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Laurens,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Laurens,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Laurens,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Laurens,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Laurens,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Laurens,Upstate,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Laurens,Upstate,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Laurens,Upstate,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Laurens,Upstate,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Laurens,Upstate,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,602,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/506/index.html
+Laurens,Upstate,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Laurens,Upstate,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Laurens,Upstate,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Laurens,Upstate,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Laurens,Upstate,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Laurens,Upstate,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Lee,Pee Dee,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Lee,Pee Dee,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Lee,Pee Dee,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Lee,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Lee,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Lee,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Lee,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Lee,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Lee,Pee Dee,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Lee,Pee Dee,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Lee,Pee Dee,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Lee,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Lee,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,603,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/4804/index.html
+Lee,Pee Dee,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Lee,Pee Dee,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Lee,Pee Dee,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Lee,Pee Dee,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Lee,Pee Dee,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Lee,Pee Dee,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Lexington,Midlands,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Lexington,Midlands,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Lexington,Midlands,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Lexington,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Lexington,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Lexington,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Lexington,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Lexington,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Lexington,Midlands,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Lexington,Midlands,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Lexington,Midlands,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Lexington,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Lexington,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,604,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/4806/index.html
+Lexington,Midlands,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Lexington,Midlands,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Lexington,Midlands,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Lexington,Midlands,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Lexington,Midlands,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Lexington,Midlands,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Marion,Pee Dee,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Marion,Pee Dee,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Marion,Pee Dee,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Marion,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Marion,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Marion,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Marion,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Marion,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Marion,Pee Dee,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Marion,Pee Dee,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Marion,Pee Dee,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Marion,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Marion,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,605,https://www.dnr.sc.gov/GIS/lidar.html
+Marion,Pee Dee,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Marion,Pee Dee,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Marion,Pee Dee,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Marion,Pee Dee,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Marion,Pee Dee,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Marion,Pee Dee,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Marlboro,Pee Dee,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Marlboro,Pee Dee,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Marlboro,Pee Dee,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Marlboro,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Marlboro,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Marlboro,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Marlboro,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Marlboro,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Marlboro,Pee Dee,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Marlboro,Pee Dee,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Marlboro,Pee Dee,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Marlboro,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Marlboro,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,606,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/508/index.html
+Marlboro,Pee Dee,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Marlboro,Pee Dee,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Marlboro,Pee Dee,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Marlboro,Pee Dee,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Marlboro,Pee Dee,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Marlboro,Pee Dee,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+McCormick,Upstate,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+McCormick,Upstate,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+McCormick,Upstate,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+McCormick,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+McCormick,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+McCormick,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+McCormick,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+McCormick,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+McCormick,Upstate,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+McCormick,Upstate,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+McCormick,Upstate,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+McCormick,Upstate,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+McCormick,Upstate,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,607,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/5109/index.html
+McCormick,Upstate,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+McCormick,Upstate,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+McCormick,Upstate,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+McCormick,Upstate,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+McCormick,Upstate,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+McCormick,Upstate,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Newberry,Midlands,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Newberry,Midlands,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Newberry,Midlands,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Newberry,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Newberry,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Newberry,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Newberry,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Newberry,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Newberry,Midlands,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Newberry,Midlands,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Newberry,Midlands,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Newberry,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Newberry,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,608,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/509/index.html
+Newberry,Midlands,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Newberry,Midlands,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Newberry,Midlands,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Newberry,Midlands,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Newberry,Midlands,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Newberry,Midlands,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Oconee,Upstate,addresses,43,National Address Database,US Department of Transportation,FREE_DOWNLOAD,49,https://www.transportation.gov/mission/open/gis/national-address-database/national-address-database-nad-disclaimer
+Oconee,Upstate,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Oconee,Upstate,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Oconee,Upstate,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Oconee,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Oconee,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Oconee,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Oconee,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Oconee,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Oconee,Upstate,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Oconee,Upstate,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Oconee,Upstate,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Oconee,Upstate,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Oconee,Upstate,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,574,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/4982/index.html
+Oconee,Upstate,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Oconee,Upstate,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Oconee,Upstate,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Oconee,Upstate,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Oconee,Upstate,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Oconee,Upstate,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Orangeburg,Lowcountry,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Orangeburg,Lowcountry,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Orangeburg,Lowcountry,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Orangeburg,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Orangeburg,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Orangeburg,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Orangeburg,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Orangeburg,Lowcountry,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Orangeburg,Lowcountry,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Orangeburg,Lowcountry,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Orangeburg,Lowcountry,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Orangeburg,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Orangeburg,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,581,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9166/index.html
+Orangeburg,Lowcountry,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,609,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/514/index.html
+Orangeburg,Lowcountry,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Orangeburg,Lowcountry,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Orangeburg,Lowcountry,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Orangeburg,Lowcountry,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Orangeburg,Lowcountry,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Orangeburg,Lowcountry,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Pickens,Upstate,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Pickens,Upstate,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Pickens,Upstate,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Pickens,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Pickens,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Pickens,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Pickens,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Pickens,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Pickens,Upstate,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Pickens,Upstate,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Pickens,Upstate,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Pickens,Upstate,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Pickens,Upstate,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,574,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/4982/index.html
+Pickens,Upstate,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Pickens,Upstate,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Pickens,Upstate,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Pickens,Upstate,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Pickens,Upstate,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Pickens,Upstate,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Richland,Midlands,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Richland,Midlands,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Richland,Midlands,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Richland,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Richland,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Richland,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Richland,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Richland,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Richland,Midlands,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Richland,Midlands,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Richland,Midlands,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Richland,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Richland,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,610,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/4815/index.html
+Richland,Midlands,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Richland,Midlands,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Richland,Midlands,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Richland,Midlands,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Richland,Midlands,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Richland,Midlands,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Saluda,Midlands,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Saluda,Midlands,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Saluda,Midlands,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Saluda,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Saluda,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Saluda,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Saluda,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Saluda,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Saluda,Midlands,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Saluda,Midlands,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Saluda,Midlands,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Saluda,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Saluda,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,611,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/4816/index.html
+Saluda,Midlands,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Saluda,Midlands,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Saluda,Midlands,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Saluda,Midlands,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Saluda,Midlands,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Saluda,Midlands,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Spartanburg,Upstate,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Spartanburg,Upstate,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Spartanburg,Upstate,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Spartanburg,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Spartanburg,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Spartanburg,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Spartanburg,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Spartanburg,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Spartanburg,Upstate,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Spartanburg,Upstate,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Spartanburg,Upstate,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Spartanburg,Upstate,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Spartanburg,Upstate,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,612,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/5110/index.html
+Spartanburg,Upstate,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Spartanburg,Upstate,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Spartanburg,Upstate,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Spartanburg,Upstate,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Spartanburg,Upstate,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Spartanburg,Upstate,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Sumter,Pee Dee,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Sumter,Pee Dee,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Sumter,Pee Dee,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Sumter,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Sumter,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Sumter,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Sumter,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Sumter,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Sumter,Pee Dee,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Sumter,Pee Dee,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Sumter,Pee Dee,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Sumter,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Sumter,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,613,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/4817/index.html
+Sumter,Pee Dee,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Sumter,Pee Dee,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Sumter,Pee Dee,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Sumter,Pee Dee,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Sumter,Pee Dee,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Sumter,Pee Dee,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Union,Upstate,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Union,Upstate,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Union,Upstate,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Union,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Union,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Union,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Union,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Union,Upstate,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Union,Upstate,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Union,Upstate,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Union,Upstate,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Union,Upstate,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Union,Upstate,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,614,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/515/index.html
+Union,Upstate,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Union,Upstate,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Union,Upstate,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Union,Upstate,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Union,Upstate,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Union,Upstate,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+Williamsburg,Pee Dee,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Williamsburg,Pee Dee,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Williamsburg,Pee Dee,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+Williamsburg,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Williamsburg,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Williamsburg,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+Williamsburg,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+Williamsburg,Pee Dee,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+Williamsburg,Pee Dee,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Williamsburg,Pee Dee,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+Williamsburg,Pee Dee,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+Williamsburg,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+Williamsburg,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,579,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/8789/index.html
+Williamsburg,Pee Dee,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,615,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/516/index.html
+Williamsburg,Pee Dee,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+Williamsburg,Pee Dee,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+Williamsburg,Pee Dee,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+Williamsburg,Pee Dee,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+Williamsburg,Pee Dee,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+Williamsburg,Pee Dee,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/
+York,Midlands,addresses,43,National Address Database,US Department of Transportation,FREE_DOWNLOAD,49,https://www.transportation.gov/mission/open/gis/national-address-database/national-address-database-nad-disclaimer
+York,Midlands,assessor,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+York,Midlands,assessor,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+York,Midlands,contours,319,County Contours,SC Department of Natural Resources,FREE_DOWNLOAD,328,https://www.dnr.sc.gov/GIS/lidar.html
+York,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,501,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+York,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,502,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+York,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_API,503,https://www.ngs.noaa.gov/web_services/data-explorer.shtml
+York,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,14,https://www.ngs.noaa.gov/datasheets/
+York,Midlands,control,13,Survey Marks and Datasheets,NOAA National Geodetic Survey,FREE_DOWNLOAD,54,https://www.ngs.noaa.gov/pub/DS_ARCHIVE/ShapeFiles/
+York,Midlands,historical imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+York,Midlands,imagery,314,SC_2023_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,323,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2023_RGB/MapServer
+York,Midlands,imagery,316,SC_2020_RGB,SC Revenue and Fiscal Affairs Office,VIEW_ONLY,325,https://tiles.arcgis.com/tiles/RvqSyw3diI7dTKo5/arcgis/rest/services/SC_2020_RGB/MapServer
+York,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,331,https://www.dnr.sc.gov/GIS/lidar.html
+York,Midlands,lidar,322,LiDAR LAS,SC Department of Natural Resources,FREE_DOWNLOAD,616,https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/4821/index.html
+York,Midlands,municipal,339,MUNICIPAL AREAS,SC Department of Transportation,UNKNOWN,349,https://www.scdot.org/disclaimer.html
+York,Midlands,municipal,42,TIGER/Line Places 2025,US Census Bureau,FREE_DOWNLOAD,48,https://www2.census.gov/geo/tiger/TIGER2025/PLACE/
+York,Midlands,parcels,337,South Carolina parcel data,Regrid,PAID_ONE_TIME,347,https://app.regrid.com/orders/cart
+York,Midlands,parcels,342,South Carolina Parcel Data,ReportAll,PAID_ONE_TIME,352,https://reportallusa.com/terms-of-service
+York,Midlands,roads,343,State Maintained Roads,SC Department of Transportation,UNKNOWN,353,https://www.scdot.org/disclaimer.html
+York,Midlands,roads,35,TIGER/Line All Roads 2025,US Census Bureau,FREE_DOWNLOAD,40,https://www2.census.gov/geo/tiger/TIGER2025/ROADS/

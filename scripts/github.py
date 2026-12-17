@@ -45,6 +45,7 @@ def setup(create):
             issues[title] = json.loads(api('/issues','-f','title='+title,'-f','body='+body,
                                           '-F','milestone='+str(existing[milestone])))['number']
         print(milestone,issues[title])
+    return [issues[title] for _,title,_ in milestones]
 
 
 if __name__ == '__main__':
