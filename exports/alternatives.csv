@@ -114,6 +114,7 @@ Darlington County GIS,Assessor Data,ReportAll,South Carolina Parcel Data,Check c
 Darlington County GIS,Darlington County Parcel Viewer,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
 Darlington County GIS,Darlington County Parcel Viewer,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Darlington County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Davidson County Register of Deeds,Online Subscription Services,Bureau of Land Management,General Land Office Records,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
 Dillon County Clerk of Court,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
 Dillon County GIS,Tax parcel mapping,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
 Dillon County GIS,Tax parcel mapping,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
@@ -215,6 +216,17 @@ Greenwood County GIS,Online Maps assessor data,ReportAll,South Carolina Parcel D
 Greenwood County GIS,Tax Map Parcel Layer,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
 Greenwood County GIS,Tax Map Parcel Layer,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Greenwood County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Hamilton County GIS,Assessor Yearly Tax Maps,Bureau of Land Management,General Land Office Records,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Hamilton County GIS,Assessor Yearly Tax Maps,ReportAll,TN parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
+Hamilton County GIS,Contours 2022 1 foot,USGS,3DEP Lidar Point Cloud,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Hamilton County GIS,Contours 2022 10 foot,USGS,3DEP Lidar Point Cloud,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Hamilton County GIS,County orthophotography MrSID,USDA,National Agriculture Imagery Program (NAIP),"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Hamilton County GIS,Historical aerials and custom mapping,National Archives and Records Administration,Aerial Photography,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Hamilton County GIS,Individual orthophotography TIFF,USDA,National Agriculture Imagery Program (NAIP),"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Hamilton County GIS,Property Map - Shapefile,Bureau of Land Management,General Land Office Records,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Hamilton County GIS,Property and planimetric bundle,Bureau of Land Management,General Land Office Records,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Hamilton County GIS,Public parcel web applications,ReportAll,TN parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
+Hamilton County GIS,Street Layer blocklc,US Census Bureau,TIGER/Line All Roads 2025,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
 Hampton County government,Parcel inventory,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
 Hampton County government,Parcel inventory,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Hampton County land records office,Deeds,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
@@ -255,6 +267,11 @@ Kershaw County land records office,Deed indexes and images 1791–1990,SC Depart
 Kershaw County land records office,Deed indexes and images since December 1990,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
 Kershaw County land records office,Plat indexes and images 1791–1990,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
 Kershaw County land records office,Plat indexes and images since December 1990,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Knox County Register of Deeds,Online Records Subscription,Bureau of Land Management,General Land Office Records,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Knoxville Knox County KUB GIS,Digital Orthophotography,USDA,National Agriculture Imagery Program (NAIP),"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Knoxville Knox County KUB GIS,Planimetric Data,US Census Bureau,TIGER/Line Shapefiles 2025,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Knoxville Knox County KUB GIS,Property,Bureau of Land Management,General Land Office Records,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
+Knoxville Knox County KUB GIS,Topography,USGS,3DEP Lidar Point Cloud,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
 Lancaster County government,Deed images,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
 Lancaster County government,Lancaster SC Deeds,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
 Lancaster County government,Plat images,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
@@ -302,6 +319,8 @@ McCormick County GIS,Parcels,ReportAll,South Carolina Parcel Data,Check county v
 McCormick County GIS,Roads,US Census Bureau,TIGER/Line All Roads 2025,Centerlines only. No right of way.
 Mecklenburg County GIS,Open Mapping datasets,US Census Bureau,TIGER/Line Shapefiles 2025,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
 Mecklenburg County GIS,Tax Parcel Ownership Data,ReportAll,NC parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
+Metro Nashville Planning Department,"Cadastral parcels, lots and subdivisions",ReportAll,TN parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
+Metro Nashville Planning Department,Metro Maps parcel lookup,ReportAll,TN parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 NC Center for Geographic Information and Analysis,NC OneMap Parcels,ReportAll,NC parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 NC Center for Geographic Information and Analysis,NC OneMap Parcels (pts),ReportAll,NC parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 NC Geodetic Survey,RTK service login,NOAA National Geodetic Survey,Survey Marks and Datasheets,"Context only. Compare scope and geographic coverage. No equivalent legal, survey or commercial rights inferred."
@@ -369,6 +388,11 @@ ReportAll,NC parcel data,NC Center for Geographic Information and Analysis,NC On
 ReportAll,NC parcel data,NC Center for Geographic Information and Analysis,NC OneMap Parcels (pts),Local or state research lead. Compare license and vintage. No title determination.
 ReportAll,NC parcel data,New Hanover County GIS,Find a Parcel,Local or state research lead. Compare license and vintage. No title determination.
 ReportAll,NC parcel data,Wake County GIS and Raleigh GIS,iMAPS parcel information,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,TN parcel data,Hamilton County GIS,Assessor Yearly Tax Maps,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,TN parcel data,Hamilton County GIS,Public parcel web applications,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,TN parcel data,Metro Nashville Planning Department,"Cadastral parcels, lots and subdivisions",Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,TN parcel data,Metro Nashville Planning Department,Metro Maps parcel lookup,Local or state research lead. Compare license and vintage. No title determination.
+ReportAll,TN parcel data,Tennessee Comptroller of the Treasury,Parcel Data,Local or state research lead. Compare license and vintage. No title determination.
 Richland County government,Addresses,US Department of Transportation,National Address Database,SC contributions documented for Oconee and York. Check local coverage.
 Richland County government,Contours 2 or 10 ft,SC Department of Natural Resources,County Contours,"Partial alternative. Check product type, scope, terms, authority and dates separately."
 Richland County government,DEM 15 ft,SC Department of Natural Resources,County DEM,"Partial alternative. Check product type, scope, terms, authority and dates separately."
@@ -421,6 +445,7 @@ Spartanburg County Register of Deeds,Recorded deeds and plat research,SC Departm
 Sumter County GIS,Parcel,Regrid,South Carolina parcel data,Licensed aggregate. Check currency and geometry against instruments.
 Sumter County GIS,Parcel,ReportAll,South Carolina Parcel Data,Check county vintage and attributes. No redistribution.
 Sumter County Register of Deeds,Recorded deeds and plat research,SC Department of Environmental Services,County Plat or Deed,Custodian directory only.
+Tennessee Comptroller of the Treasury,Parcel Data,ReportAll,TN parcel data,Commercial aggregation only. Confirm current source and parcel attributes before purchase.
 Union County GIS,2011 Orthoimagery,SC Department of Natural Resources,Digital Orthophoto Quadrangles,"Check project extent, vintage and suitability."
 Union County GIS,2011 Orthoimagery,SC Revenue and Fiscal Affairs Office,SC_2023_RGB,Display only. Check local newer flights.
 Union County GIS,2011 Orthoimagery,USDA,National Agriculture Imagery Program (NAIP),Compare acquisition season and resolution.
